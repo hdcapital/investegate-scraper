@@ -956,9 +956,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:21.612236+00:00",
-    "market_cap": "134652544",
-    "market_cap_display": "\u00a3134.7m",
+    "last_updated": "2026-11-30T19:54:08.189479+00:00",
+    "market_cap": "143469088",
+    "market_cap_display": "\u00a3143.5m",
     "ticker": "ALL"
   },
   "ALRT.L": {
@@ -2230,9 +2230,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T06:48:18.332693+00:00",
-    "market_cap": "91931024",
-    "market_cap_display": "\u00a391.9m",
+    "last_updated": "2026-11-30T19:54:02.599315+00:00",
+    "market_cap": "77381856",
+    "market_cap_display": "\u00a377.4m",
     "ticker": "BOOM"
   },
   "BOOT.L": {
@@ -2620,9 +2620,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:03.567606+00:00",
-    "market_cap": "33688300",
-    "market_cap_display": "\u00a333.7m",
+    "last_updated": "2026-11-30T19:54:10.386230+00:00",
+    "market_cap": "26083776",
+    "market_cap_display": "\u00a326.1m",
     "ticker": "BZT"
   },
   "CABP.L": {
@@ -4791,9 +4791,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:48:50.484485+00:00",
-    "market_cap": "24693977088",
-    "market_cap_display": "\u00a324.69bn",
+    "last_updated": "2026-11-30T19:54:08.977257+00:00",
+    "market_cap": "27376982016",
+    "market_cap_display": "\u00a327.38bn",
     "ticker": "EXPN"
   },
   "EXR.L": {
@@ -5675,9 +5675,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-10T06:48:44.493620+00:00",
-    "market_cap": "1271286272",
-    "market_cap_display": "\u20ac1.27bn",
+    "last_updated": "2026-11-30T19:54:11.743160+00:00",
+    "market_cap": "1243564288",
+    "market_cap_display": "\u20ac1.24bn",
     "ticker": "GLV"
   },
   "GMET.L": {
@@ -6446,6 +6446,19 @@
     "market_cap": "660412160",
     "market_cap_display": "\u00a3660.4m",
     "ticker": "HWG"
+  },
+  "IBAI.L": {
+    "business_description": "Imaging Biometrics Ltd. provides clinical treatments to patients in the field of medical imaging diagnostics in the United Kingdom, China, the European Union, South America, Australia, and the United States. It operates\u2026",
+    "company_name": "Imaging Biometrics Ltd.",
+    "currency": "GBp",
+    "data_source": "yfinance:IBAI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T19:54:04.788989+00:00",
+    "market_cap": "2960517",
+    "market_cap_display": "\u00a33.0m",
+    "ticker": "IBAI"
   },
   "IBST.L": {
     "business_description": "Ibstock plc manufactures and sells clay and concrete building products and solutions to customers in the residential construction sector in the United Kingdom. It operates through Clay and Concrete segments. The company\u2026",
@@ -7664,9 +7677,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-08T06:48:45.428674+00:00",
-    "market_cap": "371291",
-    "market_cap_display": "\u00a3371.3k",
+    "last_updated": "2026-11-30T19:54:06.841595+00:00",
+    "market_cap": "515681",
+    "market_cap_display": "\u00a3515.7k",
     "ticker": "LIT"
   },
   "LIV.L": {
@@ -7989,9 +8002,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:57.160381+00:00",
-    "market_cap": "5314939",
-    "market_cap_display": "\u00a35.3m",
+    "last_updated": "2026-11-30T19:54:04.041971+00:00",
+    "market_cap": "5713559",
+    "market_cap_display": "\u00a35.7m",
     "ticker": "MBO"
   },
   "MCB.L": {
@@ -9003,9 +9016,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:39.486244+00:00",
-    "market_cap": "9047661",
-    "market_cap_display": "\u00a39.0m",
+    "last_updated": "2026-11-30T19:54:05.465383+00:00",
+    "market_cap": "13501372",
+    "market_cap_display": "\u00a313.5m",
     "ticker": "NWT"
   },
   "NXQ.L": {
@@ -10082,9 +10095,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-11T06:47:28.095020+00:00",
-    "market_cap": "4776151",
-    "market_cap_display": "\u00a34.8m",
+    "last_updated": "2026-11-30T19:54:00.366340+00:00",
+    "market_cap": "3239476",
+    "market_cap_display": "\u00a33.2m",
     "ticker": "PXC"
   },
   "PXEN.L": {
@@ -10225,9 +10238,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T19:52:01.778704+00:00",
-    "market_cap": "8120680",
-    "market_cap_display": "\u00a38.1m",
+    "last_updated": "2026-11-30T19:54:11.063252+00:00",
+    "market_cap": "7323113",
+    "market_cap_display": "\u00a37.3m",
     "ticker": "RBD"
   },
   "RBN.L": {
@@ -10381,7 +10394,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T19:51:49.261984+00:00",
+    "last_updated": "2026-11-30T19:54:06.125973+00:00",
     "market_cap": "10620114",
     "market_cap_display": "\u00a310.6m",
     "ticker": "RFG"
@@ -10433,9 +10446,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-18T06:48:06.903680+00:00",
-    "market_cap": "1379862656",
-    "market_cap_display": "\u00a31.38bn",
+    "last_updated": "2026-11-30T19:54:01.894411+00:00",
+    "market_cap": "1089576832",
+    "market_cap_display": "\u00a31.09bn",
     "ticker": "RHIM"
   },
   "RIFT.L": {
@@ -11200,9 +11213,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T07:48:20.833015+00:00",
-    "market_cap": "4967540736",
-    "market_cap_display": "\u00a34.97bn",
+    "last_updated": "2026-11-30T19:54:03.299319+00:00",
+    "market_cap": "4895547904",
+    "market_cap_display": "\u00a34.90bn",
     "ticker": "SEPL"
   },
   "SEQI.L": {
@@ -11486,9 +11499,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:15.376334+00:00",
-    "market_cap": "14808227840",
-    "market_cap_display": "\u00a314.81bn",
+    "last_updated": "2026-11-30T19:54:09.709480+00:00",
+    "market_cap": "15362629632",
+    "market_cap_display": "\u00a315.36bn",
     "ticker": "SMT"
   },
   "SMWH.L": {
@@ -12929,9 +12942,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-21T06:47:22.356233+00:00",
-    "market_cap": "2550388",
-    "market_cap_display": "\u00a32.6m",
+    "last_updated": "2026-11-30T19:54:01.056984+00:00",
+    "market_cap": "1726416",
+    "market_cap_display": "\u00a31.7m",
     "ticker": "TRUE"
   },
   "TRY.L": {
