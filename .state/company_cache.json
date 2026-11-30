@@ -488,9 +488,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-20T06:48:33.120843+00:00",
-    "market_cap": "41605873664",
-    "market_cap_display": "\u00a341.61bn",
+    "last_updated": "2026-11-30T07:50:58.918868+00:00",
+    "market_cap": "35712692224",
+    "market_cap_display": "\u00a335.71bn",
     "ticker": "AAL"
   },
   "AAS.L": {
@@ -1793,6 +1793,19 @@
     "market_cap_display": "\u00a3182.6m",
     "ticker": "BASC"
   },
+  "BATS.L": {
+    "business_description": "British American Tobacco p.l.c. provides tobacco and nicotine products to consumers in the United States, Europe, Latin America, Canada, the Asia-Pacific, the Middle East, Central Asia, Caucasus, and Africa. The company\u2026",
+    "company_name": "British American Tobacco p.l.c.",
+    "currency": "GBp",
+    "data_source": "yfinance:BATS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:51:11.141742+00:00",
+    "market_cap": "98732179456",
+    "market_cap_display": "\u00a398.73bn",
+    "ticker": "BATS"
+  },
   "BAY.L": {
     "business_description": "Bay Capital Plc does not have significant operations. The company intends to seek investment and acquisition opportunities in the industrial, construction, and business services sectors in the United Kingdom and\u2026",
     "company_name": "Bay Capital Plc",
@@ -2919,9 +2932,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:49:57.723599+00:00",
-    "market_cap": "252875312",
-    "market_cap_display": "\u00a3252.9m",
+    "last_updated": "2026-11-30T07:51:09.316366+00:00",
+    "market_cap": "248148672",
+    "market_cap_display": "\u00a3248.1m",
     "ticker": "CER"
   },
   "CFYN.L": {
@@ -3361,9 +3374,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:50:05.078046+00:00",
-    "market_cap": "32578874",
-    "market_cap_display": "\u00a332.6m",
+    "last_updated": "2026-11-30T07:51:06.887158+00:00",
+    "market_cap": "35731880",
+    "market_cap_display": "\u00a335.7m",
     "ticker": "COBR"
   },
   "CODE.L": {
@@ -4172,6 +4185,19 @@
     "market_cap_display": "\u00a310.1m",
     "ticker": "EAAS"
   },
+  "EAH.L": {
+    "business_description": "ECO Animal Health Group plc, together with its subsidiaries, manufactured and supply animal health products internationally. The company provides Aivlosin, a macrolide antibiotic for the treatment of enteric and\u2026",
+    "company_name": "ECO Animal Health Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:EAH.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:51:00.165852+00:00",
+    "market_cap": "49378672",
+    "market_cap_display": "\u00a349.4m",
+    "ticker": "EAH"
+  },
   "EARN.L": {
     "business_description": "EARNZ plc provides heating maintenance, new energy services, and boiler refits across residential and commercial properties. It focuses on building businesses in the energy services sector building fabric; and\u2026",
     "company_name": "EARNZ plc",
@@ -4401,7 +4427,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T19:51:40.517515+00:00",
+    "last_updated": "2026-11-30T07:51:00.774197+00:00",
     "market_cap": "195342544",
     "market_cap_display": "\u00a3195.3m",
     "ticker": "ELCO"
@@ -4947,9 +4973,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-26T07:49:55.120510+00:00",
-    "market_cap": "545421056",
-    "market_cap_display": "\u00a3545.4m",
+    "last_updated": "2026-11-30T07:50:57.030930+00:00",
+    "market_cap": "587184640",
+    "market_cap_display": "\u00a3587.2m",
     "ticker": "FGEN"
   },
   "FGP.L": {
@@ -5655,16 +5681,16 @@
     "ticker": "GLV"
   },
   "GMET.L": {
-    "business_description": "Guardian Metal Resources PLC engages in the exploration and exploitation of mineral resources in the United States. It primarily explores tungsten, copper, gold, silver, lithium, gallium, and zinc deposits. The\u2026",
+    "business_description": "Guardian Metal Resources PLC engages in the exploration and evaluation of mineral resources in the United States. The company primarily explores for tungsten, gold, copper, lithium, gallium, silver, and zinc deposits.\u2026",
     "company_name": "Guardian Metal Resources PLC",
     "currency": "GBp",
     "data_source": "yfinance:GMET.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-14T06:49:54.133243+00:00",
-    "market_cap": "328015072",
-    "market_cap_display": "\u00a3328.0m",
+    "last_updated": "2026-11-30T07:51:08.103855+00:00",
+    "market_cap": "115078072",
+    "market_cap_display": "\u00a3115.1m",
     "ticker": "GMET"
   },
   "GMR.L": {
@@ -6290,6 +6316,19 @@
     "market_cap": "68955256",
     "market_cap_display": "\u00a369.0m",
     "ticker": "HSD"
+  },
+  "HSM.L": {
+    "business_description": "Samuel Heath & Sons plc, together with its subsidiaries, engages in the manufacture and sale of various products in the builders' hardware and bathroom field in the United Kingdom. It offers basin ancillaries and taps;\u2026",
+    "company_name": "Samuel Heath & Sons plc",
+    "currency": "GBp",
+    "data_source": "yfinance:HSM.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:51:03.808226+00:00",
+    "market_cap": "6462521",
+    "market_cap_display": "\u00a36.5m",
+    "ticker": "HSM"
   },
   "HSP.L": {
     "business_description": "Hargreaves Services Plc provides environmental and industrial services in the United Kingdom, Europe, Hong Kong, and internationally. It operates through Services, Hargreaves Land, and Germany segments. The company\u2026",
@@ -7183,9 +7222,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:50:02.050878+00:00",
-    "market_cap": "185838960",
-    "market_cap_display": "\u00a3185.8m",
+    "last_updated": "2026-11-30T07:51:05.052030+00:00",
+    "market_cap": "191833792",
+    "market_cap_display": "\u00a3191.8m",
     "ticker": "JSE"
   },
   "JSG.L": {
@@ -7573,9 +7612,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-23T06:48:16.839302+00:00",
-    "market_cap": "12557318",
-    "market_cap_display": "\u00a312.6m",
+    "last_updated": "2026-11-30T07:51:06.278893+00:00",
+    "market_cap": "8617731",
+    "market_cap_display": "\u00a38.6m",
     "ticker": "LEX"
   },
   "LIKE.L": {
@@ -7590,6 +7629,19 @@
     "market_cap": "126915808",
     "market_cap_display": "\u00a3126.9m",
     "ticker": "LIKE"
+  },
+  "LINV.L": {
+    "business_description": "LendInvest plc operates as an asset management platform for property finance in the United Kingdom. It operates through LendInvest Mortgages and LendInvest Capital segments. The company offers mortgages to buy-to-let\u2026",
+    "company_name": "LendInvest plc",
+    "currency": "GBp",
+    "data_source": "yfinance:LINV.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:50:57.639249+00:00",
+    "market_cap": "34863832",
+    "market_cap_display": "\u00a334.9m",
+    "ticker": "LINV"
   },
   "LIO.L": {
     "business_description": "Liontrust Asset Management Plc is a publicly owned investment manager. The firm also launches equity, fixed income, , multi-asset and managed funds for its clients. It invests into the public equity and multi-asset\u2026",
@@ -8795,9 +8847,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:50.628519+00:00",
-    "market_cap": "19333332",
-    "market_cap_display": "\u00a319.3m",
+    "last_updated": "2026-11-30T07:51:05.669210+00:00",
+    "market_cap": "21333332",
+    "market_cap_display": "\u00a321.3m",
     "ticker": "NEWS"
   },
   "NFM.L": {
@@ -8834,9 +8886,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T07:49:04.875777+00:00",
-    "market_cap": "63591120896",
-    "market_cap_display": "\u00a363.59bn",
+    "last_updated": "2026-11-30T07:51:08.710859+00:00",
+    "market_cap": "63214096384",
+    "market_cap_display": "\u00a363.21bn",
     "ticker": "NG"
   },
   "NICL.L": {
@@ -8938,9 +8990,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-30T07:48:03.791362+00:00",
-    "market_cap": "50232573952",
-    "market_cap_display": "\u00a350.23bn",
+    "last_updated": "2026-11-30T07:51:09.921918+00:00",
+    "market_cap": "47341322240",
+    "market_cap_display": "\u00a347.34bn",
     "ticker": "NWG"
   },
   "NWT.L": {
@@ -9042,9 +9094,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T19:50:04.682742+00:00",
-    "market_cap": "41904716",
-    "market_cap_display": "\u00a341.9m",
+    "last_updated": "2026-11-30T07:51:02.603067+00:00",
+    "market_cap": "44328448",
+    "market_cap_display": "\u00a344.3m",
     "ticker": "OHGR"
   },
   "OIG.L": {
@@ -9059,6 +9111,19 @@
     "market_cap": "189000000",
     "market_cap_display": "\u00a3189.0m",
     "ticker": "OIG"
+  },
+  "OIT.L": {
+    "business_description": "",
+    "company_name": "Odyssean Investment Trust Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:OIT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:50:55.142006+00:00",
+    "market_cap": "335087840",
+    "market_cap_display": "\u00a3335.1m",
+    "ticker": "OIT"
   },
   "OMG.L": {
     "business_description": "Oxford Metrics plc operates as a smart sensing and software company in the United Kingdom, the rest of Europe, North America, the Asia Pacific, and internationally. The company operates through the Motion Capture and\u2026",
@@ -10628,9 +10693,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-19T06:48:19.393309+00:00",
-    "market_cap": "28256532",
-    "market_cap_display": "\u00a328.3m",
+    "last_updated": "2026-11-30T07:51:01.380181+00:00",
+    "market_cap": "26761734",
+    "market_cap_display": "\u00a326.8m",
     "ticker": "RSE"
   },
   "RSG.L": {
@@ -11642,7 +11707,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T19:51:19.504948+00:00",
+    "last_updated": "2026-11-30T07:51:04.446855+00:00",
     "market_cap": "999491520",
     "market_cap_display": "\u00a3999.5m",
     "ticker": "SPI"
@@ -12869,6 +12934,19 @@
     "market_cap_display": "\u00a32.6m",
     "ticker": "TRUE"
   },
+  "TRY.L": {
+    "business_description": "",
+    "company_name": "TR Property Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:TRY.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-11-30T07:50:55.745737+00:00",
+    "market_cap": "926664896",
+    "market_cap_display": "\u00a3926.7m",
+    "ticker": "TRY"
+  },
   "TSCO.L": {
     "business_description": "Tesco PLC, together with its subsidiaries, operates as a grocery retailer in the United Kingdom, Republic of Ireland, the Czech Republic, Slovakia, and Hungary. The company offers grocery products through its stores, as\u2026",
     "company_name": "Tesco PLC",
@@ -13267,9 +13345,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T07:49:29.591844+00:00",
-    "market_cap": "39436656",
-    "market_cap_display": "\u00a339.4m",
+    "last_updated": "2026-11-30T07:51:07.495700+00:00",
+    "market_cap": "37062352",
+    "market_cap_display": "\u00a337.1m",
     "ticker": "VCP"
   },
   "VCT.L": {
@@ -13514,9 +13592,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T07:49:08.779216+00:00",
-    "market_cap": "921816192",
-    "market_cap_display": "\u00a3921.8m",
+    "last_updated": "2026-11-30T07:50:59.544345+00:00",
+    "market_cap": "656078784",
+    "market_cap_display": "\u00a3656.1m",
     "ticker": "VTY"
   },
   "VUL.L": {
@@ -13800,9 +13878,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:40.103887+00:00",
-    "market_cap": "77805824",
-    "market_cap_display": "\u00a377.8m",
+    "last_updated": "2026-11-30T07:51:01.992675+00:00",
+    "market_cap": "80568160",
+    "market_cap_display": "\u00a380.6m",
     "ticker": "WYN"
   },
   "XAR.L": {
@@ -13878,9 +13956,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:49.108336+00:00",
-    "market_cap": "8618608",
-    "market_cap_display": "\u00a38.6m",
+    "last_updated": "2026-11-30T07:51:10.529798+00:00",
+    "market_cap": "7110351",
+    "market_cap_display": "\u00a37.1m",
     "ticker": "XSG"
   },
   "XTR.L": {
