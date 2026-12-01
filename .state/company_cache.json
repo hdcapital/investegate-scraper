@@ -826,9 +826,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:53.458619+00:00",
-    "market_cap": "53784600",
-    "market_cap_display": "\u00a353.8m",
+    "last_updated": "2026-12-01T07:50:03.679322+00:00",
+    "market_cap": "52742400",
+    "market_cap_display": "\u00a352.7m",
     "ticker": "AIC"
   },
   "AIE.L": {
@@ -1834,15 +1834,15 @@
   },
   "BBOX.L": {
     "business_description": "",
-    "company_name": "Tritax Big Box REIT plc",
+    "company_name": "Tritax Big Box Ord",
     "currency": "GBp",
     "data_source": "yfinance:BBOX.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-07T18:52:25.055765+00:00",
-    "market_cap": "4145923584",
-    "market_cap_display": "\u00a34.15bn",
+    "last_updated": "2026-12-01T07:50:03.012626+00:00",
+    "market_cap": "4183986432",
+    "market_cap_display": "\u00a34.18bn",
     "ticker": "BBOX"
   },
   "BBSN.L": {
@@ -1883,6 +1883,19 @@
     "market_cap": "3447406",
     "market_cap_display": "\u00a33.4m",
     "ticker": "BEM"
+  },
+  "BEMO.L": {
+    "business_description": "",
+    "company_name": "Barings Emerging EMEA Opportunities Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:BEMO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-01T07:49:55.610367+00:00",
+    "market_cap": "96103968",
+    "market_cap_display": "\u00a396.1m",
+    "ticker": "BEMO"
   },
   "BEZ.L": {
     "business_description": "Beazley plc, through its subsidiaries, provides risk insurance and reinsurance solutions in the United States, the United Kingdom, and rest of Europe. The company operates through Cyber Risks, Digital, MAP Risks,\u2026",
@@ -5233,9 +5246,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-22T06:48:40.172282+00:00",
-    "market_cap": "390083328",
-    "market_cap_display": "\u00a3390.1m",
+    "last_updated": "2026-12-01T07:50:00.329025+00:00",
+    "market_cap": "376463104",
+    "market_cap_display": "\u00a3376.5m",
     "ticker": "FSFL"
   },
   "FSG.L": {
@@ -5727,9 +5740,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T06:48:41.995828+00:00",
-    "market_cap": "2098731392",
-    "market_cap_display": "\u00a32.10bn",
+    "last_updated": "2026-12-01T07:49:57.609385+00:00",
+    "market_cap": "2392506368",
+    "market_cap_display": "\u00a32.39bn",
     "ticker": "GNC"
   },
   "GNS.L": {
@@ -6104,9 +6117,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:49:03.677945+00:00",
-    "market_cap": "80263448",
-    "market_cap_display": "\u00a380.3m",
+    "last_updated": "2026-12-01T07:50:05.039825+00:00",
+    "market_cap": "64774012",
+    "market_cap_display": "\u00a364.8m",
     "ticker": "HEX"
   },
   "HFEL.L": {
@@ -6897,9 +6910,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:48:56.955524+00:00",
-    "market_cap": "4185921536",
-    "market_cap_display": "\u00a34.19bn",
+    "last_updated": "2026-12-01T07:50:04.356278+00:00",
+    "market_cap": "3984548096",
+    "market_cap_display": "\u00a33.98bn",
     "ticker": "ITH"
   },
   "ITIM.L": {
@@ -7339,9 +7352,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:47.837422+00:00",
-    "market_cap": "85386520",
-    "market_cap_display": "\u00a385.4m",
+    "last_updated": "2026-12-01T07:50:05.730001+00:00",
+    "market_cap": "74368920",
+    "market_cap_display": "\u00a374.4m",
     "ticker": "KEFI"
   },
   "KEN.L": {
@@ -7924,9 +7937,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:00.205088+00:00",
-    "market_cap": "12711945",
-    "market_cap_display": "\u00a312.7m",
+    "last_updated": "2026-12-01T07:50:00.995286+00:00",
+    "market_cap": "16274808",
+    "market_cap_display": "\u00a316.3m",
     "ticker": "MANO"
   },
   "MARS.L": {
@@ -8080,9 +8093,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-02T06:48:15.914055+00:00",
-    "market_cap": "113650352",
-    "market_cap_display": "\u00a3113.7m",
+    "last_updated": "2026-12-01T07:49:58.282224+00:00",
+    "market_cap": "118595864",
+    "market_cap_display": "\u00a3118.6m",
     "ticker": "MERC"
   },
   "MET.L": {
@@ -8370,6 +8383,19 @@
     "market_cap": "676176",
     "market_cap_display": "\u00a3676.2k",
     "ticker": "MODE"
+  },
+  "MORE.L": {
+    "business_description": "The Smarter Web Company Plc operates as a web design agency. It offers web design packages, logo designing, SEO, animation, custom development, web development, and online marketing services. The company is based in\u2026",
+    "company_name": "The Smarter Web Company Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:MORE.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-01T07:50:01.667011+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "MORE"
   },
   "MOTR.L": {
     "business_description": "Motorpoint Group Plc operates as an omnichannel vehicle retailer in the United Kingdom. It operates in two segments, Retail and Wholesale. The company offers new cars that are under six years old and have completed less\u2026",
@@ -9224,9 +9250,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T18:50:20.876107+00:00",
-    "market_cap": "263780288",
-    "market_cap_display": "\u00a3263.8m",
+    "last_updated": "2026-12-01T07:49:58.989613+00:00",
+    "market_cap": "257253760",
+    "market_cap_display": "\u00a3257.3m",
     "ticker": "OPT"
   },
   "OPTI.L": {
@@ -9744,9 +9770,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-27T07:48:43.246938+00:00",
-    "market_cap": "1741689472",
-    "market_cap_display": "\u00a31.74bn",
+    "last_updated": "2026-12-01T07:49:56.942269+00:00",
+    "market_cap": "2312638464",
+    "market_cap_display": "\u00a32.31bn",
     "ticker": "PNN"
   },
   "PNPL.L": {
@@ -9874,9 +9900,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:49:01.536388+00:00",
-    "market_cap": "8836615",
-    "market_cap_display": "\u00a38.8m",
+    "last_updated": "2026-12-01T07:50:02.335269+00:00",
+    "market_cap": "8943725",
+    "market_cap_display": "\u00a38.9m",
     "ticker": "PRD"
   },
   "PREM.L": {
@@ -13371,9 +13397,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:49:02.232124+00:00",
-    "market_cap": "814061952",
-    "market_cap_display": "\u00a3814.1m",
+    "last_updated": "2026-12-01T07:49:56.277582+00:00",
+    "market_cap": "787914432",
+    "market_cap_display": "\u00a3787.9m",
     "ticker": "VCT"
   },
   "VEL.L": {
@@ -13479,6 +13505,19 @@
     "market_cap": "1029588224",
     "market_cap_display": "\u00a31.03bn",
     "ticker": "VLX"
+  },
+  "VNET.L": {
+    "business_description": "Vianet Group plc provides smart, cloud-based, and Internet of Things solutions to the hospitality, unattended retail vending, and remote asset management sectors in the United Kingdom, the rest of Europe, the United\u2026",
+    "company_name": "Vianet Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:VNET.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-01T07:49:59.660089+00:00",
+    "market_cap": "22882258",
+    "market_cap_display": "\u00a322.9m",
+    "ticker": "VNET"
   },
   "VNH.L": {
     "business_description": "VietNam Holding Limited is a closed ended equity mutual fund launched and managed by Vietnam Holding Asset Management Ltd. The fund invests in the public equity markets of Vietnam. It seeks to invest in stocks of\u2026",
