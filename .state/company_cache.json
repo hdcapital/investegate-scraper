@@ -150,7 +150,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T19:50:17.466826+00:00",
+    "last_updated": "2026-12-01T19:56:27.449412+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "3CNE"
@@ -4661,9 +4661,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T19:49:43.693647+00:00",
-    "market_cap": "3002836480",
-    "market_cap_display": "\u00a33.00bn",
+    "last_updated": "2026-12-01T19:56:28.395090+00:00",
+    "market_cap": "3009938176",
+    "market_cap_display": "\u00a33.01bn",
     "ticker": "ENT"
   },
   "ENW.L": {
@@ -5745,6 +5745,19 @@
     "market_cap_display": "\u00a32.39bn",
     "ticker": "GNC"
   },
+  "GNIP.L": {
+    "business_description": "GenIP plc provides technology solutions using generative artificial intelligence. It offers InventionEvaluator that offers bespoke enhanced research reports assessing market potential for new technological innovations;\u2026",
+    "company_name": "GenIP plc",
+    "currency": "GBp",
+    "data_source": "yfinance:GNIP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-01T19:56:23.118955+00:00",
+    "market_cap": "599660",
+    "market_cap_display": "\u00a3599.7k",
+    "ticker": "GNIP"
+  },
   "GNS.L": {
     "business_description": "Genus plc produces and sells animal genetics to farmers in North America, Latin America, the United Kingdom, the rest of Europe, the Middle East, Russia, Africa, and Asia. The company operates through three segments:\u2026",
     "company_name": "Genus plc",
@@ -6000,7 +6013,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T06:48:41.345162+00:00",
+    "last_updated": "2026-12-01T19:56:23.916458+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "HAYD"
@@ -8691,7 +8704,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T19:51:22.975663+00:00",
+    "last_updated": "2026-12-01T19:56:30.808977+00:00",
     "market_cap": "3075635456",
     "market_cap_display": "$3.08bn",
     "ticker": "MYSE"
@@ -10498,9 +10511,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T06:48:14.644654+00:00",
-    "market_cap": "113798479872",
-    "market_cap_display": "\u00a3113.80bn",
+    "last_updated": "2026-12-01T19:56:26.588469+00:00",
+    "market_cap": "96988037120",
+    "market_cap_display": "\u00a396.99bn",
     "ticker": "RIO"
   },
   "RKH.L": {
@@ -11139,6 +11152,19 @@
     "market_cap": "9184400384",
     "market_cap_display": "\u00a39.18bn",
     "ticker": "SDR"
+  },
+  "SDV.L": {
+    "business_description": "",
+    "company_name": "Chelverton UK Dividend Trust Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:SDV.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-01T19:56:22.296217+00:00",
+    "market_cap": "31710626",
+    "market_cap_display": "\u00a331.7m",
+    "ticker": "SDV"
   },
   "SDY.L": {
     "business_description": "Speedy Hire Plc, together with its subsidiaries, provides tools, equipment and specialist services to the construction, infrastructure, industrial, utilities, and energy sectors in the United Kingdom and Ireland. The\u2026",
@@ -13046,7 +13072,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:50:00.155507+00:00",
+    "last_updated": "2026-12-01T19:56:24.858965+00:00",
     "market_cap": "14155543552",
     "market_cap_display": "$14.16bn",
     "ticker": "TTST"
