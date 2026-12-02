@@ -51,6 +51,19 @@
     "market_cap_display": "",
     "ticker": "14MD"
   },
+  "15UB.L": {
+    "business_description": "",
+    "company_name": "Morgan Stanley B.V.",
+    "currency": "GBP",
+    "data_source": "yfinance:15UB.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T19:50:58.886878+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "15UB"
+  },
   "17TZ.L": {
     "business_description": "",
     "company_name": "Royal Bank of Canada 0% SNR NTS 19/03/2043 CAD200000 '10501'",
@@ -540,9 +553,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:48:55.451244+00:00",
-    "market_cap": "4208717568",
-    "market_cap_display": "\u00a34.21bn",
+    "last_updated": "2026-12-02T19:51:00.295826+00:00",
+    "market_cap": "4197972480",
+    "market_cap_display": "\u00a34.20bn",
     "ticker": "ABDN"
   },
   "ABDP.L": {
@@ -1788,9 +1801,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:16.823831+00:00",
-    "market_cap": "182635536",
-    "market_cap_display": "\u00a3182.6m",
+    "last_updated": "2026-12-02T19:50:58.196333+00:00",
+    "market_cap": "182361312",
+    "market_cap_display": "\u00a3182.4m",
     "ticker": "BASC"
   },
   "BATS.L": {
@@ -6013,9 +6026,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-01T18:54:26.230992+00:00",
-    "market_cap": "655203648",
-    "market_cap_display": "\u00a3655.2m",
+    "last_updated": "2026-12-02T19:50:53.975903+00:00",
+    "market_cap": "621968192",
+    "market_cap_display": "\u00a3622.0m",
     "ticker": "HAN"
   },
   "HAYD.L": {
@@ -6234,9 +6247,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:38.724877+00:00",
-    "market_cap": "212386080",
-    "market_cap_display": "\u00a3212.4m",
+    "last_updated": "2026-12-02T19:50:59.615818+00:00",
+    "market_cap": "220904240",
+    "market_cap_display": "\u00a3220.9m",
     "ticker": "HLCL"
   },
   "HLMA.L": {
@@ -6615,6 +6628,19 @@
     "market_cap": "115516120",
     "market_cap_display": "\u00a3115.5m",
     "ticker": "IGC"
+  },
+  "IGET.L": {
+    "business_description": "",
+    "company_name": "Invesco Global Equity Income Trust ord",
+    "currency": "GBp",
+    "data_source": "yfinance:IGET.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T19:51:04.842021+00:00",
+    "market_cap": "552927872",
+    "market_cap_display": "\u00a3552.9m",
+    "ticker": "IGET"
   },
   "IGG.L": {
     "business_description": "IG Group Holdings plc, a fintech company, engages in the online trading and investments business in the United Kingdom, Ireland, the Asia-Pacific, the Middle East, the United States, Europe, and institutional and\u2026",
@@ -7326,9 +7352,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T19:50:52.539010+00:00",
-    "market_cap": "200738256",
-    "market_cap_display": "\u00a3200.7m",
+    "last_updated": "2026-12-02T19:51:06.904069+00:00",
+    "market_cap": "208207584",
+    "market_cap_display": "\u00a3208.2m",
     "ticker": "JUSC"
   },
   "KAP.L": {
@@ -8834,9 +8860,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-15T06:49:27.887828+00:00",
-    "market_cap": "4524637",
-    "market_cap_display": "\u00a34.5m",
+    "last_updated": "2026-12-02T19:50:54.683738+00:00",
+    "market_cap": "4607507",
+    "market_cap_display": "\u00a34.6m",
     "ticker": "NBB"
   },
   "NBS.L": {
@@ -9497,9 +9523,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T19:50:25.901329+00:00",
-    "market_cap": "504666240",
-    "market_cap_display": "\u00a3504.7m",
+    "last_updated": "2026-12-02T19:51:04.143555+00:00",
+    "market_cap": "520858752",
+    "market_cap_display": "\u00a3520.9m",
     "ticker": "PCGH"
   },
   "PCIP.L": {
@@ -11109,9 +11135,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:12.702488+00:00",
-    "market_cap": "44282476",
-    "market_cap_display": "\u00a344.3m",
+    "last_updated": "2026-12-02T19:50:57.506652+00:00",
+    "market_cap": "32894040",
+    "market_cap_display": "\u00a332.9m",
     "ticker": "SCGL"
   },
   "SCLP.L": {
@@ -11169,14 +11195,14 @@
   "SDIC.L": {
     "business_description": "",
     "company_name": "SDIC Power Holdings Co., Ltd",
-    "currency": "CNY",
+    "currency": "USD",
     "data_source": "yfinance:SDIC.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
-    "exchange": "YHD",
-    "last_updated": "2026-10-08T18:50:14.046766+00:00",
-    "market_cap": "",
-    "market_cap_display": "",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T19:50:56.826906+00:00",
+    "market_cap": "16008988672",
+    "market_cap_display": "$16.01bn",
     "ticker": "SDIC"
   },
   "SDLF.L": {
@@ -11811,9 +11837,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:00.349482+00:00",
-    "market_cap": "645957",
-    "market_cap_display": "\u00a3646.0k",
+    "last_updated": "2026-12-02T19:51:07.608109+00:00",
+    "market_cap": "452170",
+    "market_cap_display": "\u00a3452.2k",
     "ticker": "SPDI"
   },
   "SPEC.L": {
@@ -13410,9 +13436,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T19:50:27.618109+00:00",
-    "market_cap": "191653936",
-    "market_cap_display": "\u00a3191.7m",
+    "last_updated": "2026-12-02T19:51:06.220263+00:00",
+    "market_cap": "182613648",
+    "market_cap_display": "\u00a3182.6m",
     "ticker": "UTL"
   },
   "UU.L": {
@@ -14047,7 +14073,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T19:50:37.764873+00:00",
+    "last_updated": "2026-12-02T19:50:55.391238+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "XGDU"
