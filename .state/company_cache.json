@@ -1586,16 +1586,16 @@
     "ticker": "AURR"
   },
   "AUSC.L": {
-    "business_description": "",
-    "company_name": "Aberdeen UK Smaller Cos Growth Trust plc",
+    "business_description": "Aberdeen UK Smaller Companies Growth Trust plc is a closed-ended equity mutual fund launched by Standard Life Investments Limited. The fund is managed by Standard Life Investments (Corporate Funds) Limited. It invests\u2026",
+    "company_name": "Aberdeen UK Smaller Companies Growth Trust plc",
     "currency": "GBp",
     "data_source": "yfinance:AUSC.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:56.422677+00:00",
-    "market_cap": "219477952",
-    "market_cap_display": "\u00a3219.5m",
+    "last_updated": "2026-12-02T07:48:08.906086+00:00",
+    "market_cap": "217338800",
+    "market_cap_display": "\u00a3217.3m",
     "ticker": "AUSC"
   },
   "AUTO.L": {
@@ -2061,9 +2061,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-11T18:50:25.980054+00:00",
-    "market_cap": "2993346560",
-    "market_cap_display": "\u00a32.99bn",
+    "last_updated": "2026-12-02T07:48:04.411214+00:00",
+    "market_cap": "2953240832",
+    "market_cap_display": "\u00a32.95bn",
     "ticker": "BKG"
   },
   "BKS.L": {
@@ -2274,6 +2274,19 @@
     "market_cap_display": "\u00a38.4m",
     "ticker": "BOW"
   },
+  "BOWL.L": {
+    "business_description": "Hollywood Bowl Group plc operates ten-pin bowling and mini-golf centers in the United Kingdom and Canada. The company also supplies and installs bowling equipment. It operates centers under the Hollywood Bowl and\u2026",
+    "company_name": "Hollywood Bowl Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:BOWL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:47:57.249446+00:00",
+    "market_cap": "489838720",
+    "market_cap_display": "\u00a3489.8m",
+    "ticker": "BOWL"
+  },
   "BOY.L": {
     "business_description": "Bodycote plc provides heat treatment and thermal processing services worldwide. It operates in Specialist Technologies and Precision Heat Treatment divisions. The company offers heat treatment services, including\u2026",
     "company_name": "Bodycote plc",
@@ -2477,9 +2490,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:05.761043+00:00",
-    "market_cap": "182707136",
-    "market_cap_display": "\u00a3182.7m",
+    "last_updated": "2026-12-02T07:48:05.055506+00:00",
+    "market_cap": "186749312",
+    "market_cap_display": "\u00a3186.7m",
     "ticker": "BTG"
   },
   "BTRW.L": {
@@ -4141,9 +4154,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:50:05.684909+00:00",
-    "market_cap": "724796224",
-    "market_cap_display": "\u00a3724.8m",
+    "last_updated": "2026-12-02T07:48:01.152037+00:00",
+    "market_cap": "756518016",
+    "market_cap_display": "\u00a3756.5m",
     "ticker": "DSCV"
   },
   "DSG.L": {
@@ -4752,9 +4765,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-18T18:49:13.185752+00:00",
-    "market_cap": "182526192",
-    "market_cap_display": "\u00a3182.5m",
+    "last_updated": "2026-12-02T07:47:59.227084+00:00",
+    "market_cap": "212909728",
+    "market_cap_display": "\u00a3212.9m",
     "ticker": "EVOK"
   },
   "EVPL.L": {
@@ -4869,9 +4882,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:14.365333+00:00",
-    "market_cap": "4854167",
-    "market_cap_display": "\u00a34.9m",
+    "last_updated": "2026-12-02T07:48:07.618397+00:00",
+    "market_cap": "8595921",
+    "market_cap_display": "\u00a38.6m",
     "ticker": "FADL"
   },
   "FAN.L": {
@@ -7274,9 +7287,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-08T06:48:25.803773+00:00",
-    "market_cap": "519128704",
-    "market_cap_display": "\u00a3519.1m",
+    "last_updated": "2026-12-02T07:48:03.105177+00:00",
+    "market_cap": "520999648",
+    "market_cap_display": "\u00a3521.0m",
     "ticker": "JSG"
   },
   "JTC.L": {
@@ -8561,9 +8574,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-09T18:50:13.992536+00:00",
-    "market_cap": "263066208",
-    "market_cap_display": "\u00a3263.1m",
+    "last_updated": "2026-12-02T07:48:03.767468+00:00",
+    "market_cap": "259073696",
+    "market_cap_display": "\u00a3259.1m",
     "ticker": "MSI"
   },
   "MTC.L": {
@@ -8669,6 +8682,19 @@
     "market_cap": "920072832",
     "market_cap_display": "\u00a3920.1m",
     "ticker": "MUT"
+  },
+  "MVCT.L": {
+    "business_description": "",
+    "company_name": "Molten Ventures VCT Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:MVCT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:47:58.580751+00:00",
+    "market_cap": "116997672",
+    "market_cap_display": "\u00a3117.0m",
+    "ticker": "MVCT"
   },
   "MVI.L": {
     "business_description": "Marwyn Value Investors Limited is a private equity and venture capital fund specializing in investments in early-stage, growth capital, bridge, PIPE, buyout, industry consolidation, and acquisition-led growth strategies\u2026",
@@ -8877,6 +8903,19 @@
     "market_cap": "11594470",
     "market_cap_display": "\u00a311.6m",
     "ticker": "NEO"
+  },
+  "NESF.L": {
+    "business_description": "NextEnergy Solar Fund Limited specializes in investments in operational solar photovoltaic (PV) assets. The fund intends primarily to acquire operating assets, but may invest in assets that are under development, that\u2026",
+    "company_name": "NextEnergy Solar Fund Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:NESF.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:48:01.793772+00:00",
+    "market_cap": "287600032",
+    "market_cap_display": "\u00a3287.6m",
+    "ticker": "NESF"
   },
   "NET.L": {
     "business_description": "Netcall plc engages in the design, development, sale, and support of software products and services in the United Kingdom. The company offers Liberty Create, a low-code development platform for design, create, and\u2026",
@@ -9774,6 +9813,19 @@
     "market_cap": "26130712",
     "market_cap_display": "\u00a326.1m",
     "ticker": "PMP"
+  },
+  "PNL.L": {
+    "business_description": "",
+    "company_name": "Personal Assets Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:PNL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:48:05.693407+00:00",
+    "market_cap": "1700796032",
+    "market_cap_display": "\u00a31.70bn",
+    "ticker": "PNL"
   },
   "PNN.L": {
     "business_description": "Pennon Group Plc provides water and wastewater services in the United Kingdom. The company operates through two segments, Water and Non-Household Retail. It is also involved in renewable energy generation activities, as\u2026",
@@ -11140,6 +11192,19 @@
     "market_cap_display": "\u00a38.60bn",
     "ticker": "SDLF"
   },
+  "SDP.L": {
+    "business_description": "",
+    "company_name": "Schroder AsiaPacific Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:SDP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:47:57.913148+00:00",
+    "market_cap": "921576064",
+    "market_cap_display": "\u00a3921.6m",
+    "ticker": "SDP"
+  },
   "SDR.L": {
     "business_description": "Schroders plc is a publicly owned investment manager. The firm also provides advisory and consultancy services. It provides its services to financial institutions, high net worth clients, large corporate, local\u2026",
     "company_name": "Schroders plc",
@@ -11226,9 +11291,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:38.270904+00:00",
-    "market_cap": "6801048",
-    "market_cap_display": "\u00a36.8m",
+    "last_updated": "2026-12-02T07:48:09.589019+00:00",
+    "market_cap": "7584297",
+    "market_cap_display": "\u00a37.6m",
     "ticker": "SEEN"
   },
   "SEI.L": {
@@ -11668,9 +11733,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:49.898189+00:00",
-    "market_cap": "103379160",
-    "market_cap_display": "\u00a3103.4m",
+    "last_updated": "2026-12-02T07:48:00.505733+00:00",
+    "market_cap": "118188288",
+    "market_cap_display": "\u00a3118.2m",
     "ticker": "SOLI"
   },
   "SOM.L": {
@@ -12422,9 +12487,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:49:02.181252+00:00",
-    "market_cap": "3545790",
-    "market_cap_display": "\u00a33.5m",
+    "last_updated": "2026-12-02T07:48:02.433941+00:00",
+    "market_cap": "3330894",
+    "market_cap_display": "\u00a33.3m",
     "ticker": "TCF"
   },
   "TEK.L": {
@@ -13020,9 +13085,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-30T07:48:09.643373+00:00",
-    "market_cap": "32902469632",
-    "market_cap_display": "\u00a332.90bn",
+    "last_updated": "2026-12-02T07:48:06.335791+00:00",
+    "market_cap": "33292621824",
+    "market_cap_display": "\u00a333.29bn",
     "ticker": "TSCO"
   },
   "TST.L": {
@@ -13163,9 +13228,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T07:49:54.078764+00:00",
-    "market_cap": "5611324",
-    "market_cap_display": "\u00a35.6m",
+    "last_updated": "2026-12-02T07:48:08.261365+00:00",
+    "market_cap": "5020659",
+    "market_cap_display": "\u00a35.0m",
     "ticker": "UFO"
   },
   "UJO.L": {
@@ -14060,9 +14125,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-27T07:48:45.174853+00:00",
-    "market_cap": "1299196160",
-    "market_cap_display": "\u00a31.30bn",
+    "last_updated": "2026-12-02T07:47:56.566917+00:00",
+    "market_cap": "1285374976",
+    "market_cap_display": "\u00a31.29bn",
     "ticker": "YCA"
   },
   "YNGA.L": {
@@ -14155,6 +14220,19 @@
     "market_cap": "30531254",
     "market_cap_display": "\u00a330.5m",
     "ticker": "ZEN"
+  },
+  "ZIG.L": {
+    "business_description": "Zigup Plc engages in the provision of mobility solutions to business and personal customers in the United Kingdom, Spain, and Ireland. It operates through the three reportable segments: UK&I Rental, Spain Rental, and\u2026",
+    "company_name": "Zigup Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:ZIG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-02T07:47:59.870196+00:00",
+    "market_cap": "1002899392",
+    "market_cap_display": "\u00a31.00bn",
+    "ticker": "ZIG"
   },
   "ZIN.L": {
     "business_description": "Zinc Media Group plc, together with its subsidiaries, produces television and cross-platform content in the United Kingdom and internationally. The company operates through Television and Content Production segments. It\u2026",
