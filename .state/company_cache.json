@@ -324,6 +324,19 @@
     "market_cap_display": "",
     "ticker": "61DH"
   },
+  "61JF.L": {
+    "business_description": "",
+    "company_name": "Places for People Homes Limited 3.05% SNR EMTN 14/06/40 JPY500000000'001",
+    "currency": "JPY",
+    "data_source": "yfinance:61JF.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T20:02:41.155244+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "61JF"
+  },
   "69TM.L": {
     "business_description": "",
     "company_name": "Abu Dhabi National Energy Company PJSC SR GLBL 144A 36",
@@ -2334,9 +2347,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-30T07:48:02.283048+00:00",
-    "market_cap": "96476495872",
-    "market_cap_display": "\u00a396.48bn",
+    "last_updated": "2026-12-03T20:02:43.498686+00:00",
+    "market_cap": "88012103680",
+    "market_cap_display": "\u00a388.01bn",
     "ticker": "BP"
   },
   "BPCP.L": {
@@ -3586,6 +3599,19 @@
     "market_cap": "37756060",
     "market_cap_display": "\u00a337.8m",
     "ticker": "CRCL"
+  },
+  "CRDA.L": {
+    "business_description": "Croda International Plc engages in the consumer care, life science, and industrial specialty businesses in Europe, the Middle East, Africa, North America, Asia, and Latin America. The company offers consumer care\u2026",
+    "company_name": "Croda International Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:CRDA.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T20:02:41.936859+00:00",
+    "market_cap": "5602036224",
+    "market_cap_display": "\u00a35.60bn",
+    "ticker": "CRDA"
   },
   "CRE.L": {
     "business_description": "Conduit Holdings Limited, through its subsidiary, provides reinsurance products and services in the United States, Europe, and worldwide. It operates in three divisions: Property, Casualty, and Specialty. The company\u2026",
@@ -6949,9 +6975,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:54.193917+00:00",
-    "market_cap": "11836616704",
-    "market_cap_display": "\u00a311.84bn",
+    "last_updated": "2026-12-03T20:02:42.764084+00:00",
+    "market_cap": "12710460416",
+    "market_cap_display": "\u00a312.71bn",
     "ticker": "IPC"
   },
   "IPO.L": {
@@ -7716,9 +7742,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T07:49:09.453618+00:00",
-    "market_cap": "87937616",
-    "market_cap_display": "\u00a387.9m",
+    "last_updated": "2026-12-03T20:02:44.249652+00:00",
+    "market_cap": "92075856",
+    "market_cap_display": "\u00a392.1m",
     "ticker": "LDG"
   },
   "LEND.L": {
@@ -10516,6 +10542,19 @@
     "market_cap_display": "\u00a31.1m",
     "ticker": "RDT"
   },
+  "REAT.L": {
+    "business_description": "REACT Group PLC provides drainage, plumbing and pump, cleaning, decontamination, and hygiene services in the United Kingdom. The company is involved in contracted commercial cleaning, commercial window cleaning, and\u2026",
+    "company_name": "REACT Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:REAT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T20:02:40.413623+00:00",
+    "market_cap": "10281925",
+    "market_cap_display": "\u00a310.3m",
+    "ticker": "REAT"
+  },
   "REC.L": {
     "business_description": "Record plc, through its subsidiaries, provides currency and asset management services in the United Kingdom, North America, Switzerland, rest of Europe, Australia, and internationally. The company operates in two\u2026",
     "company_name": "Record plc",
@@ -12695,9 +12734,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T19:50:18.795190+00:00",
-    "market_cap": "677426368",
-    "market_cap_display": "\u00a3677.4m",
+    "last_updated": "2026-12-03T20:02:44.982199+00:00",
+    "market_cap": "729536128",
+    "market_cap_display": "\u00a3729.5m",
     "ticker": "TGA"
   },
   "TGP.L": {
