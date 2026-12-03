@@ -891,9 +891,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:49:11.206196+00:00",
-    "market_cap": "2301209856",
-    "market_cap_display": "\u00a32.30bn",
+    "last_updated": "2026-12-03T07:49:15.623447+00:00",
+    "market_cap": "2257074688",
+    "market_cap_display": "\u00a32.26bn",
     "ticker": "AJB"
   },
   "AJOT.L": {
@@ -1883,6 +1883,19 @@
     "market_cap": "4047450368",
     "market_cap_display": "\u00a34.05bn",
     "ticker": "BBY"
+  },
+  "BCG.L": {
+    "business_description": "Baltic Classifieds Group PLC operates online classifieds portals for automotive, real estate, jobs and services, and general merchandise in Estonia, Latvia, and Lithuania. It operates online classifieds portals for\u2026",
+    "company_name": "Baltic Classifieds Group PLC",
+    "currency": "EUR",
+    "data_source": "yfinance:BCG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:19.032762+00:00",
+    "market_cap": "989152640",
+    "market_cap_display": "\u20ac989.2m",
+    "ticker": "BCG"
   },
   "BEM.L": {
     "business_description": "Beowulf Mining plc engages in the acquisition, exploration, and evaluation of natural resource assets in Sweden, Finland, and Kosovo. It explores for iron ore, base precious metals, lead, zinc, gold, copper, silver,\u2026",
@@ -2932,9 +2945,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-23T06:48:26.180580+00:00",
-    "market_cap": "78901184",
-    "market_cap_display": "\u00a378.9m",
+    "last_updated": "2026-12-03T07:49:20.961632+00:00",
+    "market_cap": "79755456",
+    "market_cap_display": "\u00a379.8m",
     "ticker": "CDGP"
   },
   "CDL.L": {
@@ -3770,16 +3783,16 @@
     "ticker": "CTPE"
   },
   "CTUK.L": {
-    "business_description": "CT UK Capital And Income Investment Trust Plc is a closed-ended equity mutual fund launched and managed by F&C Investment Business Ltd. The fund invests in the public equity markets of the United Kingdom. It seeks to\u2026",
-    "company_name": "CT UK Capital And Income Investment Trust Plc",
+    "business_description": "",
+    "company_name": "CT Progressive Income PLC",
     "currency": "GBp",
     "data_source": "yfinance:CTUK.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-28T06:47:44.287528+00:00",
-    "market_cap": "333407104",
-    "market_cap_display": "\u00a3333.4m",
+    "last_updated": "2026-12-03T07:49:18.391220+00:00",
+    "market_cap": "334939680",
+    "market_cap_display": "\u00a3334.9m",
     "ticker": "CTUK"
   },
   "CTY.L": {
@@ -4197,6 +4210,19 @@
     "market_cap": "11937276",
     "market_cap_display": "\u00a311.9m",
     "ticker": "DSW"
+  },
+  "DUKE.L": {
+    "business_description": "Duke Capital Limited is a private equity firm specializing in Management Buyouts, buy-and-build strategies, mid-market, minority buyouts, restructuring investments & royalty financing in small and medium size\u2026",
+    "company_name": "Duke Capital Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:DUKE.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:17.050195+00:00",
+    "market_cap": "105995888",
+    "market_cap_display": "\u00a3106.0m",
+    "ticker": "DUKE"
   },
   "DXRX.L": {
     "business_description": "Diaceutics PLC, a diagnostic commercialization company, provides data, data analytics, and implementation services for pharma and biotech companies. The company offers DXRX, a diagnostic commercialization platform for\u2026",
@@ -4882,9 +4908,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:24.040192+00:00",
-    "market_cap": "7196520",
-    "market_cap_display": "\u00a37.2m",
+    "last_updated": "2026-12-03T07:49:20.315142+00:00",
+    "market_cap": "5006275",
+    "market_cap_display": "\u00a35.0m",
     "ticker": "FAB"
   },
   "FADL.L": {
@@ -5342,6 +5368,19 @@
     "market_cap_display": "\u00a32.9m",
     "ticker": "FUM"
   },
+  "FUTR.L": {
+    "business_description": "Future plc, together with its subsidiaries, publishes and distributes content for technology, gaming, sports, fashion, beauty, homes, wealth, and knowledge sectors in the United States and the United Kingdom. It\u2026",
+    "company_name": "Future plc",
+    "currency": "GBp",
+    "data_source": "yfinance:FUTR.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:13.041009+00:00",
+    "market_cap": "244913936",
+    "market_cap_display": "\u00a3244.9m",
+    "ticker": "FUTR"
+  },
   "FVA.L": {
     "business_description": "Fevara plc engages in the agriculture business in the United Kingdom and internationally. The company develops, manufactures, and sells research-proven supplements, including feed licks, blocks, bagged minerals, and\u2026",
     "company_name": "Fevara plc",
@@ -5350,9 +5389,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:26.434254+00:00",
-    "market_cap": "72510968",
-    "market_cap_display": "\u00a372.5m",
+    "last_updated": "2026-12-03T07:49:12.365304+00:00",
+    "market_cap": "72880280",
+    "market_cap_display": "\u00a372.9m",
     "ticker": "FVA"
   },
   "FXPO.L": {
@@ -5363,9 +5402,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-25T06:47:36.956062+00:00",
-    "market_cap": "297274240",
-    "market_cap_display": "\u00a3297.3m",
+    "last_updated": "2026-12-03T07:49:22.984422+00:00",
+    "market_cap": "295000448",
+    "market_cap_display": "\u00a3295.0m",
     "ticker": "FXPO"
   },
   "G4M.L": {
@@ -5887,6 +5926,19 @@
     "market_cap": "671978",
     "market_cap_display": "\u00a3672.0k",
     "ticker": "GSC"
+  },
+  "GSCU.L": {
+    "business_description": "Great Southern Copper PLC, together with its subsidiaries, engages in the exploration and evaluation of mineral properties in Chile. It explores for gold, silver, and copper deposits. The company holds option to own\u2026",
+    "company_name": "Great Southern Copper PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:GSCU.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:17.747910+00:00",
+    "market_cap": "14970501",
+    "market_cap_display": "\u00a315.0m",
+    "ticker": "GSCU"
   },
   "GSF.L": {
     "business_description": "",
@@ -6793,9 +6845,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-06T06:48:18.499112+00:00",
-    "market_cap": "10766487552",
-    "market_cap_display": "\u00a310.77bn",
+    "last_updated": "2026-12-03T07:49:19.672605+00:00",
+    "market_cap": "11933983744",
+    "market_cap_display": "\u00a311.93bn",
     "ticker": "INF"
   },
   "ING.L": {
@@ -7625,9 +7677,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T19:52:02.555550+00:00",
-    "market_cap": "14400321",
-    "market_cap_display": "\u00a314.4m",
+    "last_updated": "2026-12-03T07:49:14.328641+00:00",
+    "market_cap": "14575224",
+    "market_cap_display": "\u00a314.6m",
     "ticker": "KZG"
   },
   "LAND.L": {
@@ -8405,9 +8457,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-30T19:52:04.246306+00:00",
-    "market_cap": "8710092",
-    "market_cap_display": "\u00a38.7m",
+    "last_updated": "2026-12-03T07:49:21.672829+00:00",
+    "market_cap": "7097111",
+    "market_cap_display": "\u00a37.1m",
     "ticker": "MNTL"
   },
   "MNTN.L": {
@@ -9827,6 +9879,19 @@
     "market_cap_display": "\u00a319.7m",
     "ticker": "PMG"
   },
+  "PMI.L": {
+    "business_description": "Premier Miton Group plc is a publicly owned investment manager. The firm invests in public equity and fixed income markets across the globe. Premier Miton Group plc was formerly known as Premier Asset Management Group\u2026",
+    "company_name": "Premier Miton Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:PMI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:14.973050+00:00",
+    "market_cap": "45708840",
+    "market_cap_display": "\u00a345.7m",
+    "ticker": "PMI"
+  },
   "PMP.L": {
     "business_description": "Portmeirion Group PLC, together with its subsidiaries, manufactures, markets, and distributes ceramics, home fragrances, and associated homeware products in the United Kingdom, South Korea, North America, and\u2026",
     "company_name": "Portmeirion Group PLC",
@@ -11152,6 +11217,19 @@
     "market_cap": "107177336",
     "market_cap_display": "\u00a3107.2m",
     "ticker": "SCLP"
+  },
+  "SCP.L": {
+    "business_description": "",
+    "company_name": "Schroder UK Mid Cap Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:SCP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:13.688211+00:00",
+    "market_cap": "158087936",
+    "market_cap_display": "\u00a3158.1m",
+    "ticker": "SCP"
   },
   "SCT.L": {
     "business_description": "Softcat plc operates as a value-added IT reseller and IT infrastructure solutions provider in the United Kingdom. The company advices, procures, designs, implements, and manages technology, such as hybrid\u2026",
@@ -12695,9 +12773,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-22T06:48:28.731162+00:00",
-    "market_cap": "699627776",
-    "market_cap_display": "\u00a3699.6m",
+    "last_updated": "2026-12-03T07:49:22.316408+00:00",
+    "market_cap": "728158720",
+    "market_cap_display": "\u00a3728.2m",
     "ticker": "THRL"
   },
   "THRU.L": {
@@ -13362,6 +13440,19 @@
     "market_cap": "54990704",
     "market_cap_display": "\u00a355.0m",
     "ticker": "UPL"
+  },
+  "UPLL.L": {
+    "business_description": "",
+    "company_name": "UPL Limited",
+    "currency": "USD",
+    "data_source": "yfinance:UPLL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-03T07:49:23.622029+00:00",
+    "market_cap": "7290575872",
+    "market_cap_display": "$7.29bn",
+    "ticker": "UPLL"
   },
   "UPR.L": {
     "business_description": "Uniphar plc, together with its subsidiaries, operates as a diversified healthcare services company in the Republic of Ireland, the United Kingdom, the Netherlands, and internationally. It operates through three\u2026",
