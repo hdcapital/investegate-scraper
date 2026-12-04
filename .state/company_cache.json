@@ -2594,9 +2594,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-24T18:51:06.041948+00:00",
-    "market_cap": "38258964",
-    "market_cap_display": "\u00a338.3m",
+    "last_updated": "2026-12-04T07:48:40.776323+00:00",
+    "market_cap": "28022564",
+    "market_cap_display": "\u00a328.0m",
     "ticker": "BVC"
   },
   "BVT.L": {
@@ -3283,9 +3283,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-12T07:50:13.810718+00:00",
-    "market_cap": "306944384",
-    "market_cap_display": "\u00a3306.9m",
+    "last_updated": "2026-12-04T07:48:40.084600+00:00",
+    "market_cap": "251356032",
+    "market_cap_display": "\u00a3251.4m",
     "ticker": "CMCL"
   },
   "CMCX.L": {
@@ -8444,9 +8444,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T19:51:20.914574+00:00",
-    "market_cap": "136448768",
-    "market_cap_display": "\u00a3136.4m",
+    "last_updated": "2026-12-04T07:48:38.061682+00:00",
+    "market_cap": "105260480",
+    "market_cap_display": "\u00a3105.3m",
     "ticker": "MKA"
   },
   "MNKS.L": {
@@ -11512,9 +11512,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-12T06:49:03.214492+00:00",
-    "market_cap": "76216632",
-    "market_cap_display": "\u00a376.2m",
+    "last_updated": "2026-12-04T07:48:36.714532+00:00",
+    "market_cap": "70697496",
+    "market_cap_display": "\u00a370.7m",
     "ticker": "SERE"
   },
   "SF22.L": {
@@ -13337,6 +13337,19 @@
     "market_cap_display": "\u00a35.7m",
     "ticker": "TYM"
   },
+  "UAV.L": {
+    "business_description": "",
+    "company_name": "Unicorn AIM VCT Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:UAV.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-04T07:48:37.411392+00:00",
+    "market_cap": "171111072",
+    "market_cap_display": "\u00a3171.1m",
+    "ticker": "UAV"
+  },
   "UBLS.L": {
     "business_description": "",
     "company_name": "United Bank Limited",
@@ -13384,9 +13397,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:41.235634+00:00",
-    "market_cap": "4177127",
-    "market_cap_display": "\u00a34.2m",
+    "last_updated": "2026-12-04T07:48:38.746117+00:00",
+    "market_cap": "1978639",
+    "market_cap_display": "\u00a32.0m",
     "ticker": "UJO"
   },
   "UKR.L": {
