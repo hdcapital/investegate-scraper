@@ -644,9 +644,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T19:50:38.492837+00:00",
-    "market_cap": "341509216",
-    "market_cap_display": "\u00a3341.5m",
+    "last_updated": "2026-12-04T19:50:58.056768+00:00",
+    "market_cap": "348478784",
+    "market_cap_display": "\u00a3348.5m",
     "ticker": "ACG"
   },
   "ACSO.L": {
@@ -670,9 +670,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-16T06:48:52.861592+00:00",
-    "market_cap": "14121316",
-    "market_cap_display": "\u00a314.1m",
+    "last_updated": "2026-12-04T19:50:53.898078+00:00",
+    "market_cap": "7998401",
+    "market_cap_display": "\u00a38.0m",
     "ticker": "ADF"
   },
   "ADIG.L": {
@@ -3699,9 +3699,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:26.101857+00:00",
-    "market_cap": "356224864",
-    "market_cap_display": "\u00a3356.2m",
+    "last_updated": "2026-12-04T19:50:55.546561+00:00",
+    "market_cap": "393360256",
+    "market_cap_display": "\u00a3393.4m",
     "ticker": "CRW"
   },
   "CSN.L": {
@@ -5276,6 +5276,19 @@
     "market_cap": "23654896",
     "market_cap_display": "\u00a323.7m",
     "ticker": "FPO"
+  },
+  "FRAN.L": {
+    "business_description": "Franchise Brands plc, through its subsidiaries, engages in franchising and related activities in the United Kingdom, North America, and Europe. The company operates through six segments: Pirtek Europe, Water & Waste\u2026",
+    "company_name": "Franchise Brands plc",
+    "currency": "GBp",
+    "data_source": "yfinance:FRAN.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-04T19:50:57.242530+00:00",
+    "market_cap": "307488416",
+    "market_cap_display": "\u00a3307.5m",
+    "ticker": "FRAN"
   },
   "FRAS.L": {
     "business_description": "Frasers Group Plc, together with its subsidiaries, engages in the retail of sports and leisure clothing, footwear and equipment, and premium and luxury apparel through department stores, shops, and online. It operates\u2026",
@@ -8587,9 +8600,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-02T06:48:22.634011+00:00",
-    "market_cap": "5522846",
-    "market_cap_display": "\u00a35.5m",
+    "last_updated": "2026-12-04T19:50:58.871703+00:00",
+    "market_cap": "2761423",
+    "market_cap_display": "\u00a32.8m",
     "ticker": "MPL"
   },
   "MPO.L": {
@@ -9003,9 +9016,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:48:58.919049+00:00",
-    "market_cap": "11594470",
-    "market_cap_display": "\u00a311.6m",
+    "last_updated": "2026-12-04T19:50:53.023642+00:00",
+    "market_cap": "14531736",
+    "market_cap_display": "\u00a314.5m",
     "ticker": "NEO"
   },
   "NESF.L": {
@@ -10264,9 +10277,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T19:50:19.938713+00:00",
-    "market_cap": "1700373760",
-    "market_cap_display": "\u20ac1.70bn",
+    "last_updated": "2026-12-04T19:50:56.433466+00:00",
+    "market_cap": "1684024064",
+    "market_cap_display": "\u20ac1.68bn",
     "ticker": "PTSB"
   },
   "PULS.L": {
@@ -12890,9 +12903,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:52.725485+00:00",
-    "market_cap": "123171376",
-    "market_cap_display": "\u00a3123.2m",
+    "last_updated": "2026-12-04T19:50:54.734691+00:00",
+    "market_cap": "153623344",
+    "market_cap_display": "\u00a3153.6m",
     "ticker": "TLW"
   },
   "TMG.L": {
