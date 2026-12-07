@@ -1112,9 +1112,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:49:03.177379+00:00",
-    "market_cap": "615027776",
-    "market_cap_display": "\u00a3615.0m",
+    "last_updated": "2026-12-07T19:51:54.261980+00:00",
+    "market_cap": "618685504",
+    "market_cap_display": "\u00a3618.7m",
     "ticker": "AMS"
   },
   "ANG.L": {
@@ -1476,9 +1476,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T19:50:22.475971+00:00",
-    "market_cap": "490894048",
-    "market_cap_display": "\u00a3490.9m",
+    "last_updated": "2026-12-07T19:51:53.003561+00:00",
+    "market_cap": "492049568",
+    "market_cap_display": "\u00a3492.0m",
     "ticker": "AT"
   },
   "ATC.L": {
@@ -1502,9 +1502,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T07:49:36.245513+00:00",
-    "market_cap": "538365120",
-    "market_cap_display": "\u00a3538.4m",
+    "last_updated": "2026-12-07T19:51:59.455921+00:00",
+    "market_cap": "547923904",
+    "market_cap_display": "\u00a3547.9m",
     "ticker": "ATG"
   },
   "ATM.L": {
@@ -2906,9 +2906,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:20.576660+00:00",
-    "market_cap": "15905232896",
-    "market_cap_display": "\u00a315.91bn",
+    "last_updated": "2026-12-07T19:51:53.627318+00:00",
+    "market_cap": "17131274240",
+    "market_cap_display": "\u00a317.13bn",
     "ticker": "CCH"
   },
   "CCP.L": {
@@ -3413,9 +3413,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T19:51:39.905471+00:00",
-    "market_cap": "295263040",
-    "market_cap_display": "\u00a3295.3m",
+    "last_updated": "2026-12-07T19:51:57.530249+00:00",
+    "market_cap": "301442976",
+    "market_cap_display": "\u00a3301.4m",
     "ticker": "CNE"
   },
   "CNS.L": {
@@ -3920,9 +3920,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T19:50:13.252967+00:00",
-    "market_cap": "133767824",
-    "market_cap_display": "\u00a3133.8m",
+    "last_updated": "2026-12-07T19:51:58.168044+00:00",
+    "market_cap": "135384352",
+    "market_cap_display": "\u00a3135.4m",
     "ticker": "CYN"
   },
   "DAR.L": {
@@ -6468,9 +6468,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-13T19:50:56.746502+00:00",
-    "market_cap": "231511490560",
-    "market_cap_display": "\u00a3231.51bn",
+    "last_updated": "2026-12-07T19:51:58.791633+00:00",
+    "market_cap": "215358357504",
+    "market_cap_display": "\u00a3215.36bn",
     "ticker": "HSBA"
   },
   "HSD.L": {
@@ -12708,9 +12708,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T19:52:24.015853+00:00",
-    "market_cap": "2696235776",
-    "market_cap_display": "\u00a32.70bn",
+    "last_updated": "2026-12-07T19:51:52.374101+00:00",
+    "market_cap": "2650193664",
+    "market_cap_display": "\u00a32.65bn",
     "ticker": "TEM"
   },
   "TENG.L": {
@@ -13124,9 +13124,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T19:50:15.449378+00:00",
-    "market_cap": "214379904",
-    "market_cap_display": "\u00a3214.4m",
+    "last_updated": "2026-12-07T19:51:56.905768+00:00",
+    "market_cap": "218667504",
+    "market_cap_display": "\u00a3218.7m",
     "ticker": "TRB"
   },
   "TRCS.L": {
