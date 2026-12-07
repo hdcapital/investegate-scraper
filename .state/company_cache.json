@@ -891,9 +891,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:02.602408+00:00",
-    "market_cap": "55142504",
-    "market_cap_display": "\u00a355.1m",
+    "last_updated": "2026-12-07T07:49:01.553953+00:00",
+    "market_cap": "56752500",
+    "market_cap_display": "\u00a356.8m",
     "ticker": "AIRE"
   },
   "AJB.L": {
@@ -1624,6 +1624,19 @@
     "market_cap_display": "\u00a3217.3m",
     "ticker": "AUSC"
   },
+  "AUTG.L": {
+    "business_description": "Autins Group plc, an investment holding company, supplies noise vibration and harshness insulation materials. It offers Neptune, a nonwoven microfibre material suitable for automotive applications where acoustic\u2026",
+    "company_name": "Autins Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:AUTG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-07T07:49:04.731947+00:00",
+    "market_cap": "4040473",
+    "market_cap_display": "\u00a34.0m",
+    "ticker": "AUTG"
+  },
   "AUTO.L": {
     "business_description": "Autotrader Group plc operates an automotive platform in the United Kingdom. The company operates through Autotrader and Autorama segments. It provides vehicle advertisement on its websites for private sellers, as well\u2026",
     "company_name": "Autotrader Group plc",
@@ -2217,9 +2230,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:48:58.822757+00:00",
-    "market_cap": "543265728",
-    "market_cap_display": "\u00a3543.3m",
+    "last_updated": "2026-12-07T07:49:07.978900+00:00",
+    "market_cap": "506077920",
+    "market_cap_display": "\u00a3506.1m",
     "ticker": "BMY"
   },
   "BNC.L": {
@@ -2373,9 +2386,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-20T06:48:33.900296+00:00",
-    "market_cap": "235992736",
-    "market_cap_display": "\u00a3236.0m",
+    "last_updated": "2026-12-07T07:49:03.127809+00:00",
+    "market_cap": "231746992",
+    "market_cap_display": "\u00a3231.7m",
     "ticker": "BPM"
   },
   "BPT.L": {
@@ -2490,9 +2503,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:18.980471+00:00",
-    "market_cap": "123687208",
-    "market_cap_display": "\u00a3123.7m",
+    "last_updated": "2026-12-07T07:49:07.111361+00:00",
+    "market_cap": "119279912",
+    "market_cap_display": "\u00a3119.3m",
     "ticker": "BSRT"
   },
   "BSV.L": {
@@ -2672,9 +2685,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T06:48:37.142435+00:00",
-    "market_cap": "1063564480",
-    "market_cap_display": "\u00a31.06bn",
+    "last_updated": "2026-12-07T07:49:10.355904+00:00",
+    "market_cap": "980730752",
+    "market_cap_display": "\u00a3980.7m",
     "ticker": "BYIT"
   },
   "BZT.L": {
@@ -3027,6 +3040,19 @@
     "market_cap": "1258226944",
     "market_cap_display": "\u00a31.26bn",
     "ticker": "CGEO"
+  },
+  "CHA.L": {
+    "business_description": "Chaleit Holdings PLC provides cyber security consultancy services in the United Kingdom. It offers penetration testing, adversary simulation, AI security, cyber resilience, devsecops engineering, controls validation,\u2026",
+    "company_name": "Chaleit Holdings PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:CHA.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-07T07:49:00.766935+00:00",
+    "market_cap": "21009728",
+    "market_cap_display": "\u00a321.0m",
+    "ticker": "CHA"
   },
   "CHAR.L": {
     "business_description": "Chariot Limited, together with its subsidiaries, engages in exploration, appraisal and development of upstream oil and gas assets. The company operates through Upstream Oil & Gas, Renewable Power, and Green Hydrogen\u2026",
@@ -4596,9 +4622,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:51.111330+00:00",
-    "market_cap": "2915901",
-    "market_cap_display": "\u00a32.9m",
+    "last_updated": "2026-12-07T07:48:58.390739+00:00",
+    "market_cap": "2964500",
+    "market_cap_display": "\u00a33.0m",
     "ticker": "EME"
   },
   "EMG.L": {
@@ -5155,9 +5181,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-07T06:48:41.071579+00:00",
-    "market_cap": "3537012",
-    "market_cap_display": "\u00a33.5m",
+    "last_updated": "2026-12-07T07:48:57.606360+00:00",
+    "market_cap": "3229445",
+    "market_cap_display": "\u00a33.2m",
     "ticker": "FLK"
   },
   "FLO.L": {
@@ -5181,9 +5207,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T07:48:41.259663+00:00",
-    "market_cap": "8974634",
-    "market_cap_display": "\u00a39.0m",
+    "last_updated": "2026-12-07T07:49:09.560250+00:00",
+    "market_cap": "10311405",
+    "market_cap_display": "\u00a310.3m",
     "ticker": "FMET"
   },
   "FNTL.L": {
@@ -7214,6 +7240,19 @@
     "market_cap_display": "\u00a3856.9m",
     "ticker": "JDW"
   },
+  "JEDT.L": {
+    "business_description": "",
+    "company_name": "JPMorgan European Discovery Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:JEDT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-07T07:48:59.967390+00:00",
+    "market_cap": "555645056",
+    "market_cap_display": "\u00a3555.6m",
+    "ticker": "JEDT"
+  },
   "JEGI.L": {
     "business_description": "",
     "company_name": "JPMorgan European Growth & Income Ord",
@@ -8522,9 +8561,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T18:53:34.433030+00:00",
-    "market_cap": "676176",
-    "market_cap_display": "\u00a3676.2k",
+    "last_updated": "2026-12-07T07:49:05.529830+00:00",
+    "market_cap": "517918",
+    "market_cap_display": "\u00a3517.9k",
     "ticker": "MODE"
   },
   "MORE.L": {
@@ -11109,9 +11148,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:45.707622+00:00",
-    "market_cap": "9407316",
-    "market_cap_display": "\u00a39.4m",
+    "last_updated": "2026-12-07T07:49:06.315643+00:00",
+    "market_cap": "11004380",
+    "market_cap_display": "\u00a311.0m",
     "ticker": "SALT"
   },
   "SANB.L": {
@@ -11317,9 +11356,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-01T06:50:32.599808+00:00",
-    "market_cap": "97253008",
-    "market_cap_display": "\u00a397.3m",
+    "last_updated": "2026-12-07T07:48:59.183145+00:00",
+    "market_cap": "91416208",
+    "market_cap_display": "\u00a391.4m",
     "ticker": "SDI"
   },
   "SDIC.L": {
@@ -11759,9 +11798,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:47.110796+00:00",
-    "market_cap": "126507416",
-    "market_cap_display": "\u00a3126.5m",
+    "last_updated": "2026-12-07T07:49:08.773343+00:00",
+    "market_cap": "132129968",
+    "market_cap_display": "\u00a3132.1m",
     "ticker": "SML"
   },
   "SMT.L": {
@@ -12123,9 +12162,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-15T06:48:30.733577+00:00",
-    "market_cap": "472025216",
-    "market_cap_display": "\u00a3472.0m",
+    "last_updated": "2026-12-07T07:49:03.912229+00:00",
+    "market_cap": "695842816",
+    "market_cap_display": "\u00a3695.8m",
     "ticker": "SSIT"
   },
   "SSPG.L": {
@@ -13037,6 +13076,19 @@
     "market_cap": "1384375808",
     "market_cap_display": "\u00a31.38bn",
     "ticker": "TPK"
+  },
+  "TPT.L": {
+    "business_description": "Topps Tiles Plc engages in the retail and wholesale distribution of ceramic and porcelain tiles, natural stone, and related products for residential and commercial markets in the United Kingdom. The company engages in\u2026",
+    "company_name": "Topps Tiles Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:TPT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-07T07:48:56.809963+00:00",
+    "market_cap": "64027080",
+    "market_cap_display": "\u00a364.0m",
+    "ticker": "TPT"
   },
   "TPX.L": {
     "business_description": "TPXimpact Holdings plc, together with its subsidiaries, provides digital native technology services in the United Kingdom, the United States, Switzerland, and internationally. It operates through three segments: Digital\u2026",
