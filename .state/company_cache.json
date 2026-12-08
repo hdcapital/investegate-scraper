@@ -2042,15 +2042,15 @@
   },
   "BGUK.L": {
     "business_description": "",
-    "company_name": "Baillie Gifford UK Growth Trust plc",
+    "company_name": "Baillie Gifford UK Growth Trust Ord",
     "currency": "GBp",
     "data_source": "yfinance:BGUK.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-02T18:50:02.405045+00:00",
-    "market_cap": "233302224",
-    "market_cap_display": "\u00a3233.3m",
+    "last_updated": "2026-12-08T07:48:26.316787+00:00",
+    "market_cap": "221246240",
+    "market_cap_display": "\u00a3221.2m",
     "ticker": "BGUK"
   },
   "BHL.L": {
@@ -2711,9 +2711,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T07:49:52.246270+00:00",
-    "market_cap": "209183232",
-    "market_cap_display": "\u00a3209.2m",
+    "last_updated": "2026-12-08T07:48:25.021969+00:00",
+    "market_cap": "222637952",
+    "market_cap_display": "\u00a3222.6m",
     "ticker": "CABP"
   },
   "CAGL.L": {
@@ -3088,9 +3088,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-12T07:50:12.433518+00:00",
-    "market_cap": "1425866368",
-    "market_cap_display": "\u00a31.43bn",
+    "last_updated": "2026-12-08T07:48:21.112870+00:00",
+    "market_cap": "1564232064",
+    "market_cap_display": "\u00a31.56bn",
     "ticker": "CHG"
   },
   "CHH.L": {
@@ -3205,9 +3205,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:49:08.236327+00:00",
-    "market_cap": "16201284",
-    "market_cap_display": "\u00a316.2m",
+    "last_updated": "2026-12-08T07:48:30.223691+00:00",
+    "market_cap": "13501070",
+    "market_cap_display": "\u00a313.5m",
     "ticker": "CKT"
   },
   "CLA.L": {
@@ -3231,9 +3231,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-06T06:48:17.729127+00:00",
-    "market_cap": "35666016",
-    "market_cap_display": "\u00a335.7m",
+    "last_updated": "2026-12-08T07:48:23.058438+00:00",
+    "market_cap": "20664466",
+    "market_cap_display": "\u00a320.7m",
     "ticker": "CLBS"
   },
   "CLBX.L": {
@@ -4102,9 +4102,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-19T06:49:16.764049+00:00",
-    "market_cap": "16104524",
-    "market_cap_display": "\u00a316.1m",
+    "last_updated": "2026-12-08T07:48:23.699275+00:00",
+    "market_cap": "15840515",
+    "market_cap_display": "\u00a315.8m",
     "ticker": "DIAL"
   },
   "DIG.L": {
@@ -4219,9 +4219,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:22.419407+00:00",
-    "market_cap": "2822889472",
-    "market_cap_display": "\u00a32.82bn",
+    "last_updated": "2026-12-08T07:48:28.258530+00:00",
+    "market_cap": "3013747968",
+    "market_cap_display": "\u00a33.01bn",
     "ticker": "DRX"
   },
   "DSCV.L": {
@@ -5597,9 +5597,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:39.568893+00:00",
-    "market_cap": "1100529792",
-    "market_cap_display": "\u00a31.10bn",
+    "last_updated": "2026-12-08T07:48:30.876705+00:00",
+    "market_cap": "1137163264",
+    "market_cap_display": "\u00a31.14bn",
     "ticker": "GDWN"
   },
   "GELN.L": {
@@ -7149,6 +7149,19 @@
     "market_cap_display": "\u00a327.9m",
     "ticker": "ITX"
   },
+  "IXI.L": {
+    "business_description": "IXICO plc provides data analytics services to biopharmaceutical industry in the United States, the United Kingdom, the Netherlands, Denmark, Switzerland, Ireland, Europe, and internationally. The company offers\u2026",
+    "company_name": "IXICO plc",
+    "currency": "GBp",
+    "data_source": "yfinance:IXI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:21.759714+00:00",
+    "market_cap": "33941016",
+    "market_cap_display": "\u00a333.9m",
+    "ticker": "IXI"
+  },
   "JAM.L": {
     "business_description": "",
     "company_name": "JPMorgan American Ord",
@@ -7430,9 +7443,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:51:05.052030+00:00",
-    "market_cap": "191833792",
-    "market_cap_display": "\u00a3191.8m",
+    "last_updated": "2026-12-08T07:48:31.518431+00:00",
+    "market_cap": "218203872",
+    "market_cap_display": "\u00a3218.2m",
     "ticker": "JSE"
   },
   "JSG.L": {
@@ -7551,6 +7564,19 @@
     "market_cap": "28683550",
     "market_cap_display": "\u00a328.7m",
     "ticker": "KEN"
+  },
+  "KETL.L": {
+    "business_description": "Strix Group Plc designs, manufactures, and supplies kettle safety controls and other components worldwide. The company offers thermostatic controls; cordless interfaces; and other products, such as water dispensers,\u2026",
+    "company_name": "Strix Group Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:KETL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:19.792150+00:00",
+    "market_cap": "73167464",
+    "market_cap_display": "\u00a373.2m",
+    "ticker": "KETL"
   },
   "KEYS.L": {
     "business_description": "Keystone Law Group plc provides conventional legal services in the United Kingdom. The company offers its legal services in the areas of banking and finance, capital markets, commercial, commercial property,\u2026",
@@ -8566,6 +8592,19 @@
     "market_cap_display": "\u00a3517.9k",
     "ticker": "MODE"
   },
+  "MOON.L": {
+    "business_description": "Moonpig Group PLC, together with its subsidiaries, operates as a data and technology platform for online greeting cards and gifting in the United Kingdom, the Netherlands, Ireland, Australia, and the United States. It\u2026",
+    "company_name": "Moonpig Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:MOON.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:20.437231+00:00",
+    "market_cap": "771015552",
+    "market_cap_display": "\u00a3771.0m",
+    "ticker": "MOON"
+  },
   "MORE.L": {
     "business_description": "The Smarter Web Company Plc operates as a web design agency. It offers web design packages, logo designing, SEO, animation, custom development, web development, and online marketing services. The company is based in\u2026",
     "company_name": "The Smarter Web Company Plc",
@@ -8877,6 +8916,19 @@
     "market_cap": "53028824",
     "market_cap_display": "\u00a353.0m",
     "ticker": "MWE"
+  },
+  "MYI.L": {
+    "business_description": "",
+    "company_name": "Murray International Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:MYI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:22.410360+00:00",
+    "market_cap": "2272822784",
+    "market_cap_display": "\u00a32.27bn",
+    "ticker": "MYI"
   },
   "MYSE.L": {
     "business_description": "",
@@ -9549,9 +9601,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:49:04.771116+00:00",
-    "market_cap": "9548502",
-    "market_cap_display": "\u00a39.5m",
+    "last_updated": "2026-12-08T07:48:32.810275+00:00",
+    "market_cap": "9058836",
+    "market_cap_display": "\u00a39.1m",
     "ticker": "ORR"
   },
   "OXB.L": {
@@ -9579,6 +9631,19 @@
     "market_cap": "1405568896",
     "market_cap_display": "\u00a31.41bn",
     "ticker": "OXIG"
+  },
+  "PACS.L": {
+    "business_description": "PACSCo Limited does not have significant operations. Previously, the company was engaged in agricultural investment and sustainable development in Southern Africa, providing high-quality food produce for local markets.\u2026",
+    "company_name": "PACSCo Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:PACS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:27.618809+00:00",
+    "market_cap": "305273",
+    "market_cap_display": "\u00a3305.3k",
+    "ticker": "PACS"
   },
   "PALM.L": {
     "business_description": "Panther Metals PLC engages in exploration and development of mineral resources in Canada and Australia. The company explores for copper, zinc, lead, and nickel, gold, silver, platinum group metals, lithium and graphite\u2026",
@@ -9809,9 +9874,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:19.200001+00:00",
-    "market_cap": "124235216",
-    "market_cap_display": "\u00a3124.2m",
+    "last_updated": "2026-12-08T07:48:26.961387+00:00",
+    "market_cap": "118913056",
+    "market_cap_display": "\u00a3118.9m",
     "ticker": "PHAR"
   },
   "PHE.L": {
@@ -10563,9 +10628,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T19:50:02.637139+00:00",
-    "market_cap": "88857424",
-    "market_cap_display": "\u00a388.9m",
+    "last_updated": "2026-12-08T07:48:18.455197+00:00",
+    "market_cap": "103125408",
+    "market_cap_display": "\u00a3103.1m",
     "ticker": "RCN"
   },
   "RCOI.L": {
@@ -10680,7 +10745,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-12T06:48:58.258869+00:00",
+    "last_updated": "2026-12-08T07:48:25.661210+00:00",
     "market_cap": "206441424",
     "market_cap_display": "\u00a3206.4m",
     "ticker": "RFX"
@@ -11889,9 +11954,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T19:50:01.782273+00:00",
-    "market_cap": "198468448",
-    "market_cap_display": "\u00a3198.5m",
+    "last_updated": "2026-12-08T07:48:32.159240+00:00",
+    "market_cap": "166544848",
+    "market_cap_display": "\u00a3166.5m",
     "ticker": "SNWS"
   },
   "SNX.L": {
@@ -12175,9 +12240,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-09T06:48:04.130710+00:00",
-    "market_cap": "1410563968",
-    "market_cap_display": "\u00a31.41bn",
+    "last_updated": "2026-12-08T07:48:19.140804+00:00",
+    "market_cap": "1348895360",
+    "market_cap_display": "\u00a31.35bn",
     "ticker": "SSPG"
   },
   "SST.L": {
@@ -12283,6 +12348,19 @@
     "market_cap": "4738523",
     "market_cap_display": "\u00a34.7m",
     "ticker": "STG"
+  },
+  "STS.L": {
+    "business_description": "",
+    "company_name": "STS Global Income & Growth Trust Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:STS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-08T07:48:24.374888+00:00",
+    "market_cap": "253532208",
+    "market_cap_display": "\u00a3253.5m",
+    "ticker": "STS"
   },
   "STVG.L": {
     "business_description": "STV Group plc, together with its subsidiaries, produces content and broadcasts programs in the United Kingdom. The company operates through Audience and Studios segments. It provides news, current affairs, and\u2026",
@@ -12643,7 +12721,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T19:51:43.063699+00:00",
+    "last_updated": "2026-12-08T07:48:29.580212+00:00",
     "market_cap": "13889303",
     "market_cap_display": "\u00a313.9m",
     "ticker": "TAVI"
