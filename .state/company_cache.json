@@ -350,6 +350,19 @@
     "market_cap_display": "",
     "ticker": "69TM"
   },
+  "71EJ.L": {
+    "business_description": "",
+    "company_name": "Network Rail Infrastructure Finance PLC IDX/LKD SNR NTS 02/10/2052 GBP100000'37'",
+    "currency": "GBP",
+    "data_source": "yfinance:71EJ.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-09T19:52:48.801897+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "71EJ"
+  },
   "73YK.L": {
     "business_description": "",
     "company_name": "Lehman Brothers U.K. Capital Funding III L.P. 3.875%-FRN GTD SUB PERP EUR50000",
@@ -1437,9 +1450,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T06:50:04.145888+00:00",
-    "market_cap": "43937788",
-    "market_cap_display": "\u00a343.9m",
+    "last_updated": "2026-12-09T19:52:47.110855+00:00",
+    "market_cap": "45668920",
+    "market_cap_display": "\u00a345.7m",
     "ticker": "ASLI"
   },
   "ASPL.L": {
@@ -5012,9 +5025,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:48:07.618397+00:00",
-    "market_cap": "8595921",
-    "market_cap_display": "\u00a38.6m",
+    "last_updated": "2026-12-09T19:52:49.544231+00:00",
+    "market_cap": "10618490",
+    "market_cap_display": "\u00a310.6m",
     "ticker": "FADL"
   },
   "FAN.L": {
@@ -6741,9 +6754,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:37.404311+00:00",
-    "market_cap": "158156976",
-    "market_cap_display": "\u00a3158.2m",
+    "last_updated": "2026-12-09T19:52:51.124736+00:00",
+    "market_cap": "173312064",
+    "market_cap_display": "\u00a3173.3m",
     "ticker": "IEM"
   },
   "IES.L": {
@@ -8808,9 +8821,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:49:00.892705+00:00",
-    "market_cap": "6009928192",
-    "market_cap_display": "\u00a36.01bn",
+    "last_updated": "2026-12-09T19:52:47.991178+00:00",
+    "market_cap": "8164430848",
+    "market_cap_display": "\u00a38.16bn",
     "ticker": "MRO"
   },
   "MRV.L": {
@@ -9289,7 +9302,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T19:52:22.377665+00:00",
+    "last_updated": "2026-12-09T19:52:50.271305+00:00",
     "market_cap": "1132409984",
     "market_cap_display": "\u20ac1.13bn",
     "ticker": "NLB"
@@ -10641,9 +10654,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T19:54:11.063252+00:00",
-    "market_cap": "7323113",
-    "market_cap_display": "\u00a37.3m",
+    "last_updated": "2026-12-09T19:52:45.656403+00:00",
+    "market_cap": "4277858",
+    "market_cap_display": "\u00a34.3m",
     "ticker": "RBD"
   },
   "RBN.L": {
@@ -11070,9 +11083,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:49.783047+00:00",
-    "market_cap": "3044337152",
-    "market_cap_display": "\u00a33.04bn",
+    "last_updated": "2026-12-09T19:52:52.158250+00:00",
+    "market_cap": "3469358080",
+    "market_cap_display": "\u00a33.47bn",
     "ticker": "ROSE"
   },
   "RPI.L": {
@@ -13098,9 +13111,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T19:50:10.504932+00:00",
-    "market_cap": "54295392",
-    "market_cap_display": "\u00a354.3m",
+    "last_updated": "2026-12-09T19:52:46.387811+00:00",
+    "market_cap": "54387572",
+    "market_cap_display": "\u00a354.4m",
     "ticker": "TIME"
   },
   "TLW.L": {
@@ -14281,9 +14294,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:40.716274+00:00",
-    "market_cap": "688526144",
-    "market_cap_display": "\u00a3688.5m",
+    "last_updated": "2026-12-09T19:52:52.907284+00:00",
+    "market_cap": "531720832",
+    "market_cap_display": "\u00a3531.7m",
     "ticker": "WKP"
   },
   "WNX.L": {
@@ -14450,7 +14463,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:50:55.391238+00:00",
+    "last_updated": "2026-12-09T19:52:44.900023+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "XGDU"
