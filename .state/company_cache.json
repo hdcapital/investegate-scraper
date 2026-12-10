@@ -410,9 +410,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:10.610449+00:00",
-    "market_cap": "42513392",
-    "market_cap_display": "\u00a342.5m",
+    "last_updated": "2026-12-10T19:51:30.137689+00:00",
+    "market_cap": "34636548",
+    "market_cap_display": "\u00a334.6m",
     "ticker": "80M"
   },
   "83NF.L": {
@@ -852,9 +852,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:28.659740+00:00",
-    "market_cap": "940297856",
-    "market_cap_display": "\u00a3940.3m",
+    "last_updated": "2026-12-10T19:51:30.916884+00:00",
+    "market_cap": "976756160",
+    "market_cap_display": "\u00a3976.8m",
     "ticker": "AGT"
   },
   "AGY.L": {
@@ -878,9 +878,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T07:50:03.679322+00:00",
-    "market_cap": "52742400",
-    "market_cap_display": "\u00a352.7m",
+    "last_updated": "2026-12-10T19:51:35.798299+00:00",
+    "market_cap": "52752304",
+    "market_cap_display": "\u00a352.8m",
     "ticker": "AIC"
   },
   "AIE.L": {
@@ -4661,7 +4661,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "YHD",
-    "last_updated": "2026-09-15T18:50:17.139951+00:00",
+    "last_updated": "2026-12-10T19:51:37.349012+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "ELSA"
@@ -4921,9 +4921,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:47:59.227084+00:00",
-    "market_cap": "212909728",
-    "market_cap_display": "\u00a3212.9m",
+    "last_updated": "2026-12-10T19:51:38.170540+00:00",
+    "market_cap": "215385408",
+    "market_cap_display": "\u00a3215.4m",
     "ticker": "EVOK"
   },
   "EVPL.L": {
@@ -5746,16 +5746,16 @@
     "ticker": "GENL"
   },
   "GEO.L": {
-    "business_description": "Geo Exploration Limited, together with its subsidiaries, explores for oil and gas exploration and development in Africa and Australia. Its flagship project is its 70% interest owned Juno Project located in Western\u2026",
+    "business_description": "Geo Exploration Limited, together with its subsidiaries, engages in the exploration, development, and production of mineral resource and hydrocarbon in Western Australia and Namibia. It also explores iron oxide, copper,\u2026",
     "company_name": "Geo Exploration Limited",
     "currency": "GBp",
     "data_source": "yfinance:GEO.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T19:49:42.826882+00:00",
-    "market_cap": "3816685",
-    "market_cap_display": "\u00a33.8m",
+    "last_updated": "2026-12-10T19:51:33.295869+00:00",
+    "market_cap": "4478763",
+    "market_cap_display": "\u00a34.5m",
     "ticker": "GEO"
   },
   "GETB.L": {
@@ -7131,9 +7131,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-07T06:48:55.755739+00:00",
-    "market_cap": "631602688",
-    "market_cap_display": "\u00a3631.6m",
+    "last_updated": "2026-12-10T19:51:34.233339+00:00",
+    "market_cap": "359277984",
+    "market_cap_display": "\u00a3359.3m",
     "ticker": "IQE"
   },
   "IRON.L": {
@@ -7794,9 +7794,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T19:51:41.125608+00:00",
-    "market_cap": "68222656",
-    "market_cap_display": "\u00a368.2m",
+    "last_updated": "2026-12-10T19:51:31.716058+00:00",
+    "market_cap": "66468072",
+    "market_cap_display": "\u00a366.5m",
     "ticker": "KOO"
   },
   "KP2.L": {
@@ -8151,16 +8151,16 @@
     "ticker": "LUCE"
   },
   "LWDB.L": {
-    "business_description": "The Law Debenture Corporation p.l.c., an investment trust, provides independent professional services to companies, agencies, organizations, and individuals worldwide. The company operates in two segments: Portfolio and\u2026",
-    "company_name": "The Law Debenture Corporation p.l.c.",
+    "business_description": "",
+    "company_name": "Law Debenture Corporation Ord",
     "currency": "GBp",
     "data_source": "yfinance:LWDB.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-22T18:50:09.764865+00:00",
-    "market_cap": "1651986432",
-    "market_cap_display": "\u00a31.65bn",
+    "last_updated": "2026-12-10T19:51:39.771926+00:00",
+    "market_cap": "1598826240",
+    "market_cap_display": "\u00a31.60bn",
     "ticker": "LWDB"
   },
   "LWI.L": {
@@ -8996,16 +8996,16 @@
     "ticker": "MVCT"
   },
   "MVI.L": {
-    "business_description": "Marwyn Value Investors Limited is a private equity and venture capital fund specializing in investments in early-stage, growth capital, bridge, PIPE, buyout, industry consolidation, and acquisition-led growth strategies\u2026",
-    "company_name": "Marwyn Value Investors Limited",
+    "business_description": "",
+    "company_name": "Marwyn Value Investors Ord",
     "currency": "GBp",
     "data_source": "yfinance:MVI.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T18:50:51.139300+00:00",
-    "market_cap": "79714136",
-    "market_cap_display": "\u00a379.7m",
+    "last_updated": "2026-12-10T19:51:40.624544+00:00",
+    "market_cap": "76322040",
+    "market_cap_display": "\u00a376.3m",
     "ticker": "MVI"
   },
   "MWE.L": {
@@ -9042,9 +9042,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T19:56:30.808977+00:00",
-    "market_cap": "3075635456",
-    "market_cap_display": "$3.08bn",
+    "last_updated": "2026-12-10T19:51:35.007844+00:00",
+    "market_cap": "2980403712",
+    "market_cap_display": "$2.98bn",
     "ticker": "MYSE"
   },
   "MYX.L": {
@@ -9463,6 +9463,19 @@
     "market_cap_display": "\u00a354.7m",
     "ticker": "OBI"
   },
+  "OCDO.L": {
+    "business_description": "Ocado Group plc, together with its subsidiaries, operates as an online grocery retailer in the United Kingdom and internationally. The company operates through Technology Solutions and Logistics segments. It provides\u2026",
+    "company_name": "Ocado Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:OCDO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-10T19:51:41.512481+00:00",
+    "market_cap": "2479997696",
+    "market_cap_display": "\u00a32.48bn",
+    "ticker": "OCDO"
+  },
   "OCI.L": {
     "business_description": "Oakley Capital Investments Limited is a private equity and venture capital firm specializing in investments in early stage, series B, late stage, emerging growth, mid-markets, corporate carve-outs, buyouts, mezzanine,\u2026",
     "company_name": "Oakley Capital Investments Limited",
@@ -9503,16 +9516,16 @@
     "ticker": "OHGR"
   },
   "OIG.L": {
-    "business_description": "Oryx International Growth Fund Ltd is a closed ended equity mutual fund launched and managed by Harwood Capital LLP. The fund invests in the public equity markets of the United Kingdom and United States. It seeks to\u2026",
-    "company_name": "Oryx International Growth Fund Limited",
+    "business_description": "",
+    "company_name": "Oryx International Growth Ord",
     "currency": "GBp",
     "data_source": "yfinance:OIG.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T18:50:56.119710+00:00",
-    "market_cap": "189000000",
-    "market_cap_display": "\u00a3189.0m",
+    "last_updated": "2026-12-10T19:51:43.148486+00:00",
+    "market_cap": "184100000",
+    "market_cap_display": "\u00a3184.1m",
     "ticker": "OIG"
   },
   "OIT.L": {
@@ -10095,7 +10108,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-01T06:52:19.197516+00:00",
+    "last_updated": "2026-12-10T19:51:42.375609+00:00",
     "market_cap": "994062",
     "market_cap_display": "\u00a3994.1k",
     "ticker": "PLAZ"
@@ -12149,9 +12162,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T07:49:27.165933+00:00",
-    "market_cap": "149780128",
-    "market_cap_display": "\u00a3149.8m",
+    "last_updated": "2026-12-10T19:51:38.992579+00:00",
+    "market_cap": "151048144",
+    "market_cap_display": "\u00a3151.0m",
     "ticker": "SOM"
   },
   "SORT.L": {
@@ -13839,7 +13852,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:59.323169+00:00",
+    "last_updated": "2026-12-10T19:51:32.492207+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "USFP"
