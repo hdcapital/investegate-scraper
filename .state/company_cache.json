@@ -740,6 +740,19 @@
     "market_cap_display": "\u00a35.3m",
     "ticker": "AEG"
   },
+  "AEI.L": {
+    "business_description": "",
+    "company_name": "Aberdeen Equity Income Trust",
+    "currency": "GBp",
+    "data_source": "yfinance:AEI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-10T07:49:58.465698+00:00",
+    "market_cap": "370486432",
+    "market_cap_display": "\u00a3370.5m",
+    "ticker": "AEI"
+  },
   "AEO.L": {
     "business_description": "Aeorema Communications plc engages in the provision of brand experience, strategic consultancy, and event services in the United Kingdom, the United States, and internationally. It offers corporate communication\u2026",
     "company_name": "Aeorema Communications plc",
@@ -995,9 +1008,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T19:54:08.189479+00:00",
-    "market_cap": "143469088",
-    "market_cap_display": "\u00a3143.5m",
+    "last_updated": "2026-12-10T07:50:05.795648+00:00",
+    "market_cap": "144270592",
+    "market_cap_display": "\u00a3144.3m",
     "ticker": "ALL"
   },
   "ALRT.L": {
@@ -4804,9 +4817,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:58.573484+00:00",
-    "market_cap": "94387992",
-    "market_cap_display": "\u00a394.4m",
+    "last_updated": "2026-12-10T07:50:07.242759+00:00",
+    "market_cap": "131171552",
+    "market_cap_display": "\u00a3131.2m",
     "ticker": "ENSI"
   },
   "ENT.L": {
@@ -5376,9 +5389,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-23T18:50:56.422292+00:00",
-    "market_cap": "3750345472",
-    "market_cap_display": "\u00a33.75bn",
+    "last_updated": "2026-12-10T07:49:59.183686+00:00",
+    "market_cap": "3917487360",
+    "market_cap_display": "\u00a33.92bn",
     "ticker": "FRAS"
   },
   "FRG.L": {
@@ -5935,9 +5948,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T19:56:23.118955+00:00",
-    "market_cap": "599660",
-    "market_cap_display": "\u00a3599.7k",
+    "last_updated": "2026-12-10T07:50:02.806787+00:00",
+    "market_cap": "602850",
+    "market_cap_display": "\u00a3602.9k",
     "ticker": "GNIP"
   },
   "GNS.L": {
@@ -6247,9 +6260,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:48:57.426370+00:00",
-    "market_cap": "81991264",
-    "market_cap_display": "\u00a382.0m",
+    "last_updated": "2026-12-10T07:50:04.286023+00:00",
+    "market_cap": "103671648",
+    "market_cap_display": "\u00a3103.7m",
     "ticker": "HDD"
   },
   "HE1.L": {
@@ -8150,6 +8163,19 @@
     "market_cap_display": "\u00a31.65bn",
     "ticker": "LWDB"
   },
+  "LWI.L": {
+    "business_description": "",
+    "company_name": "Lowland Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:LWI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-10T07:49:59.906916+00:00",
+    "market_cap": "407176832",
+    "market_cap_display": "\u00a3407.2m",
+    "ticker": "LWI"
+  },
   "MAB.L": {
     "business_description": "Mitchells & Butlers plc operates and manages restaurants, pubs, and bars in the United Kingdom and Germany. The company offers its products and services under the Alex, All Bar One, Browns, Castle, Ego, Ember Inns,\u2026",
     "company_name": "Mitchells & Butlers plc",
@@ -8613,9 +8639,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-04T18:49:29.476514+00:00",
-    "market_cap": "2472887040",
-    "market_cap_display": "\u00a32.47bn",
+    "last_updated": "2026-12-10T07:50:00.634185+00:00",
+    "market_cap": "2278994176",
+    "market_cap_display": "\u00a32.28bn",
     "ticker": "MNKS"
   },
   "MNO.L": {
@@ -9146,9 +9172,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-27T07:48:38.041677+00:00",
-    "market_cap": "263679216",
-    "market_cap_display": "\u00a3263.7m",
+    "last_updated": "2026-12-10T07:49:57.030359+00:00",
+    "market_cap": "267902384",
+    "market_cap_display": "\u00a3267.9m",
     "ticker": "NCC"
   },
   "NCYF.L": {
@@ -9554,6 +9580,19 @@
     "market_cap_display": "\u00a32.64bn",
     "ticker": "OMU"
   },
+  "ONDO.L": {
+    "business_description": "Ondo InsurTech Plc, together with its subsidiaries, provides domestic leak detection services and technology in the United Kingdom, Nordics, and the United States. It offers LeakBot, a water leak claims prevention\u2026",
+    "company_name": "Ondo InsurTech Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:ONDO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-10T07:50:01.356795+00:00",
+    "market_cap": "14791485",
+    "market_cap_display": "\u00a314.8m",
+    "ticker": "ONDO"
+  },
   "ONT.L": {
     "business_description": "Oxford Nanopore Technologies plc engages in the research, development, manufacture, and commercialization of a novel generation of deoxyribonucleic acid (DNA) or ribonucleic acid (RNA) sequencing technology that allows\u2026",
     "company_name": "Oxford Nanopore Technologies plc",
@@ -9913,7 +9952,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:37.052402+00:00",
+    "last_updated": "2026-12-10T07:50:05.009277+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "PEYS"
@@ -11642,9 +11681,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:48:09.589019+00:00",
-    "market_cap": "7584297",
-    "market_cap_display": "\u00a37.6m",
+    "last_updated": "2026-12-10T07:50:06.518474+00:00",
+    "market_cap": "8848346",
+    "market_cap_display": "\u00a38.8m",
     "ticker": "SEEN"
   },
   "SEI.L": {
@@ -12292,9 +12331,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-12T07:50:16.499623+00:00",
-    "market_cap": "2734071552",
-    "market_cap_display": "\u00a32.73bn",
+    "last_updated": "2026-12-10T07:50:02.086451+00:00",
+    "market_cap": "2772291328",
+    "market_cap_display": "\u00a32.77bn",
     "ticker": "SRP"
   },
   "SRT.L": {
@@ -12630,9 +12669,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:08.184857+00:00",
-    "market_cap": "132006008",
-    "market_cap_display": "\u00a3132.0m",
+    "last_updated": "2026-12-10T07:50:03.528749+00:00",
+    "market_cap": "78678784",
+    "market_cap_display": "\u00a378.7m",
     "ticker": "SWC"
   },
   "SWG.L": {
@@ -14311,6 +14350,19 @@
     "market_cap": "3286206",
     "market_cap_display": "\u00a33.3m",
     "ticker": "WNX"
+  },
+  "WOSG.L": {
+    "business_description": "Watches of Switzerland Group PLC operates as a retailer of luxury watches and jewelry in the United Kingdom, and the United States. The company engages in the sale of fashion and classic watches, and jewelry; as well as\u2026",
+    "company_name": "Watches of Switzerland Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:WOSG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-10T07:49:57.746505+00:00",
+    "market_cap": "1673109504",
+    "market_cap_display": "\u00a31.67bn",
+    "ticker": "WOSG"
   },
   "WPHO.L": {
     "business_description": "Windar Photonics PLC, through its subsidiaries, develops light detection and ranging wind sensors, and related software suite for use on electricity generating wind turbines in Europe, China, the Americas, and rest of\u2026",
