@@ -220,6 +220,19 @@
     "market_cap_display": "",
     "ticker": "3SMF"
   },
+  "40XQ.L": {
+    "business_description": "",
+    "company_name": "Gracechurch Card Programme Funding PLC FRN ABCP MTN 11/2019 GBP1000 '13-3''REGS",
+    "currency": "GBP",
+    "data_source": "yfinance:40XQ.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T19:51:04.920021+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "40XQ"
+  },
   "43QL.L": {
     "business_description": "",
     "company_name": "Radian Soci\u00e9t\u00e9 Anonyme 6% 05/03/2042 GBP100000",
@@ -475,7 +488,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-06T18:50:56.267131+00:00",
+    "last_updated": "2026-12-11T19:51:08.680465+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "90NI"
@@ -4661,9 +4674,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-21T06:48:32.345583+00:00",
-    "market_cap": "308273024",
-    "market_cap_display": "\u00a3308.3m",
+    "last_updated": "2026-12-11T19:51:02.622916+00:00",
+    "market_cap": "275304416",
+    "market_cap_display": "\u00a3275.3m",
     "ticker": "ELIX"
   },
   "ELLA.L": {
@@ -4999,9 +5012,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T19:54:08.977257+00:00",
-    "market_cap": "27376982016",
-    "market_cap_display": "\u00a327.38bn",
+    "last_updated": "2026-12-11T19:51:05.670088+00:00",
+    "market_cap": "27744235520",
+    "market_cap_display": "\u00a327.74bn",
     "ticker": "EXPN"
   },
   "EXR.L": {
@@ -5181,9 +5194,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:50:57.030930+00:00",
-    "market_cap": "587184640",
-    "market_cap_display": "\u00a3587.2m",
+    "last_updated": "2026-12-11T19:51:04.145269+00:00",
+    "market_cap": "544174336",
+    "market_cap_display": "\u00a3544.2m",
     "ticker": "FGEN"
   },
   "FGP.L": {
@@ -6273,9 +6286,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T19:50:22.652575+00:00",
-    "market_cap": "1859811584",
-    "market_cap_display": "\u00a31.86bn",
+    "last_updated": "2026-12-11T19:51:03.386300+00:00",
+    "market_cap": "1955409408",
+    "market_cap_display": "\u00a31.96bn",
     "ticker": "HCM"
   },
   "HDD.L": {
@@ -6364,9 +6377,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T07:50:05.039825+00:00",
-    "market_cap": "64774012",
-    "market_cap_display": "\u00a364.8m",
+    "last_updated": "2026-12-11T19:51:07.178885+00:00",
+    "market_cap": "67004960",
+    "market_cap_display": "\u00a367.0m",
     "ticker": "HEX"
   },
   "HFEL.L": {
@@ -8483,9 +8496,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:49:03.897824+00:00",
-    "market_cap": "13503776",
-    "market_cap_display": "\u00a313.5m",
+    "last_updated": "2026-12-11T19:50:59.398513+00:00",
+    "market_cap": "16380623",
+    "market_cap_display": "\u00a316.4m",
     "ticker": "MET1"
   },
   "MEX.L": {
@@ -9627,9 +9640,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:49:55.292073+00:00",
-    "market_cap": "9898858",
-    "market_cap_display": "\u00a39.9m",
+    "last_updated": "2026-12-11T19:50:58.452271+00:00",
+    "market_cap": "13068718",
+    "market_cap_display": "\u00a313.1m",
     "ticker": "OMIP"
   },
   "OMU.L": {
@@ -10589,8 +10602,8 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-04T19:50:56.433466+00:00",
-    "market_cap": "1684024064",
+    "last_updated": "2026-12-11T19:51:00.217078+00:00",
+    "market_cap": "1681299200",
     "market_cap_display": "\u20ac1.68bn",
     "ticker": "PTSB"
   },
@@ -10862,9 +10875,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T07:48:31.353116+00:00",
-    "market_cap": "1120077",
-    "market_cap_display": "\u00a31.1m",
+    "last_updated": "2026-12-11T19:51:01.787394+00:00",
+    "market_cap": "294757",
+    "market_cap_display": "\u00a3294.8k",
     "ticker": "RDT"
   },
   "REAT.L": {
@@ -10901,9 +10914,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T06:49:11.928636+00:00",
-    "market_cap": "35869572",
-    "market_cap_display": "\u00a335.9m",
+    "last_updated": "2026-12-11T19:51:06.415865+00:00",
+    "market_cap": "35199116",
+    "market_cap_display": "\u00a335.2m",
     "ticker": "RENX"
   },
   "RESI.L": {
@@ -13865,7 +13878,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T07:49:23.622029+00:00",
+    "last_updated": "2026-12-11T19:51:07.944613+00:00",
     "market_cap": "7290575872",
     "market_cap_display": "$7.29bn",
     "ticker": "UPLL"
