@@ -220,6 +220,19 @@
     "market_cap_display": "",
     "ticker": "3SMF"
   },
+  "43QL.L": {
+    "business_description": "",
+    "company_name": "Radian Soci\u00e9t\u00e9 Anonyme 6% 05/03/2042 GBP100000",
+    "currency": "GBP",
+    "data_source": "yfinance:43QL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T07:48:36.468402+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "43QL"
+  },
   "45GD.L": {
     "business_description": "",
     "company_name": "John Lewis plc 4.25% SNR BDS 18/12/2034 GBP100000'REGS'",
@@ -414,6 +427,19 @@
     "market_cap": "34636548",
     "market_cap_display": "\u00a334.6m",
     "ticker": "80M"
+  },
+  "83BM.L": {
+    "business_description": "",
+    "company_name": "Yarlington Treasury Services PLC 3.41% SNR BDS 18/09/57 GBP10000000'REGS'",
+    "currency": "GBP",
+    "data_source": "yfinance:83BM.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T07:48:35.767237+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "83BM"
   },
   "83NF.L": {
     "business_description": "",
@@ -1931,9 +1957,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-20T06:48:32.357146+00:00",
-    "market_cap": "87239816",
-    "market_cap_display": "\u00a387.2m",
+    "last_updated": "2026-12-11T07:48:35.115555+00:00",
+    "market_cap": "68628656",
+    "market_cap_display": "\u00a368.6m",
     "ticker": "BBSN"
   },
   "BBY.L": {
@@ -4466,9 +4492,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:24.881049+00:00",
-    "market_cap": "4254602",
-    "market_cap_display": "\u00a34.3m",
+    "last_updated": "2026-12-11T07:48:37.138665+00:00",
+    "market_cap": "4150832",
+    "market_cap_display": "\u00a34.2m",
     "ticker": "ECR"
   },
   "EDEN.L": {
@@ -4544,9 +4570,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T19:51:55.678408+00:00",
-    "market_cap": "247971984",
-    "market_cap_display": "\u00a3248.0m",
+    "last_updated": "2026-12-11T07:48:28.475480+00:00",
+    "market_cap": "256490080",
+    "market_cap_display": "\u00a3256.5m",
     "ticker": "EGL"
   },
   "EGT.L": {
@@ -5636,9 +5662,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:49:01.489091+00:00",
-    "market_cap": "614473792",
-    "market_cap_display": "\u00a3614.5m",
+    "last_updated": "2026-12-11T07:48:27.819627+00:00",
+    "market_cap": "592967232",
+    "market_cap_display": "\u00a3593.0m",
     "ticker": "GCP"
   },
   "GDR.L": {
@@ -7045,6 +7071,19 @@
     "market_cap_display": "\u00a313.6m",
     "ticker": "INSG"
   },
+  "INT.L": {
+    "business_description": "IntelliAM AI Plc provides AI-powered asset management solutions for the manufacturing sector. It offers a machine learning platform that enables manufacturing organizations to use their data to improve the value and\u2026",
+    "company_name": "IntelliAM AI Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:INT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T07:48:31.737906+00:00",
+    "market_cap": "20242506",
+    "market_cap_display": "\u00a320.2m",
+    "ticker": "INT"
+  },
   "INVP.L": {
     "business_description": "Investec Group provides various financial products and services in South Africa, the United Kingdom, and internationally. It operates through four segments: Wealth & Investment, Private Banking, Corporate and Investment\u2026",
     "company_name": "Investec Group",
@@ -7409,6 +7448,19 @@
     "market_cap_display": "\u00a32.25bn",
     "ticker": "JET2"
   },
+  "JFJ.L": {
+    "business_description": "JPMorgan Japanese Investment Trust plc is a closed-ended equity mutual fund launched and managed by JPMorgan Funds Limited. The fund is co-managed by JPMorgan Asset Management (UK) Limited and JPMorgan Asset Management\u2026",
+    "company_name": "JPMorgan Japanese Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:JFJ.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T07:48:29.129538+00:00",
+    "market_cap": "1101849344",
+    "market_cap_display": "\u00a31.10bn",
+    "ticker": "JFJ"
+  },
   "JGGI.L": {
     "business_description": "",
     "company_name": "JPMorgan Global Growth & Income Ord",
@@ -7599,7 +7651,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-23T06:48:32.451076+00:00",
+    "last_updated": "2026-12-11T07:48:37.798112+00:00",
     "market_cap": "7635459072",
     "market_cap_display": "$7.64bn",
     "ticker": "KAP"
@@ -9866,6 +9918,19 @@
     "market_cap_display": "\u00a359.8m",
     "ticker": "PCIP"
   },
+  "PCT.L": {
+    "business_description": "",
+    "company_name": "Polar Capital Technology Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:PCT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-11T07:48:31.085005+00:00",
+    "market_cap": "6056070144",
+    "market_cap_display": "\u00a36.06bn",
+    "ticker": "PCT"
+  },
   "PCTN.L": {
     "business_description": "Picton Property Income Limited owns and actively manages a 702 million pounds UK commercial property portfolio. It has invested across 45 assets and with around 300 occupiers (as at 30 June 2026). Through an occupier\u2026",
     "company_name": "Picton Property Income Limited",
@@ -11798,9 +11863,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T07:48:32.649822+00:00",
-    "market_cap": "356901632",
-    "market_cap_display": "\u00a3356.9m",
+    "last_updated": "2026-12-11T07:48:33.707273+00:00",
+    "market_cap": "255690752",
+    "market_cap_display": "\u00a3255.7m",
     "ticker": "SFOR"
   },
   "SFR.L": {
@@ -11843,16 +11908,16 @@
     "ticker": "SGE"
   },
   "SGRO.L": {
-    "business_description": "SEGRO Plc is a UK Real Estate Investment Trust (REIT), listed on the London Stock Exchange and Euronext Paris, and is a leading owner, manager and developer of modern warehouses, industrial property and data centres. It\u2026",
+    "business_description": "SEGRO Plc is a UK Real Estate Investment Trust (REIT), listed on the London Stock Exchange and Euronext Paris. The company owns, manages and develops modern warehousing, industrial property and data centres across the\u2026",
     "company_name": "SEGRO Plc",
     "currency": "GBp",
     "data_source": "yfinance:SGRO.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:48:56.770809+00:00",
-    "market_cap": "12195999744",
-    "market_cap_display": "\u00a312.20bn",
+    "last_updated": "2026-12-11T07:48:38.454305+00:00",
+    "market_cap": "12439607296",
+    "market_cap_display": "\u00a312.44bn",
     "ticker": "SGRO"
   },
   "SHAW.L": {
@@ -12461,9 +12526,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:48:58.082039+00:00",
-    "market_cap": "259136944",
-    "market_cap_display": "\u00a3259.1m",
+    "last_updated": "2026-12-11T07:48:33.055657+00:00",
+    "market_cap": "239866656",
+    "market_cap_display": "\u00a3239.9m",
     "ticker": "STB"
   },
   "STCM.L": {
@@ -13020,9 +13085,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T20:02:44.982199+00:00",
-    "market_cap": "729536128",
-    "market_cap_display": "\u00a3729.5m",
+    "last_updated": "2026-12-11T07:48:32.395975+00:00",
+    "market_cap": "747329600",
+    "market_cap_display": "\u00a3747.3m",
     "ticker": "TGA"
   },
   "TGP.L": {
@@ -13202,9 +13267,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-23T06:48:29.489111+00:00",
-    "market_cap": "52324084",
-    "market_cap_display": "\u00a352.3m",
+    "last_updated": "2026-12-11T07:48:30.435344+00:00",
+    "market_cap": "16988672",
+    "market_cap_display": "\u00a317.0m",
     "ticker": "TMIP"
   },
   "TMO.L": {
@@ -14281,9 +14346,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:12.468539+00:00",
-    "market_cap": "41659844",
-    "market_cap_display": "\u00a341.7m",
+    "last_updated": "2026-12-11T07:48:29.781707+00:00",
+    "market_cap": "46281716",
+    "market_cap_display": "\u00a346.3m",
     "ticker": "WINE"
   },
   "WINK.L": {
