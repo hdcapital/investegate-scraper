@@ -1554,9 +1554,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T19:51:53.003561+00:00",
-    "market_cap": "492049568",
-    "market_cap_display": "\u00a3492.0m",
+    "last_updated": "2026-12-14T19:52:45.223209+00:00",
+    "market_cap": "493657568",
+    "market_cap_display": "\u00a3493.7m",
     "ticker": "AT"
   },
   "ATC.L": {
@@ -4037,9 +4037,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T19:51:58.168044+00:00",
-    "market_cap": "135384352",
-    "market_cap_display": "\u00a3135.4m",
+    "last_updated": "2026-12-14T19:52:50.160961+00:00",
+    "market_cap": "132959560",
+    "market_cap_display": "\u00a3133.0m",
     "ticker": "CYN"
   },
   "DAR.L": {
@@ -4095,16 +4095,16 @@
     "ticker": "DCC"
   },
   "DCI.L": {
-    "business_description": "DCI Advisors Limited operates as a real estate investment company in Cyprus. It engages in the acquisition and holding of real estate investments; and investing in residential resort developments, as well as involved in\u2026",
-    "company_name": "DCI Advisors Limited",
+    "business_description": "",
+    "company_name": "DCI Advisors Limited Ord",
     "currency": "GBp",
     "data_source": "yfinance:DCI.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-26T19:51:07.501213+00:00",
-    "market_cap": "43422100",
-    "market_cap_display": "\u00a343.4m",
+    "last_updated": "2026-12-14T19:52:44.606971+00:00",
+    "market_cap": "37089708",
+    "market_cap_display": "\u00a337.1m",
     "ticker": "DCI"
   },
   "DEBS.L": {
@@ -4752,9 +4752,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T07:48:58.390739+00:00",
-    "market_cap": "2964500",
-    "market_cap_display": "\u00a33.0m",
+    "last_updated": "2026-12-14T19:52:50.773246+00:00",
+    "market_cap": "2393098",
+    "market_cap_display": "\u00a32.4m",
     "ticker": "EME"
   },
   "EMG.L": {
@@ -5667,6 +5667,19 @@
     "market_cap_display": "\u00a3988.3m",
     "ticker": "GAMA"
   },
+  "GATC.L": {
+    "business_description": "Gattaca plc, a human capital resources company, provides contract and permanent recruitment services in the private and public sectors. It operates through Infrastructure, Defence, Energy, Digital Technology, Gattaca\u2026",
+    "company_name": "Gattaca plc",
+    "currency": "GBp",
+    "data_source": "yfinance:GATC.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-14T19:52:48.933842+00:00",
+    "market_cap": "50081888",
+    "market_cap_display": "\u00a350.1m",
+    "ticker": "GATC"
+  },
   "GBG.L": {
     "business_description": "GB Group plc, together with its subsidiaries, provides identity data intelligence products and services in the United Kingdom, the United States, Australia, and internationally. It operates through the Location and\u2026",
     "company_name": "GB Group plc",
@@ -6494,9 +6507,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:50:59.615818+00:00",
-    "market_cap": "220904240",
-    "market_cap_display": "\u00a3220.9m",
+    "last_updated": "2026-12-14T19:52:48.319558+00:00",
+    "market_cap": "216361232",
+    "market_cap_display": "\u00a3216.4m",
     "ticker": "HLCL"
   },
   "HLMA.L": {
@@ -8496,9 +8509,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T07:49:58.282224+00:00",
-    "market_cap": "118595864",
-    "market_cap_display": "\u00a3118.6m",
+    "last_updated": "2026-12-14T19:52:47.075862+00:00",
+    "market_cap": "118285344",
+    "market_cap_display": "\u00a3118.3m",
     "ticker": "MERC"
   },
   "MET.L": {
@@ -10550,9 +10563,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-26T07:50:06.136335+00:00",
-    "market_cap": "267760000",
-    "market_cap_display": "\u00a3267.8m",
+    "last_updated": "2026-12-14T19:52:51.384295+00:00",
+    "market_cap": "305026624",
+    "market_cap_display": "\u00a3305.0m",
     "ticker": "PRTC"
   },
   "PRU.L": {
@@ -11109,9 +11122,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:16.594057+00:00",
-    "market_cap": "55077180",
-    "market_cap_display": "\u00a355.1m",
+    "last_updated": "2026-12-14T19:52:49.544591+00:00",
+    "market_cap": "52104760",
+    "market_cap_display": "\u00a352.1m",
     "ticker": "RLE"
   },
   "RMII.L": {
@@ -11642,9 +11655,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T07:49:13.688211+00:00",
-    "market_cap": "158087936",
-    "market_cap_display": "\u00a3158.1m",
+    "last_updated": "2026-12-14T19:52:46.464624+00:00",
+    "market_cap": "157244800",
+    "market_cap_display": "\u00a3157.2m",
     "ticker": "SCP"
   },
   "SCT.L": {
@@ -13384,9 +13397,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-23T07:49:54.684822+00:00",
-    "market_cap": "9730169",
-    "market_cap_display": "\u00a39.7m",
+    "last_updated": "2026-12-14T19:52:45.849799+00:00",
+    "market_cap": "12654844",
+    "market_cap_display": "\u00a312.7m",
     "ticker": "TON"
   },
   "TOO.L": {
@@ -14170,16 +14183,16 @@
     "ticker": "VLE"
   },
   "VLG.L": {
-    "business_description": "Venture Life Group plc develops and commercializes healthcare products in the United Kingdom. The company offers oral healthcare products, including mouthwash, toothpaste, breath freshening capsules, and dental\u2026",
+    "business_description": "Venture Life Group plc develops and commercializes healthcare products in the United Kingdom. The company offers women's healthcare products, including BV treatment gel and pessaries; intimate daily wash and soothing\u2026",
     "company_name": "Venture Life Group plc",
     "currency": "GBp",
     "data_source": "yfinance:VLG.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:27.627787+00:00",
-    "market_cap": "81027616",
-    "market_cap_display": "\u00a381.0m",
+    "last_updated": "2026-12-14T19:52:47.689580+00:00",
+    "market_cap": "80829400",
+    "market_cap_display": "\u00a380.8m",
     "ticker": "VLG"
   },
   "VLX.L": {
