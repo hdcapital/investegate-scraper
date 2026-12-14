@@ -631,9 +631,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:33.536960+00:00",
-    "market_cap": "181976624",
-    "market_cap_display": "\u00a3182.0m",
+    "last_updated": "2026-12-14T07:49:34.403914+00:00",
+    "market_cap": "211473392",
+    "market_cap_display": "\u00a3211.5m",
     "ticker": "ABDP"
   },
   "ABDX.L": {
@@ -852,9 +852,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T07:48:42.729765+00:00",
-    "market_cap": "159309456",
-    "market_cap_display": "\u00a3159.3m",
+    "last_updated": "2026-12-14T07:49:33.759233+00:00",
+    "market_cap": "158992096",
+    "market_cap_display": "\u00a3159.0m",
     "ticker": "AEWU"
   },
   "AEX.L": {
@@ -1729,16 +1729,16 @@
     "ticker": "AUTO"
   },
   "AVAP.L": {
-    "business_description": "Avation PLC, together with its subsidiaries, leases commercial passenger aircraft to airlines in Europe and the Asia-Pacific. The company's fleet includes 14 narrow-body jets, two twin-aisle jets, and 17 ATR 72\u2026",
+    "business_description": "Avation PLC, together with its subsidiaries, engages in the aircraft leasing business in South America and the Asia-Pacific. The company's fleet includes 13 narrow-body jets, one twin-aisle jets, and 19 ATR 72\u2026",
     "company_name": "Avation PLC",
     "currency": "GBp",
     "data_source": "yfinance:AVAP.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:04.232593+00:00",
-    "market_cap": "83181416",
-    "market_cap_display": "\u00a383.2m",
+    "last_updated": "2026-12-14T07:49:39.652446+00:00",
+    "market_cap": "87701440",
+    "market_cap_display": "\u00a387.7m",
     "ticker": "AVAP"
   },
   "AVCT.L": {
@@ -2646,9 +2646,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-08T06:48:35.123764+00:00",
-    "market_cap": "6343582",
-    "market_cap_display": "\u00a36.3m",
+    "last_updated": "2026-12-14T07:49:37.040281+00:00",
+    "market_cap": "10719776",
+    "market_cap_display": "\u00a310.7m",
     "ticker": "BUC"
   },
   "BUCE.L": {
@@ -3210,6 +3210,19 @@
     "market_cap_display": "\u00a3334.8k",
     "ticker": "CHL"
   },
+  "CHLL.L": {
+    "business_description": "Chill Brands Group PLC sells and distributes nicotine-free vape products and other consumer packaged-goods in the United States and United Kingdom. It offers nicotine-free vapes under the Chill ZERO brand. The company\u2026",
+    "company_name": "Chill Brands Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:CHLL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-14T07:49:35.686887+00:00",
+    "market_cap": "575219",
+    "market_cap_display": "\u00a3575.2k",
+    "ticker": "CHLL"
+  },
   "CHP.L": {
     "business_description": "Caledonian Holdings PLC is a venture capital and private equity firm specializing in early, mid, late, growth capital, and special situation investments. The firm focuses on disruptive technology businesses; pre-IPO\u2026",
     "company_name": "Caledonian Holdings PLC",
@@ -3556,9 +3569,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:51:06.887158+00:00",
-    "market_cap": "35731880",
-    "market_cap_display": "\u00a335.7m",
+    "last_updated": "2026-12-14T07:49:39.000462+00:00",
+    "market_cap": "34111052",
+    "market_cap_display": "\u00a334.1m",
     "ticker": "COBR"
   },
   "CODE.L": {
@@ -3768,6 +3781,19 @@
     "market_cap": "80260344",
     "market_cap_display": "\u00a380.3m",
     "ticker": "CRPR"
+  },
+  "CRS.L": {
+    "business_description": "Crystal Amber Fund Limited is a closed-ended equity mutual fund launched by Crystal Amber Asset Management (Guernsey) Limited. It is managed by Crystal Amber Advisors (UK) LLP. The fund invests in the public equity\u2026",
+    "company_name": "Crystal Amber Fund Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:CRS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-14T07:49:31.063781+00:00",
+    "market_cap": "22027914",
+    "market_cap_display": "\u00a322.0m",
+    "ticker": "CRS"
   },
   "CRST.L": {
     "business_description": "Crest Nicholson Holdings plc engages in building residential homes in the United Kingdom. It develops and sells apartments, houses, and commercial properties. The company was founded in 1963 and is headquartered in\u2026",
@@ -6117,9 +6143,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-02T06:48:05.356387+00:00",
-    "market_cap": "246488560",
-    "market_cap_display": "\u00a3246.5m",
+    "last_updated": "2026-12-14T07:49:28.447244+00:00",
+    "market_cap": "243963040",
+    "market_cap_display": "\u00a3244.0m",
     "ticker": "GSF"
   },
   "GSK.L": {
@@ -7066,9 +7092,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-15T06:48:45.401931+00:00",
-    "market_cap": "2463917312",
-    "market_cap_display": "\u00a32.46bn",
+    "last_updated": "2026-12-14T07:49:29.088897+00:00",
+    "market_cap": "2451611392",
+    "market_cap_display": "\u00a32.45bn",
     "ticker": "INPP"
   },
   "INSG.L": {
@@ -7209,9 +7235,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T07:50:04.356278+00:00",
-    "market_cap": "3984548096",
-    "market_cap_display": "\u00a33.98bn",
+    "last_updated": "2026-12-14T07:49:38.358515+00:00",
+    "market_cap": "3750162944",
+    "market_cap_display": "\u00a33.75bn",
     "ticker": "ITH"
   },
   "ITIM.L": {
@@ -7313,9 +7339,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:10.147256+00:00",
-    "market_cap": "5792015",
-    "market_cap_display": "\u00a35.8m",
+    "last_updated": "2026-12-14T07:49:40.325517+00:00",
+    "market_cap": "4504901",
+    "market_cap_display": "\u00a34.5m",
     "ticker": "JAN"
   },
   "JAR.L": {
@@ -7872,9 +7898,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-30T07:48:14.052933+00:00",
-    "market_cap": "181157840",
-    "market_cap_display": "\u00a3181.2m",
+    "last_updated": "2026-12-14T07:49:36.360323+00:00",
+    "market_cap": "170805968",
+    "market_cap_display": "\u00a3170.8m",
     "ticker": "KP2"
   },
   "KR1.L": {
@@ -9515,6 +9541,19 @@
     "market_cap_display": "\u00a31.0m",
     "ticker": "NZI"
   },
+  "OBD.L": {
+    "business_description": "Oxford BioDynamics Plc, together with its subsidiaries, operates as a biotechnology company that y developing, and commercializing precision medicine tests for life-changing diseases in the United States and the United\u2026",
+    "company_name": "Oxford BioDynamics Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:OBD.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-14T07:49:27.140650+00:00",
+    "market_cap": "14785002",
+    "market_cap_display": "\u00a314.8m",
+    "ticker": "OBD"
+  },
   "OBI.L": {
     "business_description": "Ondine Biomedical Inc., a life-sciences company, engages in the development of activated antimicrobial therapies for the prevention and treatment of infections in Canada and internationally. Its primary product is\u2026",
     "company_name": "Ondine Biomedical Inc.",
@@ -11031,9 +11070,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T19:56:26.588469+00:00",
-    "market_cap": "96988037120",
-    "market_cap_display": "\u00a396.99bn",
+    "last_updated": "2026-12-14T07:49:29.736466+00:00",
+    "market_cap": "99557916672",
+    "market_cap_display": "\u00a399.56bn",
     "ticker": "RIO"
   },
   "RKH.L": {
@@ -11590,9 +11629,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T07:49:09.827894+00:00",
-    "market_cap": "107177336",
-    "market_cap_display": "\u00a3107.2m",
+    "last_updated": "2026-12-14T07:49:37.682061+00:00",
+    "market_cap": "111247368",
+    "market_cap_display": "\u00a3111.2m",
     "ticker": "SCLP"
   },
   "SCP.L": {
@@ -11837,9 +11876,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-27T19:49:37.326295+00:00",
-    "market_cap": "",
-    "market_cap_display": "",
+    "last_updated": "2026-12-14T07:49:26.498242+00:00",
+    "market_cap": "812824832",
+    "market_cap_display": "\u00a3812.8m",
     "ticker": "SER"
   },
   "SERE.L": {
@@ -12058,9 +12097,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:48:55.667345+00:00",
-    "market_cap": "7111378944",
-    "market_cap_display": "\u00a37.11bn",
+    "last_updated": "2026-12-14T07:49:33.089657+00:00",
+    "market_cap": "7375054336",
+    "market_cap_display": "\u00a37.38bn",
     "ticker": "SMIN"
   },
   "SMJ.L": {
@@ -13012,6 +13051,19 @@
     "market_cap_display": "\u00a37.5m",
     "ticker": "TEK"
   },
+  "TEK4.L": {
+    "business_description": "TEK4 Group Plc, through its subsidiaries, engages in the design, manufacture, and support of specialised hole-drilling systems used in the production of aero engine and industrial gas turbine components. The company\u2026",
+    "company_name": "TEK4 Group Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:TEK4.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-14T07:49:27.779952+00:00",
+    "market_cap": "68250000",
+    "market_cap_display": "\u00a368.2m",
+    "ticker": "TEK4"
+  },
   "TEM.L": {
     "business_description": "",
     "company_name": "Templeton Emerging Mkts Invmt Tr TEMIT",
@@ -13293,9 +13345,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-18T06:48:04.635067+00:00",
-    "market_cap": "35278552",
-    "market_cap_display": "\u00a335.3m",
+    "last_updated": "2026-12-14T07:49:30.387993+00:00",
+    "market_cap": "29398794",
+    "market_cap_display": "\u00a329.4m",
     "ticker": "TMO"
   },
   "TMT.L": {
@@ -13761,7 +13813,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:48:08.261365+00:00",
+    "last_updated": "2026-12-14T07:49:35.044009+00:00",
     "market_cap": "5020659",
     "market_cap_display": "\u00a35.0m",
     "ticker": "UFO"
@@ -14567,9 +14619,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T06:50:07.405756+00:00",
-    "market_cap": "260188320",
-    "market_cap_display": "\u00a3260.2m",
+    "last_updated": "2026-12-14T07:49:32.446016+00:00",
+    "market_cap": "304867136",
+    "market_cap_display": "\u00a3304.9m",
     "ticker": "WVIA"
   },
   "WYN.L": {
