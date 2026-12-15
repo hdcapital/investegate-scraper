@@ -1710,9 +1710,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T07:49:04.731947+00:00",
-    "market_cap": "4040473",
-    "market_cap_display": "\u00a34.0m",
+    "last_updated": "2026-12-15T07:48:35.036665+00:00",
+    "market_cap": "3003054",
+    "market_cap_display": "\u00a33.0m",
     "ticker": "AUTG"
   },
   "AUTO.L": {
@@ -1827,9 +1827,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:55.684622+00:00",
-    "market_cap": "216849317888",
-    "market_cap_display": "\u00a3216.85bn",
+    "last_updated": "2026-12-15T07:48:37.471206+00:00",
+    "market_cap": "219828060160",
+    "market_cap_display": "\u00a3219.83bn",
     "ticker": "AZN"
   },
   "B90.L": {
@@ -3517,9 +3517,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T19:51:57.530249+00:00",
-    "market_cap": "301442976",
-    "market_cap_display": "\u00a3301.4m",
+    "last_updated": "2026-12-15T07:48:41.142757+00:00",
+    "market_cap": "304189600",
+    "market_cap_display": "\u00a3304.2m",
     "ticker": "CNE"
   },
   "CNS.L": {
@@ -4537,16 +4537,16 @@
     "ticker": "ECR"
   },
   "EDEN.L": {
-    "business_description": "Eden Research plc, together with its subsidiaries, engages in the development and sale of biopesticides in Europe and the United Kingdom. The company offers foliar disease and insect control, open field and greenhouses,\u2026",
-    "company_name": "Eden Research plc",
+    "business_description": "Eden BioSolutions plc, together with its subsidiaries, biopesticides and plastic-free encapsulation technology for use in the global crop protection, animal health, and consumer products industries in Europe and the\u2026",
+    "company_name": "Eden BioSolutions plc",
     "currency": "GBp",
     "data_source": "yfinance:EDEN.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-26T06:47:43.161167+00:00",
-    "market_cap": "18879030",
-    "market_cap_display": "\u00a318.9m",
+    "last_updated": "2026-12-15T07:48:33.205780+00:00",
+    "market_cap": "20084076",
+    "market_cap_display": "\u00a320.1m",
     "ticker": "EDEN"
   },
   "EDIN.L": {
@@ -4622,9 +4622,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-16T06:48:57.639222+00:00",
-    "market_cap": "35050716",
-    "market_cap_display": "\u00a335.1m",
+    "last_updated": "2026-12-15T07:48:33.815952+00:00",
+    "market_cap": "24602906",
+    "market_cap_display": "\u00a324.6m",
     "ticker": "EGT"
   },
   "EGY.L": {
@@ -5246,9 +5246,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-01T06:50:39.930649+00:00",
-    "market_cap": "16901864",
-    "market_cap_display": "\u00a316.9m",
+    "last_updated": "2026-12-15T07:48:31.374320+00:00",
+    "market_cap": "19718842",
+    "market_cap_display": "\u00a319.7m",
     "ticker": "FIH"
   },
   "FIL.L": {
@@ -6135,6 +6135,19 @@
     "market_cap_display": "\u00a3672.0k",
     "ticker": "GSC"
   },
+  "GSCT.L": {
+    "business_description": "",
+    "company_name": "The Global Smaller Companies Trust Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:GSCT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-15T07:48:31.983234+00:00",
+    "market_cap": "762549632",
+    "market_cap_display": "\u00a3762.5m",
+    "ticker": "GSCT"
+  },
   "GSCU.L": {
     "business_description": "Great Southern Copper PLC, together with its subsidiaries, engages in the exploration and evaluation of mineral properties in Chile. It explores for gold, silver, and copper deposits. The company holds option to own\u2026",
     "company_name": "Great Southern Copper PLC",
@@ -6195,9 +6208,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T19:49:45.934654+00:00",
-    "market_cap": "1106698",
-    "market_cap_display": "\u00a31.1m",
+    "last_updated": "2026-12-15T07:48:39.919754+00:00",
+    "market_cap": "760620",
+    "market_cap_display": "\u00a3760.6k",
     "ticker": "GUN"
   },
   "GV1O.L": {
@@ -6572,9 +6585,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-19T19:51:43.671646+00:00",
-    "market_cap": "64826776",
-    "market_cap_display": "\u00a364.8m",
+    "last_updated": "2026-12-15T07:48:34.424796+00:00",
+    "market_cap": "63245640",
+    "market_cap_display": "\u00a363.2m",
     "ticker": "HOME"
   },
   "HPOW.L": {
@@ -7729,9 +7742,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T18:51:19.291198+00:00",
-    "market_cap": "23632208",
-    "market_cap_display": "\u00a323.6m",
+    "last_updated": "2026-12-15T07:48:36.865852+00:00",
+    "market_cap": "17376624",
+    "market_cap_display": "\u00a317.4m",
     "ticker": "KDNC"
   },
   "KEFI.L": {
@@ -9666,9 +9679,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-09T06:48:01.406470+00:00",
-    "market_cap": "39065084",
-    "market_cap_display": "\u00a339.1m",
+    "last_updated": "2026-12-15T07:48:29.408268+00:00",
+    "market_cap": "37453456",
+    "market_cap_display": "\u00a337.5m",
     "ticker": "OMG"
   },
   "OMI.L": {
@@ -9848,9 +9861,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:32.810275+00:00",
-    "market_cap": "9058836",
-    "market_cap_display": "\u00a39.1m",
+    "last_updated": "2026-12-15T07:48:36.253256+00:00",
+    "market_cap": "7834669",
+    "market_cap_display": "\u00a37.8m",
     "ticker": "ORR"
   },
   "OXB.L": {
@@ -10537,9 +10550,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T07:48:49.080079+00:00",
-    "market_cap": "25075546",
-    "market_cap_display": "\u00a325.1m",
+    "last_updated": "2026-12-15T07:48:38.706624+00:00",
+    "market_cap": "18004228",
+    "market_cap_display": "\u00a318.0m",
     "ticker": "PRO"
   },
   "PROC.L": {
@@ -10628,9 +10641,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-03T06:48:36.484519+00:00",
-    "market_cap": "266895120",
-    "market_cap_display": "\u00a3266.9m",
+    "last_updated": "2026-12-15T07:48:32.595237+00:00",
+    "market_cap": "253090208",
+    "market_cap_display": "\u00a3253.1m",
     "ticker": "PTAL"
   },
   "PTEC.L": {
@@ -11148,9 +11161,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-20T18:49:52.503163+00:00",
-    "market_cap": "83113136",
-    "market_cap_display": "\u00a383.1m",
+    "last_updated": "2026-12-15T07:48:35.643188+00:00",
+    "market_cap": "77762568",
+    "market_cap_display": "\u00a377.8m",
     "ticker": "RMMC"
   },
   "RMR.L": {
@@ -11408,9 +11421,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-24T06:48:18.089649+00:00",
-    "market_cap": "482512320",
-    "market_cap_display": "\u00a3482.5m",
+    "last_updated": "2026-12-15T07:48:30.019418+00:00",
+    "market_cap": "519628672",
+    "market_cap_display": "\u00a3519.6m",
     "ticker": "RWS"
   },
   "S32.L": {
@@ -11830,16 +11843,16 @@
     "ticker": "SEEN"
   },
   "SEI.L": {
-    "business_description": "Sintana Energy Inc. engages in the crude oil and natural gas exploration and development business. It holds various interests in five onshore and offshore petroleum exploration licenses in Namibia, as well as in\u2026",
+    "business_description": "Sintana Energy Inc. engages in the crude oil and natural gas exploration and development business in Angola, Namibia, and Urugay. It holds various interests in five onshore and offshore petroleum exploration licenses in\u2026",
     "company_name": "Sintana Energy Inc.",
     "currency": "GBp",
     "data_source": "yfinance:SEI.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T19:50:36.405515+00:00",
-    "market_cap": "89669200",
-    "market_cap_display": "\u00a389.7m",
+    "last_updated": "2026-12-15T07:48:39.313918+00:00",
+    "market_cap": "91070280",
+    "market_cap_display": "\u00a391.1m",
     "ticker": "SEI"
   },
   "SEIT.L": {
@@ -12136,9 +12149,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T07:49:08.773343+00:00",
-    "market_cap": "132129968",
-    "market_cap_display": "\u00a3132.1m",
+    "last_updated": "2026-12-15T07:48:40.530702+00:00",
+    "market_cap": "139158160",
+    "market_cap_display": "\u00a3139.2m",
     "ticker": "SML"
   },
   "SMSD.L": {
@@ -13293,9 +13306,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-07T06:48:57.680259+00:00",
-    "market_cap": "101340576",
-    "market_cap_display": "\u00a3101.3m",
+    "last_updated": "2026-12-15T07:48:28.800587+00:00",
+    "market_cap": "84630784",
+    "market_cap_display": "\u00a384.6m",
     "ticker": "TIG"
   },
   "TIME.L": {
@@ -14480,6 +14493,19 @@
     "market_cap": "1187560192",
     "market_cap_display": "\u00a31.19bn",
     "ticker": "WIZZ"
+  },
+  "WJG.L": {
+    "business_description": "Watkin Jones Plc engages in the development and the management of properties for residential occupation in the United Kingdom. The company operates through Student Accommodation, Build to Rent, Affordable Homes,\u2026",
+    "company_name": "Watkin Jones Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:WJG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-15T07:48:38.081132+00:00",
+    "market_cap": "35712780",
+    "market_cap_display": "\u00a335.7m",
+    "ticker": "WJG"
   },
   "WKP.L": {
     "business_description": "Workspace Group Plc is London's leading owner and operator of flexible workspace, currently managing 3.8 million sq. ft. of sustainable space at 50+ locations in London and the Southeast. They are home to nearly 4,000\u2026",
