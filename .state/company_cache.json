@@ -168,6 +168,19 @@
     "market_cap_display": "",
     "ticker": "3CNE"
   },
+  "3CRE.L": {
+    "business_description": "",
+    "company_name": "Leverage Shares 3x Salesforce.Com ETP Securities",
+    "currency": "EUR",
+    "data_source": "yfinance:3CRE.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-16T19:51:19.708111+00:00",
+    "market_cap": "",
+    "market_cap_display": "",
+    "ticker": "3CRE"
+  },
   "3DIE.L": {
     "business_description": "",
     "company_name": "Leverage Shares 3x Disney ETP Securities",
@@ -2080,16 +2093,16 @@
     "ticker": "BGEU"
   },
   "BGFD.L": {
-    "business_description": "",
-    "company_name": "Baillie Gifford Japan Ord",
+    "business_description": "The Baillie Gifford Japan Trust PLC is a closed ended equity mutual fund launched and managed by Baillie Gifford & Co Ltd. It is co-managed by Baillie Gifford & Co. The fund invests in the public equity markets of\u2026",
+    "company_name": "The Baillie Gifford Japan Trust PLC",
     "currency": "GBp",
     "data_source": "yfinance:BGFD.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T07:48:27.316859+00:00",
-    "market_cap": "671034560",
-    "market_cap_display": "\u00a3671.0m",
+    "last_updated": "2026-12-16T19:51:17.259981+00:00",
+    "market_cap": "623214976",
+    "market_cap_display": "\u00a3623.2m",
     "ticker": "BGFD"
   },
   "BGO.L": {
@@ -3107,16 +3120,16 @@
     "ticker": "CFYN"
   },
   "CGEO.L": {
-    "business_description": "Georgia Capital PLC is a private equity and venture capital firm specializing in early stage, organic growth and acquisitions. It considers Greenfields through mature stage companies. The firm typically invests in\u2026",
+    "business_description": "Georgia Capital PLC is a private equity and venture capital firm specializing in early stage, organic growth and acquisitions. It considers Greenfields through mature stage companies. The firm prefers to invest through\u2026",
     "company_name": "Georgia Capital PLC",
     "currency": "GBp",
     "data_source": "yfinance:CGEO.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-28T07:48:26.678301+00:00",
-    "market_cap": "1258226944",
-    "market_cap_display": "\u00a31.26bn",
+    "last_updated": "2026-12-16T19:51:17.873184+00:00",
+    "market_cap": "1345504768",
+    "market_cap_display": "\u00a31.35bn",
     "ticker": "CGEO"
   },
   "CGL.L": {
@@ -3952,16 +3965,16 @@
     "ticker": "CTL"
   },
   "CTPE.L": {
-    "business_description": "",
-    "company_name": "CT Private Equity Trust Ord",
+    "business_description": "CT Private Equity Trust PLC, formerly known as BMO Private Equity Trust Plc specializes in secondary indirect, direct, and investing in other funds. Within investing in other funds, the fund specializes in private\u2026",
+    "company_name": "CT Private Equity Trust PLC",
     "currency": "GBp",
     "data_source": "yfinance:CTPE.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:18.769728+00:00",
-    "market_cap": "332721504",
-    "market_cap_display": "\u00a3332.7m",
+    "last_updated": "2026-12-16T19:51:22.199616+00:00",
+    "market_cap": "333791328",
+    "market_cap_display": "\u00a3333.8m",
     "ticker": "CTPE"
   },
   "CTUK.L": {
@@ -7027,9 +7040,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T19:50:19.280942+00:00",
-    "market_cap": "25531207680",
-    "market_cap_display": "\u00a325.53bn",
+    "last_updated": "2026-12-16T19:51:15.349780+00:00",
+    "market_cap": "26890340352",
+    "market_cap_display": "\u00a326.89bn",
     "ticker": "IMB"
   },
   "IMI.L": {
@@ -8509,9 +8522,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T19:50:49.859398+00:00",
-    "market_cap": "268795424",
-    "market_cap_display": "\u00a3268.8m",
+    "last_updated": "2026-12-16T19:51:14.679343+00:00",
+    "market_cap": "269770208",
+    "market_cap_display": "\u00a3269.8m",
     "ticker": "MCG"
   },
   "MCJ.L": {
@@ -8886,9 +8899,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:33.387815+00:00",
-    "market_cap": "114997896",
-    "market_cap_display": "\u00a3115.0m",
+    "last_updated": "2026-12-16T19:51:23.427434+00:00",
+    "market_cap": "104052760",
+    "market_cap_display": "\u00a3104.1m",
     "ticker": "MOTR"
   },
   "MPAC.L": {
@@ -10030,9 +10043,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-24T07:49:45.524037+00:00",
-    "market_cap": "59824536",
-    "market_cap_display": "\u00a359.8m",
+    "last_updated": "2026-12-16T19:51:21.590057+00:00",
+    "market_cap": "60935868",
+    "market_cap_display": "\u00a360.9m",
     "ticker": "PCIP"
   },
   "PCT.L": {
@@ -12292,9 +12305,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:32.159240+00:00",
-    "market_cap": "166544848",
-    "market_cap_display": "\u00a3166.5m",
+    "last_updated": "2026-12-16T19:51:24.042572+00:00",
+    "market_cap": "164641472",
+    "market_cap_display": "\u00a3164.6m",
     "ticker": "SNWS"
   },
   "SNX.L": {
@@ -14833,16 +14846,16 @@
     "ticker": "YNGA"
   },
   "YOU.L": {
-    "business_description": "YouGov plc provides online market research services in the United Kingdom, the Americas, the Middle East, Mainland Europe, India, and the Asia Pacific. It operates through three divisions: Data Products, Research, and\u2026",
+    "business_description": "YouGov plc engages in the provision of market research, data analytics, and related services in the United Kingdom, the Americas, the Middle East, Mainland Europe, India, and the Asia Pacific. It operates in three\u2026",
     "company_name": "YouGov plc",
     "currency": "GBp",
     "data_source": "yfinance:YOU.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T06:48:35.814214+00:00",
-    "market_cap": "315628768",
-    "market_cap_display": "\u00a3315.6m",
+    "last_updated": "2026-12-16T19:51:19.100746+00:00",
+    "market_cap": "286005600",
+    "market_cap_display": "\u00a3286.0m",
     "ticker": "YOU"
   },
   "YU.L": {
