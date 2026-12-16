@@ -696,9 +696,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-04T19:50:58.056768+00:00",
-    "market_cap": "348478784",
-    "market_cap_display": "\u00a3348.5m",
+    "last_updated": "2026-12-16T07:53:34.102476+00:00",
+    "market_cap": "484491840",
+    "market_cap_display": "\u00a3484.5m",
     "ticker": "ACG"
   },
   "ACSO.L": {
@@ -1437,9 +1437,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-16T06:48:58.314550+00:00",
-    "market_cap": "16639105",
-    "market_cap_display": "\u00a316.6m",
+    "last_updated": "2026-12-16T07:53:28.551532+00:00",
+    "market_cap": "15577010",
+    "market_cap_display": "\u00a315.6m",
     "ticker": "ART"
   },
   "ASAI.L": {
@@ -1528,7 +1528,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:21.787841+00:00",
+    "last_updated": "2026-12-16T07:53:25.468670+00:00",
     "market_cap": "3879992",
     "market_cap_display": "\u00a33.9m",
     "ticker": "AST"
@@ -2321,9 +2321,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T06:48:22.023383+00:00",
-    "market_cap": "148331954176",
-    "market_cap_display": "\u00a3148.33bn",
+    "last_updated": "2026-12-16T07:53:27.934597+00:00",
+    "market_cap": "121729753088",
+    "market_cap_display": "\u00a3121.73bn",
     "ticker": "BNC"
   },
   "BNZL.L": {
@@ -2438,9 +2438,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T20:02:43.498686+00:00",
-    "market_cap": "88012103680",
-    "market_cap_display": "\u00a388.01bn",
+    "last_updated": "2026-12-16T07:53:26.693949+00:00",
+    "market_cap": "81814937600",
+    "market_cap_display": "\u00a381.81bn",
     "ticker": "BP"
   },
   "BPCP.L": {
@@ -2789,9 +2789,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:25.021969+00:00",
-    "market_cap": "222637952",
-    "market_cap_display": "\u00a3222.6m",
+    "last_updated": "2026-12-16T07:53:38.368678+00:00",
+    "market_cap": "226445904",
+    "market_cap_display": "\u00a3226.4m",
     "ticker": "CABP"
   },
   "CAGL.L": {
@@ -3062,9 +3062,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T07:49:02.012754+00:00",
-    "market_cap": "5428880",
-    "market_cap_display": "\u00a35.4m",
+    "last_updated": "2026-12-16T07:53:32.885792+00:00",
+    "market_cap": "8531098",
+    "market_cap_display": "\u00a38.5m",
     "ticker": "CDL"
   },
   "CEPS.L": {
@@ -3118,6 +3118,19 @@
     "market_cap": "1258226944",
     "market_cap_display": "\u00a31.26bn",
     "ticker": "CGEO"
+  },
+  "CGL.L": {
+    "business_description": "Castelnau Group Limited operates as an investment company. The company was incorporated in 2020 and is based in Saint Peter Port, the United Kingdom.",
+    "company_name": "Castelnau Group Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:CGL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-16T07:53:29.157993+00:00",
+    "market_cap": "300157248",
+    "market_cap_display": "\u00a3300.2m",
+    "ticker": "CGL"
   },
   "CHA.L": {
     "business_description": "Chaleit Holdings PLC provides cyber security consultancy services in the United Kingdom. It offers penetration testing, adversary simulation, AI security, cyber resilience, devsecops engineering, controls validation,\u2026",
@@ -3322,9 +3335,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:45.178683+00:00",
-    "market_cap": "7828851",
-    "market_cap_display": "\u00a37.8m",
+    "last_updated": "2026-12-16T07:53:33.491213+00:00",
+    "market_cap": "6524043",
+    "market_cap_display": "\u00a36.5m",
     "ticker": "CLA"
   },
   "CLBS.L": {
@@ -3660,9 +3673,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-12T07:50:18.453266+00:00",
-    "market_cap": "78442928",
-    "market_cap_display": "\u00a378.4m",
+    "last_updated": "2026-12-16T07:53:35.931938+00:00",
+    "market_cap": "70789952",
+    "market_cap_display": "\u00a370.8m",
     "ticker": "CORA"
   },
   "CORD.L": {
@@ -5740,9 +5753,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:30.876705+00:00",
-    "market_cap": "1137163264",
-    "market_cap_display": "\u00a31.14bn",
+    "last_updated": "2026-12-16T07:53:24.233198+00:00",
+    "market_cap": "1097903616",
+    "market_cap_display": "\u00a31.10bn",
     "ticker": "GDWN"
   },
   "GELN.L": {
@@ -6598,9 +6611,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T07:49:47.366098+00:00",
-    "market_cap": "85075064",
-    "market_cap_display": "\u00a385.1m",
+    "last_updated": "2026-12-16T07:53:32.276023+00:00",
+    "market_cap": "79615704",
+    "market_cap_display": "\u00a379.6m",
     "ticker": "HPOW"
   },
   "HREE.L": {
@@ -7344,6 +7357,19 @@
     "market_cap_display": "\u00a333.9m",
     "ticker": "IXI"
   },
+  "JAGI.L": {
+    "business_description": "",
+    "company_name": "JPMorgan Asia Growth & Income Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:JAGI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-16T07:53:23.607161+00:00",
+    "market_cap": "323819776",
+    "market_cap_display": "\u00a3323.8m",
+    "ticker": "JAGI"
+  },
   "JAM.L": {
     "business_description": "",
     "company_name": "JPMorgan American Ord",
@@ -7534,9 +7560,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-09T06:48:00.089430+00:00",
-    "market_cap": "3327131392",
-    "market_cap_display": "\u00a33.33bn",
+    "last_updated": "2026-12-16T07:53:36.543936+00:00",
+    "market_cap": "3016662272",
+    "market_cap_display": "\u00a33.02bn",
     "ticker": "JGGI"
   },
   "JHD.L": {
@@ -7551,6 +7577,19 @@
     "market_cap": "533006624",
     "market_cap_display": "\u00a3533.0m",
     "ticker": "JHD"
+  },
+  "JIGI.L": {
+    "business_description": "",
+    "company_name": "JPMorgan India Growth & Income plc",
+    "currency": "GBp",
+    "data_source": "yfinance:JIGI.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-16T07:53:26.082807+00:00",
+    "market_cap": "432680672",
+    "market_cap_display": "\u00a3432.7m",
+    "ticker": "JIGI"
   },
   "JIM.L": {
     "business_description": "Jarvis Securities plc, through its subsidiary, Jarvis Investment Management Limited, provides stock broking services to retail and institutional clients in the United Kingdom. The company offers retail execution-only\u2026",
@@ -7703,9 +7742,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:51:06.904069+00:00",
-    "market_cap": "208207584",
-    "market_cap_display": "\u00a3208.2m",
+    "last_updated": "2026-12-16T07:53:30.986946+00:00",
+    "market_cap": "197003584",
+    "market_cap_display": "\u00a3197.0m",
     "ticker": "JUSC"
   },
   "KAP.L": {
@@ -10264,9 +10303,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T07:49:31.404091+00:00",
-    "market_cap": "117856280",
-    "market_cap_display": "\u00a3117.9m",
+    "last_updated": "2026-12-16T07:53:29.768550+00:00",
+    "market_cap": "104999232",
+    "market_cap_display": "\u00a3105.0m",
     "ticker": "PLSR"
   },
   "PLUS.L": {
@@ -10602,9 +10641,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T06:48:17.724786+00:00",
-    "market_cap": "418617088",
-    "market_cap_display": "\u00a3418.6m",
+    "last_updated": "2026-12-16T07:53:30.376041+00:00",
+    "market_cap": "377053760",
+    "market_cap_display": "\u00a3377.1m",
     "ticker": "PRV"
   },
   "PSDL.L": {
@@ -11525,9 +11564,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-08T06:48:42.815005+00:00",
-    "market_cap": "38424700",
-    "market_cap_display": "\u00a338.4m",
+    "last_updated": "2026-12-16T07:53:35.320005+00:00",
+    "market_cap": "22934666",
+    "market_cap_display": "\u00a322.9m",
     "ticker": "SAR"
   },
   "SATS.L": {
@@ -12656,9 +12695,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:24.374888+00:00",
-    "market_cap": "253532208",
-    "market_cap_display": "\u00a3253.5m",
+    "last_updated": "2026-12-16T07:53:22.993551+00:00",
+    "market_cap": "246106560",
+    "market_cap_display": "\u00a3246.1m",
     "ticker": "STS"
   },
   "STVG.L": {
@@ -12981,9 +13020,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T07:49:28.982074+00:00",
-    "market_cap": "7073791",
-    "market_cap_display": "\u00a37.1m",
+    "last_updated": "2026-12-16T07:53:27.309438+00:00",
+    "market_cap": "4653810",
+    "market_cap_display": "\u00a34.7m",
     "ticker": "TAP"
   },
   "TAPH.L": {
@@ -13449,7 +13488,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-07T06:48:46.766283+00:00",
+    "last_updated": "2026-12-16T07:53:38.977981+00:00",
     "market_cap": "266164640",
     "market_cap_display": "\u00a3266.2m",
     "ticker": "TPFG"
@@ -13514,7 +13553,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T19:51:56.905768+00:00",
+    "last_updated": "2026-12-16T07:53:37.760774+00:00",
     "market_cap": "218667504",
     "market_cap_display": "\u00a3218.7m",
     "ticker": "TRB"
@@ -14710,9 +14749,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T18:51:52.459234+00:00",
-    "market_cap": "32057512",
-    "market_cap_display": "\u00a332.1m",
+    "last_updated": "2026-12-16T07:53:24.862969+00:00",
+    "market_cap": "26348642",
+    "market_cap_display": "\u00a326.3m",
     "ticker": "XPF"
   },
   "XPP.L": {
@@ -14827,9 +14866,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T19:52:46.571372+00:00",
-    "market_cap": "30454538",
-    "market_cap_display": "\u00a330.5m",
+    "last_updated": "2026-12-16T07:53:34.707563+00:00",
+    "market_cap": "32281810",
+    "market_cap_display": "\u00a332.3m",
     "ticker": "ZAM"
   },
   "ZCC.L": {
