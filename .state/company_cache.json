@@ -1638,16 +1638,16 @@
     "ticker": "ATOM"
   },
   "ATR.L": {
-    "business_description": "Schroders Investment Trusts - Schroder Asian Total Return Investment Company plc is a closed ended equity mutual fund launched by Schroder Unit Trusts Limited. The fund is co-managed by Schroder Investment Management\u2026",
-    "company_name": "Schroders Investment Trusts - Schroder Asian Total Return Investment Company plc",
+    "business_description": "",
+    "company_name": "Schroder Asian Total Return Inv. Company",
     "currency": "GBp",
     "data_source": "yfinance:ATR.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-24T18:51:04.697583+00:00",
-    "market_cap": "669457024",
-    "market_cap_display": "\u00a3669.5m",
+    "last_updated": "2026-12-17T07:48:20.406381+00:00",
+    "market_cap": "841532544",
+    "market_cap_display": "\u00a3841.5m",
     "ticker": "ATR"
   },
   "ATT.L": {
@@ -4003,6 +4003,19 @@
     "market_cap_display": "\u00a33.04bn",
     "ticker": "CTY"
   },
+  "CURY.L": {
+    "business_description": "Currys plc operates as a omnichannel retailer of technology products and services in the United Kingdom, Ireland, Norway, Sweden, Finland, Denmark, Iceland, Greenland, and the Faroe Islands. It offers consumer\u2026",
+    "company_name": "Currys plc",
+    "currency": "GBp",
+    "data_source": "yfinance:CURY.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-17T07:48:09.870308+00:00",
+    "market_cap": "1420575104",
+    "market_cap_display": "\u00a31.42bn",
+    "ticker": "CURY"
+  },
   "CVSG.L": {
     "business_description": "CVS Group plc, together with its subsidiaries, engages in veterinary, online pharmacy, and retail businesses in the United Kingdom and Australia. It operates through the Veterinary Practices, Laboratories, and Online\u2026",
     "company_name": "CVS Group plc",
@@ -5961,9 +5974,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:21.141744+00:00",
-    "market_cap": "161299264",
-    "market_cap_display": "\u00a3161.3m",
+    "last_updated": "2026-12-17T07:48:15.729036+00:00",
+    "market_cap": "128924112",
+    "market_cap_display": "\u00a3128.9m",
     "ticker": "GLE"
   },
   "GLR.L": {
@@ -7820,9 +7833,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:13.345264+00:00",
-    "market_cap": "28683550",
-    "market_cap_display": "\u00a328.7m",
+    "last_updated": "2026-12-17T07:48:19.723577+00:00",
+    "market_cap": "13919959",
+    "market_cap_display": "\u00a313.9m",
     "ticker": "KEN"
   },
   "KETL.L": {
@@ -9198,9 +9211,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:22.410360+00:00",
-    "market_cap": "2272822784",
-    "market_cap_display": "\u00a32.27bn",
+    "last_updated": "2026-12-17T07:48:17.062517+00:00",
+    "market_cap": "2208849408",
+    "market_cap_display": "\u00a32.21bn",
     "ticker": "MYI"
   },
   "MYSE.L": {
@@ -9991,9 +10004,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-14T06:49:40.250483+00:00",
-    "market_cap": "155849776",
-    "market_cap_display": "\u00a3155.8m",
+    "last_updated": "2026-12-17T07:48:18.396664+00:00",
+    "market_cap": "82193648",
+    "market_cap_display": "\u00a382.2m",
     "ticker": "PANR"
   },
   "PAT.L": {
@@ -10030,9 +10043,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:51:04.143555+00:00",
-    "market_cap": "520858752",
-    "market_cap_display": "\u00a3520.9m",
+    "last_updated": "2026-12-17T07:48:10.515300+00:00",
+    "market_cap": "515519488",
+    "market_cap_display": "\u00a3515.5m",
     "ticker": "PCGH"
   },
   "PCIP.L": {
@@ -10823,9 +10836,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:24.272724+00:00",
-    "market_cap": "45496904",
-    "market_cap_display": "\u00a345.5m",
+    "last_updated": "2026-12-17T07:48:16.407549+00:00",
+    "market_cap": "29248010",
+    "market_cap_display": "\u00a329.2m",
     "ticker": "QED"
   },
   "QHE.L": {
@@ -10836,9 +10849,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T19:50:57.214121+00:00",
-    "market_cap": "8997371",
-    "market_cap_display": "\u00a39.0m",
+    "last_updated": "2026-12-17T07:48:15.088556+00:00",
+    "market_cap": "3551844",
+    "market_cap_display": "\u00a33.6m",
     "ticker": "QHE"
   },
   "QQ.L": {
@@ -11395,9 +11408,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T07:48:23.470428+00:00",
-    "market_cap": "1239702272",
-    "market_cap_display": "\u00a31.24bn",
+    "last_updated": "2026-12-17T07:48:13.780024+00:00",
+    "market_cap": "1248251904",
+    "market_cap_display": "\u00a31.25bn",
     "ticker": "RSG"
   },
   "RST.L": {
@@ -11915,9 +11928,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-25T06:47:47.330923+00:00",
-    "market_cap": "395635424",
-    "market_cap_display": "\u00a3395.6m",
+    "last_updated": "2026-12-17T07:48:12.484845+00:00",
+    "market_cap": "285465344",
+    "market_cap_display": "\u00a3285.5m",
     "ticker": "SEIT"
   },
   "SEPL.L": {
@@ -12804,6 +12817,19 @@
     "market_cap_display": "\u00a31.03bn",
     "ticker": "SUPR"
   },
+  "SURE.L": {
+    "business_description": "",
+    "company_name": "Sure Ventures Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:SURE.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-17T07:48:11.843852+00:00",
+    "market_cap": "2345735",
+    "market_cap_display": "\u00a32.3m",
+    "ticker": "SURE"
+  },
   "SUS.L": {
     "business_description": "S&U plc, together with its subsidiaries, provides motor, property bridging, and specialist finance services in the United Kingdom. It operates through Motor Finance and Property Bridging Finance. The company was\u2026",
     "company_name": "S&U plc",
@@ -13103,6 +13129,19 @@
     "market_cap_display": "\u00a3584.3m",
     "ticker": "TBTG"
   },
+  "TCAP.L": {
+    "business_description": "TP ICAP Group PLC provides intermediary services, contextual insights, trade execution, pre-trade and settlement services, and data-led solutions in Europe, the Middle East, Africa, the Americas, and the Asia Pacific.\u2026",
+    "company_name": "TP ICAP Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:TCAP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-17T07:48:14.435209+00:00",
+    "market_cap": "2246347520",
+    "market_cap_display": "\u00a32.25bn",
+    "ticker": "TCAP"
+  },
   "TCF.L": {
     "business_description": "Theracryf Plc, a clinical stage therapeutics company, engages in the development of therapeutics for behavioural brain disorders. The company develops orexin-1 antagonist for the treatment of binge eating disorder and\u2026",
     "company_name": "Theracryf Plc",
@@ -13241,9 +13280,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T07:49:49.527670+00:00",
-    "market_cap": "16775542",
-    "market_cap_display": "\u00a316.8m",
+    "last_updated": "2026-12-17T07:48:17.748052+00:00",
+    "market_cap": "15028088",
+    "market_cap_display": "\u00a315.0m",
     "ticker": "TGP"
   },
   "TGR.L": {
@@ -14450,9 +14489,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-23T06:48:18.138448+00:00",
-    "market_cap": "178461600",
-    "market_cap_display": "\u00a3178.5m",
+    "last_updated": "2026-12-17T07:48:19.040637+00:00",
+    "market_cap": "139296048",
+    "market_cap_display": "\u00a3139.3m",
     "ticker": "W7L"
   },
   "WATR.L": {
@@ -14506,6 +14545,19 @@
     "market_cap": "21299508",
     "market_cap_display": "\u00a321.3m",
     "ticker": "WINK"
+  },
+  "WINV.L": {
+    "business_description": "Axa Property Trust specializes in investments in commercial properties which are predominantly freehold (or its equivalent) and in the following segments of the commercial property market: offices, retail (both in and\u2026",
+    "company_name": "Worsley Investors Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:WINV.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-17T07:48:11.168772+00:00",
+    "market_cap": "9683647",
+    "market_cap_display": "\u00a39.7m",
+    "ticker": "WINV"
   },
   "WISE.L": {
     "business_description": "Wise Group plc provides cross-border and domestic financial services in the United Kingdom, the rest of Europe, the Asia-Pacific, North America, and internationally. It offers money transfers, currency conversions, and\u2026",
