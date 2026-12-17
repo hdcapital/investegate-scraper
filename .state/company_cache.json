@@ -1190,9 +1190,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T19:51:54.261980+00:00",
-    "market_cap": "618685504",
-    "market_cap_display": "\u00a3618.7m",
+    "last_updated": "2026-12-17T19:51:32.441958+00:00",
+    "market_cap": "619998016",
+    "market_cap_display": "\u00a3620.0m",
     "ticker": "AMS"
   },
   "ANG.L": {
@@ -3101,9 +3101,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:51:09.316366+00:00",
-    "market_cap": "248148672",
-    "market_cap_display": "\u00a3248.1m",
+    "last_updated": "2026-12-17T19:51:33.154646+00:00",
+    "market_cap": "221561296",
+    "market_cap_display": "\u00a3221.6m",
     "ticker": "CER"
   },
   "CFYN.L": {
@@ -3257,9 +3257,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T19:51:48.577356+00:00",
-    "market_cap": "2533648",
-    "market_cap_display": "\u00a32.5m",
+    "last_updated": "2026-12-17T19:51:24.928137+00:00",
+    "market_cap": "1582903",
+    "market_cap_display": "\u00a31.6m",
     "ticker": "CHP"
   },
   "CHRT.L": {
@@ -3478,9 +3478,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:48:51.345236+00:00",
-    "market_cap": "49991568",
-    "market_cap_display": "\u00a350.0m",
+    "last_updated": "2026-12-17T19:51:27.693566+00:00",
+    "market_cap": "64213308",
+    "market_cap_display": "\u00a364.2m",
     "ticker": "CML"
   },
   "CMPG.L": {
@@ -3608,8 +3608,8 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:25.012068+00:00",
-    "market_cap": "1562236",
+    "last_updated": "2026-12-17T19:51:24.204776+00:00",
+    "market_cap": "1602293",
     "market_cap_display": "\u00a31.6m",
     "ticker": "CODE"
   },
@@ -4219,9 +4219,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T07:49:16.963058+00:00",
-    "market_cap": "40354091008",
-    "market_cap_display": "\u00a340.35bn",
+    "last_updated": "2026-12-17T19:51:33.854646+00:00",
+    "market_cap": "42813157376",
+    "market_cap_display": "\u00a342.81bn",
     "ticker": "DGE"
   },
   "DGI9.L": {
@@ -4895,9 +4895,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-18T07:48:53.074274+00:00",
-    "market_cap": "516450112",
-    "market_cap_display": "\u00a3516.5m",
+    "last_updated": "2026-12-17T19:51:27.000480+00:00",
+    "market_cap": "478297952",
+    "market_cap_display": "\u00a3478.3m",
     "ticker": "ENQ"
   },
   "ENRG.L": {
@@ -6681,6 +6681,19 @@
     "market_cap_display": "\u00a369.0m",
     "ticker": "HSD"
   },
+  "HSL.L": {
+    "business_description": "",
+    "company_name": "Henderson Smaller Companies Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:HSL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-17T19:51:26.283399+00:00",
+    "market_cap": "501654496",
+    "market_cap_display": "\u00a3501.7m",
+    "ticker": "HSL"
+  },
   "HSM.L": {
     "business_description": "Samuel Heath & Sons plc, together with its subsidiaries, engages in the manufacture and sale of various products in the builders' hardware and bathroom field in the United Kingdom. It offers basin ancillaries and taps;\u2026",
     "company_name": "Samuel Heath & Sons plc",
@@ -6871,9 +6884,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-22T18:50:50.205205+00:00",
-    "market_cap": "214182",
-    "market_cap_display": "\u00a3214.2k",
+    "last_updated": "2026-12-17T19:51:29.068821+00:00",
+    "market_cap": "271954",
+    "market_cap_display": "\u00a3272.0k",
     "ticker": "ICON"
   },
   "IDHC.L": {
@@ -8964,9 +8977,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-04T19:50:58.871703+00:00",
-    "market_cap": "2761423",
-    "market_cap_display": "\u00a32.8m",
+    "last_updated": "2026-12-17T19:51:29.785851+00:00",
+    "market_cap": "3028658",
+    "market_cap_display": "\u00a33.0m",
     "ticker": "MPL"
   },
   "MPO.L": {
@@ -9302,9 +9315,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-21T06:48:33.761522+00:00",
-    "market_cap": "500000000",
-    "market_cap_display": "\u00a3500.0m",
+    "last_updated": "2026-12-17T19:51:31.796094+00:00",
+    "market_cap": "498149984",
+    "market_cap_display": "\u00a3498.1m",
     "ticker": "NAS"
   },
   "NAVF.L": {
@@ -9406,9 +9419,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:48:01.793772+00:00",
-    "market_cap": "287600032",
-    "market_cap_display": "\u00a3287.6m",
+    "last_updated": "2026-12-17T19:51:30.486181+00:00",
+    "market_cap": "278972032",
+    "market_cap_display": "\u00a3279.0m",
     "ticker": "NESF"
   },
   "NET.L": {
@@ -14723,9 +14736,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:41.583136+00:00",
-    "market_cap": "24269552",
-    "market_cap_display": "\u00a324.3m",
+    "last_updated": "2026-12-17T19:51:31.149510+00:00",
+    "market_cap": "25348200",
+    "market_cap_display": "\u00a325.3m",
     "ticker": "WSP"
   },
   "WTB.L": {
@@ -14801,7 +14814,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T19:52:44.900023+00:00",
+    "last_updated": "2026-12-17T19:51:25.617028+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "XGDU"
