@@ -85,9 +85,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:13.563399+00:00",
-    "market_cap": "76945296",
-    "market_cap_display": "\u00a376.9m",
+    "last_updated": "2026-12-18T07:48:14.196367+00:00",
+    "market_cap": "84531456",
+    "market_cap_display": "\u00a384.5m",
     "ticker": "1SN"
   },
   "33JE.L": {
@@ -1515,9 +1515,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T19:52:47.110855+00:00",
-    "market_cap": "45668920",
-    "market_cap_display": "\u00a345.7m",
+    "last_updated": "2026-12-18T07:48:14.812004+00:00",
+    "market_cap": "40393088",
+    "market_cap_display": "\u00a340.4m",
     "ticker": "ASLI"
   },
   "ASPL.L": {
@@ -2261,6 +2261,19 @@
     "market_cap_display": "\u00a311.8m",
     "ticker": "BLOE"
   },
+  "BLU.L": {
+    "business_description": "Blue Star Capital plc is a private equity and venture capital firm specializing in investments in seed, early stage, and late-stage companies, including buyouts. The firm provides funding for shell companies at the\u2026",
+    "company_name": "Blue Star Capital plc",
+    "currency": "GBp",
+    "data_source": "yfinance:BLU.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-18T07:48:15.423276+00:00",
+    "market_cap": "1789363",
+    "market_cap_display": "\u00a31.8m",
+    "ticker": "BLU"
+  },
   "BMD.L": {
     "business_description": "Baronsmead Second Venture Trust plc is a venture capital trust managed by ISIS Equity Partners LLP. It invests in a portfolio of unquoted companies in the United Kingdom. The trust primarily invests in the media,\u2026",
     "company_name": "Baronsmead Second Venture Trust plc",
@@ -2898,6 +2911,19 @@
     "market_cap_display": "\u00a3240.0m",
     "ticker": "CARD"
   },
+  "CAS.L": {
+    "business_description": "Candessa AI Plc, a technology company, provides data infrastructure and AI-powered tools in the United Kingdom. The company offers central bank analysis solutions for tagged, searchable, machine-readable data; corporate\u2026",
+    "company_name": "Candessa AI Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:CAS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-18T07:48:11.058916+00:00",
+    "market_cap": "10090520",
+    "market_cap_display": "\u00a310.1m",
+    "ticker": "CAS"
+  },
   "CASP.L": {
     "business_description": "Caspian Sunrise plc engages in the exploration and production of crude oil. The company operates through four segments: Exploration for and Production of Crude Oil; Onshore Drilling Services; Offshore Drilling Services;\u2026",
     "company_name": "Caspian Sunrise plc",
@@ -3036,9 +3062,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T06:50:26.656854+00:00",
-    "market_cap": "53532544",
-    "market_cap_display": "\u00a353.5m",
+    "last_updated": "2026-12-18T07:48:08.376632+00:00",
+    "market_cap": "51624288",
+    "market_cap_display": "\u00a351.6m",
     "ticker": "CCT"
   },
   "CDFF.L": {
@@ -3521,6 +3547,19 @@
     "market_cap": "7958750",
     "market_cap_display": "\u00a38.0m",
     "ticker": "CMRS"
+  },
+  "CMX.L": {
+    "business_description": "Catalyst Media Group plc, together with its subsidiaries, engages in the racing content and services, and content creation businesses worldwide. The company provides betting services to retail and online operators,\u2026",
+    "company_name": "Catalyst Media Group plc",
+    "currency": "GBp",
+    "data_source": "yfinance:CMX.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-18T07:48:12.894395+00:00",
+    "market_cap": "9464413",
+    "market_cap_display": "\u00a39.5m",
+    "ticker": "CMX"
   },
   "CNC.L": {
     "business_description": "Concurrent Technologies Plc, together with its subsidiaries, designs, develops, manufactures, and markets single board computers for system integrators and original equipment manufacturers in the United Kingdom, the\u2026",
@@ -5701,9 +5740,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:17.540393+00:00",
-    "market_cap": "988341120",
-    "market_cap_display": "\u00a3988.3m",
+    "last_updated": "2026-12-18T07:48:11.672821+00:00",
+    "market_cap": "995630912",
+    "market_cap_display": "\u00a3995.6m",
     "ticker": "GAMA"
   },
   "GATC.L": {
@@ -8795,9 +8834,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T07:49:00.024171+00:00",
-    "market_cap": "4265454",
-    "market_cap_display": "\u00a34.3m",
+    "last_updated": "2026-12-18T07:48:09.702428+00:00",
+    "market_cap": "476727",
+    "market_cap_display": "\u00a3476.7k",
     "ticker": "MIND"
   },
   "MIRI.L": {
@@ -8821,9 +8860,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-04T07:48:38.061682+00:00",
-    "market_cap": "105260480",
-    "market_cap_display": "\u00a3105.3m",
+    "last_updated": "2026-12-18T07:48:16.032629+00:00",
+    "market_cap": "96563896",
+    "market_cap_display": "\u00a396.6m",
     "ticker": "MKA"
   },
   "MNKS.L": {
@@ -9471,9 +9510,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-11T07:49:37.665178+00:00",
-    "market_cap": "2740236",
-    "market_cap_display": "\u00a32.7m",
+    "last_updated": "2026-12-18T07:48:08.994369+00:00",
+    "market_cap": "1892068",
+    "market_cap_display": "\u00a31.9m",
     "ticker": "NFX"
   },
   "NG.L": {
@@ -11070,9 +11109,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T19:50:21.326266+00:00",
-    "market_cap": "13146593",
-    "market_cap_display": "\u00a313.1m",
+    "last_updated": "2026-12-18T07:48:12.281259+00:00",
+    "market_cap": "11554189",
+    "market_cap_display": "\u00a311.6m",
     "ticker": "RESI"
   },
   "REVB.L": {
@@ -11647,6 +11686,19 @@
     "market_cap_display": "\u00a318.4m",
     "ticker": "SBAR"
   },
+  "SBO.L": {
+    "business_description": "",
+    "company_name": "Schroder British Opportunities Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:SBO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-18T07:48:07.134826+00:00",
+    "market_cap": "47296000",
+    "market_cap_display": "\u00a347.3m",
+    "ticker": "SBO"
+  },
   "SBRE.L": {
     "business_description": "Sabre Insurance Group plc, through its subsidiaries, writes general insurance for motor vehicles in the United Kingdom. It offers taxi, private car, and motorcycle insurance through a network of insurance brokers, as\u2026",
     "company_name": "Sabre Insurance Group plc",
@@ -11889,9 +11941,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T19:50:41.974915+00:00",
-    "market_cap": "155987008",
-    "market_cap_display": "\u00a3156.0m",
+    "last_updated": "2026-12-18T07:48:16.647643+00:00",
+    "market_cap": "143659120",
+    "market_cap_display": "\u00a3143.7m",
     "ticker": "SEE"
   },
   "SEED.L": {
@@ -12344,9 +12396,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:49:02.952403+00:00",
-    "market_cap": "31463216",
-    "market_cap_display": "\u00a331.5m",
+    "last_updated": "2026-12-18T07:48:13.591115+00:00",
+    "market_cap": "30187682",
+    "market_cap_display": "\u00a330.2m",
     "ticker": "SNX"
   },
   "SOI.L": {
@@ -13384,9 +13436,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T19:50:13.951084+00:00",
-    "market_cap": "263698432",
-    "market_cap_display": "\u00a3263.7m",
+    "last_updated": "2026-12-18T07:48:17.259822+00:00",
+    "market_cap": "259551168",
+    "market_cap_display": "\u00a3259.6m",
     "ticker": "THS"
   },
   "TIA.L": {
@@ -14892,9 +14944,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T07:47:56.566917+00:00",
-    "market_cap": "1285374976",
-    "market_cap_display": "\u00a31.29bn",
+    "last_updated": "2026-12-18T07:48:07.751297+00:00",
+    "market_cap": "1319299840",
+    "market_cap_display": "\u00a31.32bn",
     "ticker": "YCA"
   },
   "YNGA.L": {
