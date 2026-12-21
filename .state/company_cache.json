@@ -3400,9 +3400,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:23.058438+00:00",
-    "market_cap": "20664466",
-    "market_cap_display": "\u00a320.7m",
+    "last_updated": "2026-12-21T19:51:43.105656+00:00",
+    "market_cap": "17442394",
+    "market_cap_display": "\u00a317.4m",
     "ticker": "CLBS"
   },
   "CLBX.L": {
@@ -5129,9 +5129,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-25T07:48:40.025926+00:00",
-    "market_cap": "847416512",
-    "market_cap_display": "\u00a3847.4m",
+    "last_updated": "2026-12-21T19:51:39.008578+00:00",
+    "market_cap": "811098688",
+    "market_cap_display": "\u00a3811.1m",
     "ticker": "EWI"
   },
   "EXPN.L": {
@@ -5142,9 +5142,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-11T19:51:05.670088+00:00",
-    "market_cap": "27744235520",
-    "market_cap_display": "\u00a327.74bn",
+    "last_updated": "2026-12-21T19:51:44.509585+00:00",
+    "market_cap": "27920123904",
+    "market_cap_display": "\u00a327.92bn",
     "ticker": "EXPN"
   },
   "EXR.L": {
@@ -7456,9 +7456,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:21.759714+00:00",
-    "market_cap": "33941016",
-    "market_cap_display": "\u00a333.9m",
+    "last_updated": "2026-12-21T19:51:41.077230+00:00",
+    "market_cap": "36130756",
+    "market_cap_display": "\u00a336.1m",
     "ticker": "IXI"
   },
   "JAGI.L": {
@@ -8587,9 +8587,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T19:54:04.041971+00:00",
-    "market_cap": "5713559",
-    "market_cap_display": "\u00a35.7m",
+    "last_updated": "2026-12-21T19:51:45.264015+00:00",
+    "market_cap": "4251951",
+    "market_cap_display": "\u00a34.3m",
     "ticker": "MBO"
   },
   "MCB.L": {
@@ -9718,9 +9718,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-14T07:49:27.140650+00:00",
-    "market_cap": "14785002",
-    "market_cap_display": "\u00a314.8m",
+    "last_updated": "2026-12-21T19:51:40.332915+00:00",
+    "market_cap": "14112956",
+    "market_cap_display": "\u00a314.1m",
     "ticker": "OBD"
   },
   "OBI.L": {
@@ -11408,8 +11408,8 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T19:50:50.604768+00:00",
-    "market_cap": "4056552960",
+    "last_updated": "2026-12-21T19:51:39.663574+00:00",
+    "market_cap": "4063301888",
     "market_cap_display": "\u00a34.06bn",
     "ticker": "ROR"
   },
@@ -11473,9 +11473,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:51:01.380181+00:00",
-    "market_cap": "26761734",
-    "market_cap_display": "\u00a326.8m",
+    "last_updated": "2026-12-21T19:51:42.436329+00:00",
+    "market_cap": "27485022",
+    "market_cap_display": "\u00a327.5m",
     "ticker": "RSE"
   },
   "RSG.L": {
@@ -11811,9 +11811,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-14T07:49:37.682061+00:00",
-    "market_cap": "111247368",
-    "market_cap_display": "\u00a3111.2m",
+    "last_updated": "2026-12-21T19:51:38.224173+00:00",
+    "market_cap": "112604040",
+    "market_cap_display": "\u00a3112.6m",
     "ticker": "SCLP"
   },
   "SCP.L": {
@@ -14034,9 +14034,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-04T07:48:38.746117+00:00",
-    "market_cap": "1978639",
-    "market_cap_display": "\u00a32.0m",
+    "last_updated": "2026-12-21T19:51:41.773577+00:00",
+    "market_cap": "1905356",
+    "market_cap_display": "\u00a31.9m",
     "ticker": "UJO"
   },
   "UKR.L": {
@@ -14216,9 +14216,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:51:06.220263+00:00",
-    "market_cap": "182613648",
-    "market_cap_display": "\u00a3182.6m",
+    "last_updated": "2026-12-21T19:51:43.800420+00:00",
+    "market_cap": "184421696",
+    "market_cap_display": "\u00a3184.4m",
     "ticker": "UTL"
   },
   "UU.L": {
