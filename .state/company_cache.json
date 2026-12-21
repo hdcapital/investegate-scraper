@@ -579,9 +579,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:50:58.918868+00:00",
-    "market_cap": "35712692224",
-    "market_cap_display": "\u00a335.71bn",
+    "last_updated": "2026-12-21T07:48:54.185317+00:00",
+    "market_cap": "36323442688",
+    "market_cap_display": "\u00a336.32bn",
     "ticker": "AAL"
   },
   "AAS.L": {
@@ -2079,6 +2079,19 @@
     "market_cap_display": "\u00a3162.8m",
     "ticker": "BGCG"
   },
+  "BGEO.L": {
+    "business_description": "Lion Finance Group PLC, through its subsidiaries, provides banking and financial services with focus on the Georgian and Armenian markets. The company operates through Georgian Financial Services, Armenian Financial\u2026",
+    "company_name": "Lion Finance Group PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:BGEO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-21T07:48:52.877479+00:00",
+    "market_cap": "5467324928",
+    "market_cap_display": "\u00a35.47bn",
+    "ticker": "BGEO"
+  },
   "BGEU.L": {
     "business_description": "",
     "company_name": "Baillie Gifford European Growth Ord",
@@ -3302,16 +3315,16 @@
     "ticker": "CHRT"
   },
   "CHRY.L": {
-    "business_description": "Chrysalis Investments Limited invest is a principal investment fund specializing in Growth Capital investment. Chrysalis Investments Limited is based in London, United Kingdom.",
+    "business_description": "Chrysalis Investments Limited invest is private equity fund specializing in later stage.",
     "company_name": "Chrysalis Investments Limited",
     "currency": "GBp",
     "data_source": "yfinance:CHRY.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T06:50:25.348473+00:00",
-    "market_cap": "331390944",
-    "market_cap_display": "\u00a3331.4m",
+    "last_updated": "2026-12-21T07:48:49.311001+00:00",
+    "market_cap": "303066720",
+    "market_cap_display": "\u00a3303.1m",
     "ticker": "CHRY"
   },
   "CHSS.L": {
@@ -3899,6 +3912,19 @@
     "market_cap_display": "\u00a383.4m",
     "ticker": "CRTM"
   },
+  "CRU.L": {
+    "business_description": "Coral Products PLC, together with its subsidiaries, manufactures, sells, and distributes various specialized plastic products and services in the United Kingdom, rest of Europe, and internationally. It offers extruded,\u2026",
+    "company_name": "Coral Products PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:CRU.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-21T07:48:51.464402+00:00",
+    "market_cap": "1909838",
+    "market_cap_display": "\u00a31.9m",
+    "ticker": "CRU"
+  },
   "CRW.L": {
     "business_description": "Craneware plc, together with its subsidiaries, develops, licenses, and supports computer software for the healthcare industry in the United States. It offers Trisus, a cloud-native healthcare financial intelligence\u2026",
     "company_name": "Craneware plc",
@@ -4154,9 +4180,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-23T06:48:28.823753+00:00",
-    "market_cap": "6073054",
-    "market_cap_display": "\u00a36.1m",
+    "last_updated": "2026-12-21T07:48:57.521365+00:00",
+    "market_cap": "4893821",
+    "market_cap_display": "\u00a34.9m",
     "ticker": "DBOX"
   },
   "DCC.L": {
@@ -4479,9 +4505,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T07:49:17.050195+00:00",
-    "market_cap": "105995888",
-    "market_cap_display": "\u00a3106.0m",
+    "last_updated": "2026-12-21T07:48:54.845879+00:00",
+    "market_cap": "80758768",
+    "market_cap_display": "\u00a380.8m",
     "ticker": "DUKE"
   },
   "DXRX.L": {
@@ -4609,9 +4635,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-11T07:48:37.138665+00:00",
-    "market_cap": "4150832",
-    "market_cap_display": "\u00a34.2m",
+    "last_updated": "2026-12-21T07:48:56.164018+00:00",
+    "market_cap": "4669686",
+    "market_cap_display": "\u00a34.7m",
     "ticker": "ECR"
   },
   "EDEN.L": {
@@ -5558,9 +5584,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-20T07:48:16.792231+00:00",
-    "market_cap": "298980224",
-    "market_cap_display": "\u00a3299.0m",
+    "last_updated": "2026-12-21T07:48:55.499967+00:00",
+    "market_cap": "265005200",
+    "market_cap_display": "\u00a3265.0m",
     "ticker": "FRP"
   },
   "FSFL.L": {
@@ -5844,9 +5870,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-03T06:48:28.086055+00:00",
-    "market_cap": "8750303",
-    "market_cap_display": "\u00a38.8m",
+    "last_updated": "2026-12-21T07:49:01.459544+00:00",
+    "market_cap": "12391990",
+    "market_cap_display": "\u00a312.4m",
     "ticker": "GEMD"
   },
   "GEMR.L": {
@@ -6351,8 +6377,8 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-23T06:48:38.346638+00:00",
-    "market_cap": "8028994",
+    "last_updated": "2026-12-21T07:49:04.782587+00:00",
+    "market_cap": "8045105",
     "market_cap_display": "\u00a38.0m",
     "ticker": "HALO"
   },
@@ -6442,9 +6468,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-13T07:47:48.781202+00:00",
-    "market_cap": "27606190",
-    "market_cap_display": "\u00a327.6m",
+    "last_updated": "2026-12-21T07:49:02.769519+00:00",
+    "market_cap": "29441292",
+    "market_cap_display": "\u00a329.4m",
     "ticker": "HE1"
   },
   "HEAD.L": {
@@ -8080,9 +8106,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-07T06:49:05.608755+00:00",
-    "market_cap": "14826310",
-    "market_cap_display": "\u00a314.8m",
+    "last_updated": "2026-12-21T07:48:53.531323+00:00",
+    "market_cap": "4942103",
+    "market_cap_display": "\u00a34.9m",
     "ticker": "KRPZ"
   },
   "KRS.L": {
@@ -8288,9 +8314,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T19:50:13.408009+00:00",
-    "market_cap": "5956854",
-    "market_cap_display": "\u00a36.0m",
+    "last_updated": "2026-12-21T07:48:56.845569+00:00",
+    "market_cap": "4653792",
+    "market_cap_display": "\u00a34.7m",
     "ticker": "LND"
   },
   "LORD.L": {
@@ -8470,9 +8496,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T19:50:16.105801+00:00",
-    "market_cap": "182580864",
-    "market_cap_display": "\u00a3182.6m",
+    "last_updated": "2026-12-21T07:48:50.052272+00:00",
+    "market_cap": "180130352",
+    "market_cap_display": "\u00a3180.1m",
     "ticker": "MAJE"
   },
   "MANO.L": {
@@ -9952,9 +9978,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-22T06:48:32.277911+00:00",
-    "market_cap": "319184032",
-    "market_cap_display": "\u00a3319.2m",
+    "last_updated": "2026-12-21T07:48:58.835884+00:00",
+    "market_cap": "320239200",
+    "market_cap_display": "\u00a3320.2m",
     "ticker": "ORIT"
   },
   "ORNT.L": {
@@ -10420,9 +10446,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T07:49:14.973050+00:00",
-    "market_cap": "45708840",
-    "market_cap_display": "\u00a345.7m",
+    "last_updated": "2026-12-21T07:48:58.179062+00:00",
+    "market_cap": "46965956",
+    "market_cap_display": "\u00a347.0m",
     "ticker": "PMI"
   },
   "PMP.L": {
@@ -10550,9 +10576,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-29T07:48:26.231908+00:00",
-    "market_cap": "635908672",
-    "market_cap_display": "\u00a3635.9m",
+    "last_updated": "2026-12-21T07:48:59.487459+00:00",
+    "market_cap": "690667456",
+    "market_cap_display": "\u00a3690.7m",
     "ticker": "PPH"
   },
   "PPHC.L": {
@@ -12656,9 +12682,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-07T07:49:03.912229+00:00",
-    "market_cap": "695842816",
-    "market_cap_display": "\u00a3695.8m",
+    "last_updated": "2026-12-21T07:49:03.449551+00:00",
+    "market_cap": "631012608",
+    "market_cap_display": "\u00a3631.0m",
     "ticker": "SSIT"
   },
   "SSPG.L": {
@@ -13371,9 +13397,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:30.411966+00:00",
-    "market_cap": "11098255",
-    "market_cap_display": "\u00a311.1m",
+    "last_updated": "2026-12-21T07:49:02.113790+00:00",
+    "market_cap": "9322534",
+    "market_cap_display": "\u00a39.3m",
     "ticker": "THAT"
   },
   "THG.L": {
@@ -13514,9 +13540,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-11T07:48:30.435344+00:00",
-    "market_cap": "16988672",
-    "market_cap_display": "\u00a317.0m",
+    "last_updated": "2026-12-21T07:49:00.809015+00:00",
+    "market_cap": "16532364",
+    "market_cap_display": "\u00a316.5m",
     "ticker": "TMIP"
   },
   "TMO.L": {
@@ -14272,6 +14298,19 @@
     "market_cap": "787914432",
     "market_cap_display": "\u00a3787.9m",
     "ticker": "VCT"
+  },
+  "VEIL.L": {
+    "business_description": "Vietnam Enterprise Investments Limited is a closed ended equity mutual fund launched and managed by Dragon Capital Management Limited. It invests in the public equity markets of Vietnam. The fund seeks to invest in\u2026",
+    "company_name": "Vietnam Enterprise Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:VEIL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-21T07:49:00.159412+00:00",
+    "market_cap": "834329152",
+    "market_cap_display": "\u00a3834.3m",
+    "ticker": "VEIL"
   },
   "VEL.L": {
     "business_description": "Velocity Composites plc, together with its subsidiaries, provides engineered composite and process material kits and related products to the aerospace industry in the United Kingdom, Europe, the United States, and\u2026",
@@ -15074,9 +15113,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:52.599020+00:00",
-    "market_cap": "29733050",
-    "market_cap_display": "\u00a329.7m",
+    "last_updated": "2026-12-21T07:49:04.132837+00:00",
+    "market_cap": "22696228",
+    "market_cap_display": "\u00a322.7m",
     "ticker": "ZIOC"
   },
   "ZOO.L": {
