@@ -917,9 +917,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-13T07:47:49.517037+00:00",
-    "market_cap": "94354688",
-    "market_cap_display": "\u00a394.4m",
+    "last_updated": "2026-12-22T07:47:54.902182+00:00",
+    "market_cap": "58892528",
+    "market_cap_display": "\u00a358.9m",
     "ticker": "AGY"
   },
   "AIC.L": {
@@ -930,9 +930,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-10T19:51:35.798299+00:00",
-    "market_cap": "52752304",
-    "market_cap_display": "\u00a352.8m",
+    "last_updated": "2026-12-22T07:47:50.778173+00:00",
+    "market_cap": "51750000",
+    "market_cap_display": "\u00a351.8m",
     "ticker": "AIC"
   },
   "AIE.L": {
@@ -1333,9 +1333,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T06:48:39.981813+00:00",
-    "market_cap": "11271261",
-    "market_cap_display": "\u00a311.3m",
+    "last_updated": "2026-12-22T07:47:54.193829+00:00",
+    "market_cap": "13352109",
+    "market_cap_display": "\u00a313.4m",
     "ticker": "APTA"
   },
   "APTD.L": {
@@ -1970,9 +1970,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T07:50:03.012626+00:00",
-    "market_cap": "4183986432",
-    "market_cap_display": "\u00a34.18bn",
+    "last_updated": "2026-12-22T07:47:51.458142+00:00",
+    "market_cap": "4242544640",
+    "market_cap_display": "\u00a34.24bn",
     "ticker": "BBOX"
   },
   "BBSN.L": {
@@ -2288,16 +2288,16 @@
     "ticker": "BLU"
   },
   "BMD.L": {
-    "business_description": "Baronsmead Second Venture Trust plc is a venture capital trust managed by ISIS Equity Partners LLP. It invests in a portfolio of unquoted companies in the United Kingdom. The trust primarily invests in the media,\u2026",
-    "company_name": "Baronsmead Second Venture Trust plc",
+    "business_description": "",
+    "company_name": "Baronsmead Second Venture Trust Ord",
     "currency": "GBp",
     "data_source": "yfinance:BMD.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T18:50:20.845584+00:00",
-    "market_cap": "188353120",
-    "market_cap_display": "\u00a3188.4m",
+    "last_updated": "2026-12-22T07:47:45.943941+00:00",
+    "market_cap": "191183072",
+    "market_cap_display": "\u00a3191.2m",
     "ticker": "BMD"
   },
   "BME.L": {
@@ -2612,6 +2612,19 @@
     "market_cap_display": "\u00a3191.1m",
     "ticker": "BSC"
   },
+  "BSFA.L": {
+    "business_description": "BSF Enterprise Plc, together with its subsidiaries, develops and commercializes cell-based tissue engineering solutions in the United Kingdom and Hong Kong. The company acquires businesses in the biotechnology,\u2026",
+    "company_name": "BSF Enterprise Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:BSFA.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-22T07:47:53.514396+00:00",
+    "market_cap": "1798795",
+    "market_cap_display": "\u00a31.8m",
+    "ticker": "BSFA"
+  },
   "BSRT.L": {
     "business_description": "Baker Steel Resources Trust Ltd. is a fund of Baker Steel Capital Managers LLP.",
     "company_name": "Baker Steel Resources Trust Ltd.",
@@ -2730,16 +2743,16 @@
     "ticker": "BVC"
   },
   "BVT.L": {
-    "business_description": "Baronsmead Venture Trust Plc is a venture capital trust managed by ISIS Equity Partners LLP specializing in early stage and Growth companies. It invests in a portfolio of unquoted companies in the United Kingdom, which\u2026",
-    "company_name": "Baronsmead Venture Trust Plc",
+    "business_description": "",
+    "company_name": "Baronsmead Venture Trust Ord",
     "currency": "GBp",
     "data_source": "yfinance:BVT.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-14T18:50:20.113395+00:00",
-    "market_cap": "192203856",
-    "market_cap_display": "\u00a3192.2m",
+    "last_updated": "2026-12-22T07:47:46.620765+00:00",
+    "market_cap": "196145168",
+    "market_cap_display": "\u00a3196.1m",
     "ticker": "BVT"
   },
   "BVXP.L": {
@@ -2789,9 +2802,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T19:52:44.476929+00:00",
-    "market_cap": "1842956160",
-    "market_cap_display": "\u00a31.84bn",
+    "last_updated": "2026-12-22T07:47:48.719519+00:00",
+    "market_cap": "1811594880",
+    "market_cap_display": "\u00a31.81bn",
     "ticker": "BYG"
   },
   "BYIT.L": {
@@ -3647,9 +3660,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-14T07:49:39.000462+00:00",
-    "market_cap": "34111052",
-    "market_cap_display": "\u00a334.1m",
+    "last_updated": "2026-12-22T07:47:52.834106+00:00",
+    "market_cap": "34844092",
+    "market_cap_display": "\u00a334.8m",
     "ticker": "COBR"
   },
   "CODE.L": {
@@ -3868,9 +3881,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-14T07:49:31.063781+00:00",
-    "market_cap": "22027914",
-    "market_cap_display": "\u00a322.0m",
+    "last_updated": "2026-12-22T07:47:43.859809+00:00",
+    "market_cap": "16372097",
+    "market_cap_display": "\u00a316.4m",
     "ticker": "CRS"
   },
   "CRST.L": {
@@ -4921,9 +4934,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T07:49:53.855880+00:00",
-    "market_cap": "12026039",
-    "market_cap_display": "\u00a312.0m",
+    "last_updated": "2026-12-22T07:47:47.345791+00:00",
+    "market_cap": "12128553",
+    "market_cap_display": "\u00a312.1m",
     "ticker": "EMVC"
   },
   "ENET.L": {
@@ -6290,6 +6303,19 @@
     "market_cap": "78402002944",
     "market_cap_display": "\u00a378.40bn",
     "ticker": "GSK"
+  },
+  "GST.L": {
+    "business_description": "GSTechnologies Ltd., together with its subsidiaries, engages in the provision of data infrastructure, storage, and technology services worldwide. The company offers blockchain-based payment and financial services;\u2026",
+    "company_name": "GSTechnologies Ltd.",
+    "currency": "GBp",
+    "data_source": "yfinance:GST.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-22T07:47:45.259064+00:00",
+    "market_cap": "4766476",
+    "market_cap_display": "\u00a34.8m",
+    "ticker": "GST"
   },
   "GTC.L": {
     "business_description": "Getech Group plc, together with its subsidiaries, provides subsurface and geospatial insight for the natural resources sector in United Kingdom, the United States, rest of Europe, Malaysia, Kazakhstan, Australia, rest\u2026",
@@ -8535,9 +8561,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:49.258323+00:00",
-    "market_cap": "15799804",
-    "market_cap_display": "\u00a315.8m",
+    "last_updated": "2026-12-22T07:47:48.032553+00:00",
+    "market_cap": "13941002",
+    "market_cap_display": "\u00a313.9m",
     "ticker": "MATD"
   },
   "MAV4.L": {
@@ -8795,7 +8821,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T18:51:50.228842+00:00",
+    "last_updated": "2026-12-22T07:47:44.574330+00:00",
     "market_cap": "386407904",
     "market_cap_display": "$386.4m",
     "ticker": "MHPC"
@@ -11265,9 +11291,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-12T19:51:14.745137+00:00",
-    "market_cap": "35884392448",
-    "market_cap_display": "\u00a335.88bn",
+    "last_updated": "2026-12-22T07:47:52.150706+00:00",
+    "market_cap": "34561699840",
+    "market_cap_display": "\u00a334.56bn",
     "ticker": "RKT"
   },
   "RLE.L": {
@@ -12994,9 +13020,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-10T07:50:03.528749+00:00",
-    "market_cap": "78678784",
-    "market_cap_display": "\u00a378.7m",
+    "last_updated": "2026-12-22T07:47:49.410597+00:00",
+    "market_cap": "74079680",
+    "market_cap_display": "\u00a374.1m",
     "ticker": "SWC"
   },
   "SWG.L": {
@@ -13332,9 +13358,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T07:49:30.797449+00:00",
-    "market_cap": "7216051",
-    "market_cap_display": "\u00a37.2m",
+    "last_updated": "2026-12-22T07:47:50.093499+00:00",
+    "market_cap": "4329630",
+    "market_cap_display": "\u00a34.3m",
     "ticker": "TERN"
   },
   "TFW.L": {
