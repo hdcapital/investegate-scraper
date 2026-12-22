@@ -4523,6 +4523,19 @@
     "market_cap_display": "\u00a380.8m",
     "ticker": "DUKE"
   },
+  "DVNO.L": {
+    "business_description": "",
+    "company_name": "Develop North Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:DVNO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-22T19:50:08.315234+00:00",
+    "market_cap": "18738604",
+    "market_cap_display": "\u00a318.7m",
+    "ticker": "DVNO"
+  },
   "DXRX.L": {
     "business_description": "Diaceutics PLC, a diagnostic commercialization company, provides data, data analytics, and implementation services for pharma and biotech companies. The company offers DXRX, a diagnostic commercialization platform for\u2026",
     "company_name": "Diaceutics PLC",
@@ -6169,9 +6182,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-16T07:49:04.402536+00:00",
-    "market_cap": "1436945408",
-    "market_cap_display": "\u00a31.44bn",
+    "last_updated": "2026-12-22T19:50:09.081773+00:00",
+    "market_cap": "1544537728",
+    "market_cap_display": "\u00a31.54bn",
     "ticker": "GPE"
   },
   "GPM.L": {
@@ -6624,7 +6637,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-17T19:51:59.418594+00:00",
+    "last_updated": "2026-12-22T19:50:06.135018+00:00",
     "market_cap": "49119178752",
     "market_cap_display": "$49.12bn",
     "ticker": "HHPD"
@@ -7339,9 +7352,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-03T20:02:42.764084+00:00",
-    "market_cap": "12710460416",
-    "market_cap_display": "\u00a312.71bn",
+    "last_updated": "2026-12-22T19:50:09.797029+00:00",
+    "market_cap": "11916056576",
+    "market_cap_display": "\u00a311.92bn",
     "ticker": "IPC"
   },
   "IPO.L": {
@@ -9653,9 +9666,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:36.791919+00:00",
-    "market_cap": "16168324",
-    "market_cap_display": "\u00a316.2m",
+    "last_updated": "2026-12-22T19:50:07.571787+00:00",
+    "market_cap": "17613154",
+    "market_cap_display": "\u00a317.6m",
     "ticker": "NTBR"
   },
   "NTVO.L": {
@@ -11200,9 +11213,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:25.661210+00:00",
-    "market_cap": "206441424",
-    "market_cap_display": "\u00a3206.4m",
+    "last_updated": "2026-12-22T19:50:05.451530+00:00",
+    "market_cap": "203828240",
+    "market_cap_display": "\u00a3203.8m",
     "ticker": "RFX"
   },
   "RGG.L": {
@@ -13124,9 +13137,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T07:48:55.325859+00:00",
-    "market_cap": "39082344",
-    "market_cap_display": "\u00a339.1m",
+    "last_updated": "2026-12-22T19:50:06.841284+00:00",
+    "market_cap": "36544528",
+    "market_cap_display": "\u00a336.5m",
     "ticker": "SYS1"
   },
   "TAM.L": {
