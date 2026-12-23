@@ -4212,16 +4212,16 @@
     "ticker": "DCC"
   },
   "DCI.L": {
-    "business_description": "",
-    "company_name": "DCI Advisors Limited Ord",
+    "business_description": "DCI Advisors Limited operates as a real estate investment company in Greece, Cyprus, and Croatia. The company acquires, holds, develops, and sells real estate investments, including residential resort properties, land\u2026",
+    "company_name": "DCI Advisors Limited",
     "currency": "GBp",
     "data_source": "yfinance:DCI.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-14T19:52:44.606971+00:00",
-    "market_cap": "37089708",
-    "market_cap_display": "\u00a337.1m",
+    "last_updated": "2026-12-23T19:51:03.708428+00:00",
+    "market_cap": "36637396",
+    "market_cap_display": "\u00a336.6m",
     "ticker": "DCI"
   },
   "DEBS.L": {
@@ -5278,16 +5278,16 @@
     "ticker": "FCH"
   },
   "FDBK.L": {
-    "business_description": "Feedback plc provides software and systems to those working in the field of medical imaging. The company's products include Bleepa, an image-based communication platform for frontline clinicians; CareLocker, a\u2026",
+    "business_description": "Feedback plc provides software and systems for those working in the field of medical imaging. Its products include Bleepa, an image-based communication platform for frontline clinicians; and CareLocker, a\u2026",
     "company_name": "Feedback plc",
     "currency": "GBp",
     "data_source": "yfinance:FDBK.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-06T07:48:11.751817+00:00",
-    "market_cap": "2103109",
-    "market_cap_display": "\u00a32.1m",
+    "last_updated": "2026-12-23T19:50:59.929525+00:00",
+    "market_cap": "1686869",
+    "market_cap_display": "\u00a31.7m",
     "ticker": "FDBK"
   },
   "FDEV.L": {
@@ -7135,6 +7135,19 @@
     "market_cap": "16587725",
     "market_cap_display": "\u00a316.6m",
     "ticker": "IHC"
+  },
+  "IHG.L": {
+    "business_description": "InterContinental Hotels Group PLC owns, manages, franchises, and leases hotels in the United Kingdom, the United States, and internationally. It operates hotels under the Six Senses, Regent, InterContinental Hotels &\u2026",
+    "company_name": "InterContinental Hotels Group PLC",
+    "currency": "USD",
+    "data_source": "yfinance:IHG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T19:51:04.931736+00:00",
+    "market_cap": "24881514496",
+    "market_cap_display": "$24.88bn",
+    "ticker": "IHG"
   },
   "IHP.L": {
     "business_description": "IntegraFin Holdings plc, together with its subsidiaries, provides software and services for clients and UK financial advisers in the United Kingdom and Isle of Man. It operates through three segments: Investment\u2026",
@@ -9328,9 +9341,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-09T07:49:42.265529+00:00",
-    "market_cap": "53028824",
-    "market_cap_display": "\u00a353.0m",
+    "last_updated": "2026-12-23T19:51:01.241923+00:00",
+    "market_cap": "48286408",
+    "market_cap_display": "\u00a348.3m",
     "ticker": "MWE"
   },
   "MYI.L": {
@@ -9354,7 +9367,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-10T19:51:35.007844+00:00",
+    "last_updated": "2026-12-23T19:51:04.320032+00:00",
     "market_cap": "2980403712",
     "market_cap_display": "$2.98bn",
     "ticker": "MYSE"
@@ -9458,9 +9471,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-02T19:50:54.683738+00:00",
-    "market_cap": "4607507",
-    "market_cap_display": "\u00a34.6m",
+    "last_updated": "2026-12-23T19:51:02.475546+00:00",
+    "market_cap": "5794735",
+    "market_cap_display": "\u00a35.8m",
     "ticker": "NBB"
   },
   "NBS.L": {
@@ -11517,6 +11530,19 @@
     "market_cap_display": "\u00a3110.06bn",
     "ticker": "RR"
   },
+  "RRR.L": {
+    "business_description": "Red Rock Resources Plc, a natural resource exploration and development company, engages in the production and exploration of mineral resources in Kenya, Australia, Ivory Coast, Democratic Republic of Congo, and Africa.\u2026",
+    "company_name": "Red Rock Resources Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:RRR.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T19:50:59.323041+00:00",
+    "market_cap": "1428941",
+    "market_cap_display": "\u00a31.4m",
+    "ticker": "RRR"
+  },
   "RS1.L": {
     "business_description": "RS Group plc, together with its subsidiaries, engages in the distribution of maintenance, repair, and operations products and service solutions in the United Kingdom, the United States, France, Mexico, Germany, Italy,\u2026",
     "company_name": "RS Group plc",
@@ -11763,6 +11789,19 @@
     "market_cap": "154526976",
     "market_cap_display": "\u00a3154.5m",
     "ticker": "SAV"
+  },
+  "SAVE.L": {
+    "business_description": "Savannah Energy PLC, together with its subsidiaries, engages in the exploration, development, extraction, and production of natural gas and crude oil in Africa. Its flagship projects are the Parc Eolien de la Tarka\u2026",
+    "company_name": "Savannah Energy PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:SAVE.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T19:51:03.088106+00:00",
+    "market_cap": "115081352",
+    "market_cap_display": "\u00a3115.1m",
+    "ticker": "SAVE"
   },
   "SBAR.L": {
     "business_description": "Sundae Bar AI PLC develops and operates a commercial platform for artificial intelligence (AI) agents in global markets. The company offers a generalist AI agent designed to execute real business work across functions.\u2026",
@@ -13540,9 +13579,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-25T06:47:34.465264+00:00",
-    "market_cap": "19156720",
-    "market_cap_display": "\u00a319.2m",
+    "last_updated": "2026-12-23T19:51:01.851551+00:00",
+    "market_cap": "11374303",
+    "market_cap_display": "\u00a311.4m",
     "ticker": "TIA"
   },
   "TIG.L": {
