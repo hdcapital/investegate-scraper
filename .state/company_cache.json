@@ -2490,7 +2490,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-24T06:48:04.391556+00:00",
+    "last_updated": "2026-12-23T07:47:33.279672+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "BPCP"
@@ -3816,9 +3816,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-10T06:48:50.210917+00:00",
-    "market_cap": "37756060",
-    "market_cap_display": "\u00a337.8m",
+    "last_updated": "2026-12-23T07:47:26.157435+00:00",
+    "market_cap": "43846532",
+    "market_cap_display": "\u00a343.8m",
     "ticker": "CRCL"
   },
   "CRDA.L": {
@@ -3855,9 +3855,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:06.918463+00:00",
-    "market_cap": "57689540",
-    "market_cap_display": "\u00a357.7m",
+    "last_updated": "2026-12-23T07:47:30.723765+00:00",
+    "market_cap": "46036848",
+    "market_cap_display": "\u00a346.0m",
     "ticker": "CREO"
   },
   "CRPR.L": {
@@ -5311,9 +5311,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-29T06:49:55.844819+00:00",
-    "market_cap": "2435873",
-    "market_cap_display": "\u00a32.4m",
+    "last_updated": "2026-12-23T07:47:26.804352+00:00",
+    "market_cap": "1426725",
+    "market_cap_display": "\u00a31.4m",
     "ticker": "FDR"
   },
   "FEDS.L": {
@@ -6226,6 +6226,19 @@
     "market_cap_display": "\u00a3617.4m",
     "ticker": "GRID"
   },
+  "GRIO.L": {
+    "business_description": "",
+    "company_name": "Ground Rents Income Fund Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:GRIO.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T07:47:32.003208+00:00",
+    "market_cap": "12054121",
+    "market_cap_display": "\u00a312.1m",
+    "ticker": "GRIO"
+  },
   "GRP.L": {
     "business_description": "",
     "company_name": "Greencoat Renewables",
@@ -6455,7 +6468,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-01T19:56:23.916458+00:00",
+    "last_updated": "2026-12-23T07:47:29.387749+00:00",
     "market_cap": "",
     "market_cap_display": "",
     "ticker": "HAYD"
@@ -6468,9 +6481,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-05T07:49:07.485675+00:00",
-    "market_cap": "4170716160",
-    "market_cap_display": "\u00a34.17bn",
+    "last_updated": "2026-12-23T07:47:30.078242+00:00",
+    "market_cap": "3891682560",
+    "market_cap_display": "\u00a33.89bn",
     "ticker": "HBR"
   },
   "HCM.L": {
@@ -8684,16 +8697,16 @@
     "ticker": "MCON"
   },
   "MDH.L": {
-    "business_description": "Mendell Helium plc engages in the production of helium in the United States. It holds interest in the Fort Dodge Prospect located in Ford County, Kansas; and various wells in its Hugoton North Play project located in\u2026",
+    "business_description": "Mendell Helium plc engages in the production of helium in the United States. It holds an interest in the Fort Dodge prospect and well located in Ford County and various wells in its Hugoton North Play project located in\u2026",
     "company_name": "Mendell Helium plc",
     "currency": "GBp",
     "data_source": "yfinance:MDH.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T18:53:33.778564+00:00",
-    "market_cap": "13483803",
-    "market_cap_display": "\u00a313.5m",
+    "last_updated": "2026-12-23T07:47:28.741533+00:00",
+    "market_cap": "9514337",
+    "market_cap_display": "\u00a39.5m",
     "ticker": "MDH"
   },
   "MERC.L": {
@@ -10329,9 +10342,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:26.961387+00:00",
-    "market_cap": "118913056",
-    "market_cap_display": "\u00a3118.9m",
+    "last_updated": "2026-12-23T07:47:28.084900+00:00",
+    "market_cap": "112587888",
+    "market_cap_display": "\u00a3112.6m",
     "ticker": "PHAR"
   },
   "PHE.L": {
@@ -10593,6 +10606,19 @@
     "market_cap": "667774016",
     "market_cap_display": "\u00a3667.8m",
     "ticker": "POLR"
+  },
+  "POS.L": {
+    "business_description": "Plexus Holdings plc, together with its subsidiaries, engages in the provision of wellhead equipment, related equipment, and services in the United Kingdom, the United States, Europe, and internationally. The company\u2026",
+    "company_name": "Plexus Holdings plc",
+    "currency": "GBp",
+    "data_source": "yfinance:POS.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T07:47:27.441237+00:00",
+    "market_cap": "4058247",
+    "market_cap_display": "\u00a34.1m",
+    "ticker": "POS"
   },
   "POW.L": {
     "business_description": "Power Metal Resources plc, together with its subsidiaries, engages in the exploration and exploitation of mineral resources in Africa, Australia, North America, and the Middle East. It primarily explores nickel,\u2026",
@@ -13544,6 +13570,19 @@
     "market_cap": "54387572",
     "market_cap_display": "\u00a354.4m",
     "ticker": "TIME"
+  },
+  "TLM.L": {
+    "business_description": "Talisman Metals PLC explores and develops copper deposits. Its flagship project is the Fougnar project, a copper mine located in Morocco. The company was formerly known as Ovoca Bio plc and changed its name to Talisman\u2026",
+    "company_name": "Talisman Metals PLC",
+    "currency": "GBp",
+    "data_source": "yfinance:TLM.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-23T07:47:31.363373+00:00",
+    "market_cap": "4458968",
+    "market_cap_display": "\u00a34.5m",
+    "ticker": "TLM"
   },
   "TLW.L": {
     "business_description": "Tullow Oil plc, an energy company, develops, produces, and sells oil and gas resources in Ghana and C\u00f4te d'Ivoire. The company was founded in 1985 and is headquartered in London, the United Kingdom.",
