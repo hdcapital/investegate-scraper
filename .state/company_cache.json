@@ -4536,6 +4536,19 @@
     "market_cap_display": "\u00a318.7m",
     "ticker": "DVNO"
   },
+  "DVT.L": {
+    "business_description": "daVictus plc engages in the provision of managed restaurant franchise business in Malaysia and Thailand. The company was incorporated in 2015 and is headquartered in Subang Jaya, Malaysia.",
+    "company_name": "daVictus plc",
+    "currency": "GBp",
+    "data_source": "yfinance:DVT.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-24T19:48:34.174314+00:00",
+    "market_cap": "567375",
+    "market_cap_display": "\u00a3567.4k",
+    "ticker": "DVT"
+  },
   "DXRX.L": {
     "business_description": "Diaceutics PLC, a diagnostic commercialization company, provides data, data analytics, and implementation services for pharma and biotech companies. The company offers DXRX, a diagnostic commercialization platform for\u2026",
     "company_name": "Diaceutics PLC",
@@ -5848,6 +5861,19 @@
     "market_cap": "1184212",
     "market_cap_display": "\u00a31.2m",
     "ticker": "GCG"
+  },
+  "GCL.L": {
+    "business_description": "",
+    "company_name": "Geiger Counter Ord",
+    "currency": "GBp",
+    "data_source": "yfinance:GCL.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-24T19:48:34.802884+00:00",
+    "market_cap": "49092560",
+    "market_cap_display": "\u00a349.1m",
+    "ticker": "GCL"
   },
   "GCP.L": {
     "business_description": "GCP Infrastructure Investments Limited focuses on investing in the United Kingdom infrastructure debt. The company makes infrastructure investments through acquiring interests in debt instruments issued by\u2026",
