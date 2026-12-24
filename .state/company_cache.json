@@ -449,9 +449,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-10T19:51:30.137689+00:00",
-    "market_cap": "34636548",
-    "market_cap_display": "\u00a334.6m",
+    "last_updated": "2026-12-24T07:48:04.466968+00:00",
+    "market_cap": "33449626",
+    "market_cap_display": "\u00a333.4m",
     "ticker": "80M"
   },
   "83BM.L": {
@@ -1606,9 +1606,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:48:51.462310+00:00",
-    "market_cap": "149966000",
-    "market_cap_display": "\u00a3150.0m",
+    "last_updated": "2026-12-24T07:47:58.618314+00:00",
+    "market_cap": "120470704",
+    "market_cap_display": "\u00a3120.5m",
     "ticker": "ATM"
   },
   "ATN.L": {
@@ -2022,7 +2022,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-27T07:48:19.371831+00:00",
+    "last_updated": "2026-12-24T07:48:06.719256+00:00",
     "market_cap": "3447406",
     "market_cap_display": "\u00a33.4m",
     "ticker": "BEM"
@@ -3504,9 +3504,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-26T07:48:44.279075+00:00",
-    "market_cap": "1753077504",
-    "market_cap_display": "\u00a31.75bn",
+    "last_updated": "2026-12-24T07:48:05.929940+00:00",
+    "market_cap": "1720712832",
+    "market_cap_display": "\u00a31.72bn",
     "ticker": "CMCX"
   },
   "CMET.L": {
@@ -4817,9 +4817,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-13T18:50:18.403402+00:00",
-    "market_cap": "2062493",
-    "market_cap_display": "\u00a32.1m",
+    "last_updated": "2026-12-24T07:48:00.781893+00:00",
+    "market_cap": "2275562",
+    "market_cap_display": "\u00a32.3m",
     "ticker": "ELEG"
   },
   "ELIX.L": {
@@ -5563,6 +5563,19 @@
     "market_cap_display": "\u00a323.7m",
     "ticker": "FPO"
   },
+  "FPP.L": {
+    "business_description": "Fragrant Prosperity Holdings Limited does not have significant operations. It intends to effect a merger, capital stock exchange, asset acquisition, stock purchase, reorganization, or other similar business combination\u2026",
+    "company_name": "Fragrant Prosperity Holdings Limited",
+    "currency": "GBp",
+    "data_source": "yfinance:FPP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-24T07:48:02.235318+00:00",
+    "market_cap": "839960",
+    "market_cap_display": "\u00a3840.0k",
+    "ticker": "FPP"
+  },
   "FRAN.L": {
     "business_description": "Franchise Brands plc, through its subsidiaries, engages in franchising and related activities in the United Kingdom, North America, and Europe. The company operates through six segments: Pirtek Europe, Water & Waste\u2026",
     "company_name": "Franchise Brands plc",
@@ -6071,16 +6084,16 @@
     "ticker": "GLE"
   },
   "GLR.L": {
-    "business_description": "Galileo Resources Plc explores and develops mineral projects in South Africa, Botswana, the United Kingdom, and the United States. It primarily explores for zinc, iron ore, manganese, copper, lithium, and gold deposits,\u2026",
+    "business_description": "Galileo Resources Plc explores and develops mineral projects in South Africa, Botswana, the United Kingdom, and the United States. It primarily explores zinc, iron ore, manganese, copper, lithium, and gold deposits, as\u2026",
     "company_name": "Galileo Resources Plc",
     "currency": "GBp",
     "data_source": "yfinance:GLR.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-28T06:50:28.646450+00:00",
-    "market_cap": "11443639",
-    "market_cap_display": "\u00a311.4m",
+    "last_updated": "2026-12-24T07:48:00.058737+00:00",
+    "market_cap": "7282315",
+    "market_cap_display": "\u00a37.3m",
     "ticker": "GLR"
   },
   "GLV.L": {
@@ -7196,9 +7209,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-16T19:51:15.349780+00:00",
-    "market_cap": "26890340352",
-    "market_cap_display": "\u00a326.89bn",
+    "last_updated": "2026-12-24T07:48:01.512160+00:00",
+    "market_cap": "27300939776",
+    "market_cap_display": "\u00a327.30bn",
     "ticker": "IMB"
   },
   "IMI.L": {
@@ -8756,7 +8769,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-11T19:50:59.398513+00:00",
+    "last_updated": "2026-12-24T07:48:03.740173+00:00",
     "market_cap": "16380623",
     "market_cap_display": "\u00a316.4m",
     "ticker": "MET1"
@@ -11083,9 +11096,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-20T06:47:37.623451+00:00",
-    "market_cap": "22198316",
-    "market_cap_display": "\u00a322.2m",
+    "last_updated": "2026-12-24T07:48:05.206954+00:00",
+    "market_cap": "19685298",
+    "market_cap_display": "\u00a319.7m",
     "ticker": "RBN"
   },
   "RCFX.L": {
@@ -11932,6 +11945,19 @@
     "market_cap": "157244800",
     "market_cap_display": "\u00a3157.2m",
     "ticker": "SCP"
+  },
+  "SCSP.L": {
+    "business_description": "Seed Capital Solutions Plc does not have significant operations. The company intends to acquire a business or businesses operating in market sectors that display environmental, social, and governance credentials. Seed\u2026",
+    "company_name": "Seed Capital Solutions Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:SCSP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-24T07:48:02.954396+00:00",
+    "market_cap": "1390545",
+    "market_cap_display": "\u00a31.4m",
+    "ticker": "SCSP"
   },
   "SCT.L": {
     "business_description": "Softcat plc operates as a value-added IT reseller and IT infrastructure solutions provider in the United Kingdom. The company advices, procures, designs, implements, and manages technology, such as hybrid\u2026",
@@ -13254,9 +13280,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-16T07:53:27.309438+00:00",
-    "market_cap": "4653810",
-    "market_cap_display": "\u00a34.7m",
+    "last_updated": "2026-12-24T07:47:57.168949+00:00",
+    "market_cap": "3909200",
+    "market_cap_display": "\u00a33.9m",
     "ticker": "TAP"
   },
   "TAPH.L": {
@@ -13293,9 +13319,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-08T07:48:29.580212+00:00",
-    "market_cap": "13889303",
-    "market_cap_display": "\u00a313.9m",
+    "last_updated": "2026-12-24T07:47:59.339197+00:00",
+    "market_cap": "12786977",
+    "market_cap_display": "\u00a312.8m",
     "ticker": "TAVI"
   },
   "TBLD.L": {
@@ -14398,9 +14424,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-30T07:51:07.495700+00:00",
-    "market_cap": "37062352",
-    "market_cap_display": "\u00a337.1m",
+    "last_updated": "2026-12-24T07:47:57.895642+00:00",
+    "market_cap": "32777016",
+    "market_cap_display": "\u00a332.8m",
     "ticker": "VCP"
   },
   "VCT.L": {
