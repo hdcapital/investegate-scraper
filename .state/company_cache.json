@@ -10251,9 +10251,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-17T07:48:10.515300+00:00",
-    "market_cap": "515519488",
-    "market_cap_display": "\u00a3515.5m",
+    "last_updated": "2026-12-30T19:49:37.886092+00:00",
+    "market_cap": "535069536",
+    "market_cap_display": "\u00a3535.1m",
     "ticker": "PCGH"
   },
   "PCIP.L": {
@@ -13852,9 +13852,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-10T07:49:44.224945+00:00",
-    "market_cap": "1384375808",
-    "market_cap_display": "\u00a31.38bn",
+    "last_updated": "2026-12-30T19:49:37.267221+00:00",
+    "market_cap": "1173594752",
+    "market_cap_display": "\u00a31.17bn",
     "ticker": "TPK"
   },
   "TPT.L": {
@@ -15191,9 +15191,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-18T07:48:07.751297+00:00",
-    "market_cap": "1319299840",
-    "market_cap_display": "\u00a31.32bn",
+    "last_updated": "2026-12-30T19:49:38.558975+00:00",
+    "market_cap": "1329351680",
+    "market_cap_display": "\u00a31.33bn",
     "ticker": "YCA"
   },
   "YNGA.L": {
