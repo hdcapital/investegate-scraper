@@ -5246,9 +5246,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-09T19:52:49.544231+00:00",
-    "market_cap": "10618490",
-    "market_cap_display": "\u00a310.6m",
+    "last_updated": "2026-12-30T07:47:18.804639+00:00",
+    "market_cap": "10416234",
+    "market_cap_display": "\u00a310.4m",
     "ticker": "FADL"
   },
   "FAN.L": {
@@ -6767,9 +6767,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-21T06:49:00.275373+00:00",
-    "market_cap": "2603159808",
-    "market_cap_display": "\u00a32.60bn",
+    "last_updated": "2026-12-30T07:47:18.160264+00:00",
+    "market_cap": "2118539776",
+    "market_cap_display": "\u00a32.12bn",
     "ticker": "HOC"
   },
   "HOME.L": {
@@ -9489,6 +9489,19 @@
     "market_cap_display": "\u00a34.0m",
     "ticker": "NANO"
   },
+  "NAR.L": {
+    "business_description": "Northamber plc engages in the supply of computer hardware, computer printers and peripheral products, computer telephony products, and other electronic transmission equipment in the United Kingdom. The company provides\u2026",
+    "company_name": "Northamber plc",
+    "currency": "GBp",
+    "data_source": "yfinance:NAR.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-30T07:47:15.489688+00:00",
+    "market_cap": "6642784",
+    "market_cap_display": "\u00a36.6m",
+    "ticker": "NAR"
+  },
   "NAS.L": {
     "business_description": "",
     "company_name": "North Atlantic Smaller Cos Ord",
@@ -11174,9 +11187,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-10T18:49:27.773348+00:00",
-    "market_cap": "5926498",
-    "market_cap_display": "\u00a35.9m",
+    "last_updated": "2026-12-30T07:47:16.126735+00:00",
+    "market_cap": "6365040",
+    "market_cap_display": "\u00a36.4m",
     "ticker": "RCGH"
   },
   "RCH.L": {
@@ -11707,9 +11720,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-11-13T19:50:57.355850+00:00",
-    "market_cap": "9617009",
-    "market_cap_display": "\u00a39.6m",
+    "last_updated": "2026-12-30T07:47:19.484200+00:00",
+    "market_cap": "9023366",
+    "market_cap_display": "\u00a39.0m",
     "ticker": "RVRB"
   },
   "RWS.L": {
@@ -14294,9 +14307,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-26T07:49:59.516298+00:00",
-    "market_cap": "3370536",
-    "market_cap_display": "\u00a33.4m",
+    "last_updated": "2026-12-30T07:47:16.762032+00:00",
+    "market_cap": "2757711",
+    "market_cap_display": "\u00a32.8m",
     "ticker": "UMR"
   },
   "UOG.L": {
