@@ -832,16 +832,16 @@
     "ticker": "AEP"
   },
   "AERI.L": {
-    "business_description": "",
+    "business_description": "Aquila European Renewables Plc is a close ended mutual fund launched by FundRock Management Company (Guernsey) Limited. The fund is managed by Aquila Capital Investmentgesellschaft mbH. The fund invests in market of\u2026",
     "company_name": "Aquila European Renewables Ord",
     "currency": "EUR",
     "data_source": "yfinance:AERI.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-25T06:47:36.308941+00:00",
-    "market_cap": "65415128",
-    "market_cap_display": "\u20ac65.4m",
+    "last_updated": "2026-12-31T07:48:16.827420+00:00",
+    "market_cap": "55016772",
+    "market_cap_display": "\u20ac55.0m",
     "ticker": "AERI"
   },
   "AET.L": {
@@ -3660,9 +3660,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-22T07:47:52.834106+00:00",
-    "market_cap": "34844092",
-    "market_cap_display": "\u00a334.8m",
+    "last_updated": "2026-12-31T07:48:16.038796+00:00",
+    "market_cap": "36066692",
+    "market_cap_display": "\u00a336.1m",
     "ticker": "COBR"
   },
   "CODE.L": {
@@ -3751,9 +3751,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-16T07:53:35.931938+00:00",
-    "market_cap": "70789952",
-    "market_cap_display": "\u00a370.8m",
+    "last_updated": "2026-12-31T07:48:17.554062+00:00",
+    "market_cap": "68876712",
+    "market_cap_display": "\u00a368.9m",
     "ticker": "CORA"
   },
   "CORD.L": {
@@ -4706,16 +4706,16 @@
     "ticker": "EDIN"
   },
   "EDX.L": {
-    "business_description": "EDX Medical Group Plc engages in developing a range of diagnostics testing solutions in the United Kingdom. It engages in the development of tests for diabetes, obesity, inflammatory disorders, and kidney and liver\u2026",
+    "business_description": "EDX Medical Group Plc, together with its subsidiaries, provides diagnostic products and solutions in the United Kingdom. It operates in two segments, Medical Goods and Medical Services. The company offers Caris MI\u2026",
     "company_name": "EDX Medical Group Plc",
     "currency": "GBp",
     "data_source": "yfinance:EDX.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-03T06:48:33.079017+00:00",
-    "market_cap": "38823584",
-    "market_cap_display": "\u00a338.8m",
+    "last_updated": "2026-12-31T07:48:14.584575+00:00",
+    "market_cap": "22647092",
+    "market_cap_display": "\u00a322.6m",
     "ticker": "EDX"
   },
   "EEE.L": {
@@ -9003,9 +9003,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-18T07:48:16.032629+00:00",
-    "market_cap": "96563896",
-    "market_cap_display": "\u00a396.6m",
+    "last_updated": "2026-12-31T07:48:15.309192+00:00",
+    "market_cap": "120445296",
+    "market_cap_display": "\u00a3120.4m",
     "ticker": "MKA"
   },
   "MNKS.L": {
@@ -9380,9 +9380,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-10T19:51:40.624544+00:00",
-    "market_cap": "76322040",
-    "market_cap_display": "\u00a376.3m",
+    "last_updated": "2026-12-31T07:48:18.271095+00:00",
+    "market_cap": "83954248",
+    "market_cap_display": "\u00a384.0m",
     "ticker": "MVI"
   },
   "MWE.L": {
@@ -11724,6 +11724,19 @@
     "market_cap": "9023366",
     "market_cap_display": "\u00a39.0m",
     "ticker": "RVRB"
+  },
+  "RVRG.L": {
+    "business_description": "River Global Plc engages in acquiring, managing, operating asset and wealth management activities and interests, and other related services in the United Kingdom. It also offers investment management services. The\u2026",
+    "company_name": "River Global Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:RVRG.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-31T07:48:19.855367+00:00",
+    "market_cap": "1824815",
+    "market_cap_display": "\u00a31.8m",
+    "ticker": "RVRG"
   },
   "RWS.L": {
     "business_description": "RWS Holdings plc engages in the provision of artificial intelligence (AI) solutions in the United States, the United Kingdom, continental Europe, and internationally. The company operates through three segments:\u2026",
