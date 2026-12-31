@@ -5181,9 +5181,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-21T19:51:44.509585+00:00",
-    "market_cap": "27920123904",
-    "market_cap_display": "\u00a327.92bn",
+    "last_updated": "2026-12-31T19:49:50.921575+00:00",
+    "market_cap": "28180826112",
+    "market_cap_display": "\u00a328.18bn",
     "ticker": "EXPN"
   },
   "EXR.L": {
@@ -7274,9 +7274,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-10-08T18:50:11.043404+00:00",
-    "market_cap": "92663840",
-    "market_cap_display": "\u00a392.7m",
+    "last_updated": "2026-12-31T19:49:50.099812+00:00",
+    "market_cap": "107242944",
+    "market_cap_display": "\u00a3107.2m",
     "ticker": "INAC"
   },
   "INCH.L": {
@@ -8704,9 +8704,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-21T19:51:45.264015+00:00",
-    "market_cap": "4251951",
-    "market_cap_display": "\u00a34.3m",
+    "last_updated": "2026-12-31T19:49:51.725906+00:00",
+    "market_cap": "7175168",
+    "market_cap_display": "\u00a37.2m",
     "ticker": "MBO"
   },
   "MCB.L": {
@@ -8730,7 +8730,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-16T19:51:14.679343+00:00",
+    "last_updated": "2026-12-31T19:49:48.369086+00:00",
     "market_cap": "269770208",
     "market_cap_display": "\u00a3269.8m",
     "ticker": "MCG"
@@ -10750,6 +10750,19 @@
     "market_cap_display": "\u00a3261.4m",
     "ticker": "PPHC"
   },
+  "PPP.L": {
+    "business_description": "Pennpetro Energy Plc, together with its subsidiaries, engages in the development of oil and gas, and renewables project in the United States. It develops traditional and transition energy projects. The company was\u2026",
+    "company_name": "Pennpetro Energy Plc",
+    "currency": "GBp",
+    "data_source": "yfinance:PPP.L",
+    "enrichment_error": "",
+    "enrichment_status": "ok",
+    "exchange": "LSE",
+    "last_updated": "2026-12-31T19:49:47.510035+00:00",
+    "market_cap": "10724563",
+    "market_cap_display": "\u00a310.7m",
+    "ticker": "PPP"
+  },
   "PR1.L": {
     "business_description": "Pri0r1ty Intelligence Group PLC, a technology and data intelligence company, focuses on the development and commercialisation of software and analytics solutions. It operates through AI and Data Intelligence Services\u2026",
     "company_name": "Pri0r1ty Intelligence Group PLC",
@@ -11024,16 +11037,16 @@
     "ticker": "PXEN"
   },
   "PXS.L": {
-    "business_description": "Provexis plc, together with its subsidiaries, develops, licenses, and sells functional foods, medical foods, and dietary supplements worldwide. The company offers syrup and powder versions of Fruitflow, a tomato extract\u2026",
+    "business_description": "Provexis plc, together with its subsidiaries, develops, licenses, and sells functional foods, medical foods, and dietary supplements worldwide. It provides syrup and powder versions of Fruitflow, a tomato extract that\u2026",
     "company_name": "Provexis plc",
     "currency": "GBp",
     "data_source": "yfinance:PXS.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-30T06:51:13.983303+00:00",
-    "market_cap": "20526548",
-    "market_cap_display": "\u00a320.5m",
+    "last_updated": "2026-12-31T19:49:46.704118+00:00",
+    "market_cap": "17125008",
+    "market_cap_display": "\u00a317.1m",
     "ticker": "PXS"
   },
   "PYC.L": {
@@ -11531,14 +11544,14 @@
     "ticker": "ROAD"
   },
   "ROC.L": {
-    "business_description": "Rockpool Acquisitions Plc does not have significant operations. It intends to undertake an acquisition of a company or business. The company was incorporated in 2017 and is based in Belfast, the United Kingdom.",
+    "business_description": "Rockpool Acquisitions Plc does not have significant operations. It intends to undertake an acquisition of a company or business in Northern Ireland. The company was incorporated in 2017 and is based in Belfast, the\u2026",
     "company_name": "Rockpool Acquisitions Plc",
     "currency": "GBp",
     "data_source": "yfinance:ROC.L",
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-08-18T18:49:45.541689+00:00",
+    "last_updated": "2026-12-31T19:49:49.238205+00:00",
     "market_cap": "362663",
     "market_cap_display": "\u00a3362.7k",
     "ticker": "ROC"
@@ -13124,7 +13137,7 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-12-17T07:48:11.843852+00:00",
+    "last_updated": "2026-12-31T19:49:52.547342+00:00",
     "market_cap": "2345735",
     "market_cap_display": "\u00a32.3m",
     "ticker": "SURE"
@@ -13592,9 +13605,9 @@
     "enrichment_error": "",
     "enrichment_status": "ok",
     "exchange": "LSE",
-    "last_updated": "2026-09-09T06:48:44.008939+00:00",
-    "market_cap": "7107762",
-    "market_cap_display": "\u00a37.1m",
+    "last_updated": "2026-12-31T19:49:45.894692+00:00",
+    "market_cap": "4882537",
+    "market_cap_display": "\u00a34.9m",
     "ticker": "TGR"
   },
   "THAT.L": {
